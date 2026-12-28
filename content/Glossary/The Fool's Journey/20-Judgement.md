@@ -3,7 +3,7 @@ tags:
   - Tarot
   - Major-Arcana
 ---
-![[public/attatchments/arcana/judgement.png]]
+![[judgement.png]]
 # 20-Judgement
 
 The Fool has been **reborn**. His false, ego-self has been shed, allowing his radiant, true self to manifest. He has discovered that joy, not fear, is at life's center.

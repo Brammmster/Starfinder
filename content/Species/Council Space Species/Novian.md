@@ -9,7 +9,7 @@ council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
 aliases:
   - Novians
 ---
-![[public/attatchments/species/novian.png|300]]
+![[novian.png|300]]
 
 | Novian | |
 | --- | --- |

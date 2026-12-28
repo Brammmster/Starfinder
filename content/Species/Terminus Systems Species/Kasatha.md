@@ -7,7 +7,7 @@ Leader: "The Conclave and the Admiralty Board"
 Homeworld: "[[Rannoch]] (lost; the Kasatha people now live aboard the [[Migrant Fleet]])"
 council ambassador: None
 ---
-![[public/attatchments/species/kasatha.png|200]]
+![[Kasatha.png|200]]
 
 | Kasatha | |
 | --- | --- |

@@ -8,7 +8,7 @@ Followers: "Merchants, bankers, magistrates, and city officials, chiefly in [[Ci
 Headquarters: "The First Vault, the oldest temple-bank; its location is not disclosed to outsiders"
 Holy Sites: "Banks, courthouses, and market halls"
 ---
-![[public/attatchments/religions/abadar.png|200]]
+![[Abadar.png|200]]
 
 | Abadar | |
 | --- | --- |

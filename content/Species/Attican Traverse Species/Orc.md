@@ -9,7 +9,7 @@ council ambassador: None; [[Parnack]] is quarantined by the [[The Council|Citade
 aliases:
   - Yagh
 ---
-![[public/attatchments/species/orc2.png|300]]
+![[orc2.png|300]]
 
 | Orcs | |
 | --- | --- |

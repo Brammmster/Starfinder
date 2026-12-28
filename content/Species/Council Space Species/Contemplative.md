@@ -9,7 +9,7 @@ council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
 aliases:
   - Contemplatives
 ---
-![[public/attatchments/species/contemplative.png|300]]
+![[contemplative.png|300]]
 
 | Contemplative | |
 | --- | --- |

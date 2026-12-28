@@ -8,7 +8,7 @@ Headquarters:
 Members:
 Affiliation:
 ---
-![[public/attatchments/organisations/spectres.png|300]]
+![[Spectres.png|300]]
 
 | Spectres | |
 | --- | --- |

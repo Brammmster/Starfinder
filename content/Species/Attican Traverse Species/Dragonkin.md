@@ -7,7 +7,7 @@ Leader: "The Skyfire Legion; the aeries answer to no single crown"
 Homeworld: "[[Klendagon]]"
 council ambassador: "None"
 ---
-![[public/attatchments/species/dragonkin2.png|300]]
+![[dragonkin2.png|300]]
 
 | Dragonkin | |
 | --- | --- |

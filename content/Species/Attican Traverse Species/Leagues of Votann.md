@@ -11,7 +11,7 @@ aliases:
   - kin
   - Kin
 ---
-![[public/attatchments/species/space-dwarf.png|300]]
+![[space-dwarf.png|300]]
 
 | Leagues of Votann | |
 | --- | --- |

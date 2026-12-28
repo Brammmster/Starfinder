@@ -7,7 +7,7 @@ Leader: None
 Homeworld: "[[Citadel]]"
 council ambassador: None
 ---
-![[public/attatchments/species/keepers.png|300]]
+![[keepers.png|300]]
 
 | Keepers | |
 | --- | --- |

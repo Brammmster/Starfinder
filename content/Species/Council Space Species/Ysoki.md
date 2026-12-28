@@ -7,7 +7,7 @@ Leader: "The Ysoki Protectorate, a client state of the [[Shobhad]] Hierarchy"
 Homeworld: "[[Irune]]"
 council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]; the Ysoki hold no seat"
 ---
-![[public/attatchments/species/ysoki.png|300]]
+![[Ysoki.png|300]]
 
 | Ysoki | |
 | --- | --- |

@@ -7,7 +7,7 @@ Leader: The Systems Alliance Parliament
 Homeworld: "[[Terra]]"
 council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
 ---
-![[public/attatchments/species/human2.png|300]]
+![[human2.png|300]]
 
 | Human | |
 | --- | --- |

@@ -7,7 +7,7 @@ Leader: "The Mahoi Assembly"
 Homeworld: "[[Arvuna]]"
 council ambassador: "An embassy on the [[Citadel]]; the kalo hold no Council seat"
 ---
-![[public/attatchments/species/kalo.png|300]]
+![[kalo.png|300]]
 
 | Kalo | |
 | --- | --- |

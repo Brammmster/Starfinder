@@ -9,7 +9,7 @@ council ambassador: None
 aliases:
   - Astrazoans
 ---
-![[public/attatchments/species/astrazoan.png|300]]
+![[Astrazoan.png|300]]
 
 | Astrazoan | |
 | --- | --- |

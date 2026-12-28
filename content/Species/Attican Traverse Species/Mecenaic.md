@@ -9,7 +9,7 @@ council ambassador: "None"
 aliases:
   - Mecenaics
 ---
-![[public/attatchments/species/mecenaic.png|300]]
+![[mecenaic.png|300]]
 
 | Mecenaic | |
 | --- | --- |

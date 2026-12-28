@@ -9,7 +9,7 @@ council ambassador: "None"
 aliases:
   - Fonqugons
 ---
-![[public/attatchments/species/fonqugon.png|300]]
+![[Fonqugon.png|300]]
 
 | Fonqugon | |
 | --- | --- |

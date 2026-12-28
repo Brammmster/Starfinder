@@ -7,7 +7,7 @@ Leader: "The Courts of Dekuuna"
 Homeworld: "[[Dekuuna]]"
 council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]; the Courts of Dekuuna hold no Council seat"
 ---
-![[public/attatchments/species/leshy2.png|300]]
+![[leshy2.png|300]]
 
 | leshy | |
 | --- | --- |

@@ -8,7 +8,7 @@ Members: Hellknights, armigers, and bound devils
 Affiliation: None; the orders sell their service and keep their own law
 Founded: On a lost world, before the Citadel's expansion
 ---
-![[public/attatchments/organisations/hellknights.png|300]]
+![[Hellknights.png|300]]
 
 | Hell Knights | |
 | --- | --- |

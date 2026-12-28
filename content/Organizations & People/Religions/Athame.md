@@ -9,7 +9,7 @@ Homeworld: "[[Thessia]]"
 aliases:
   - The Goddess
 ---
-![[public/attatchments/religions/athame.png|300]]
+![[Athame.png|300]]
 
 | Athame | |
 | --- | --- |

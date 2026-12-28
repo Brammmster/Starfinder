@@ -10,7 +10,7 @@ Holy Sites: None confirmed
 aliases:
   - Aegis
 ---
-![[public/attatchments/religions/aegis-0.png|300]]
+![[Aegis-0.png|300]]
 
 | Aegis-0 | |
 | --- | --- |

@@ -7,7 +7,7 @@ Leader: "None; each crèche-world governs itself by compact"
 Homeworld: "[[The Cradle]]"
 council ambassador: "None"
 ---
-![[public/attatchments/species/sarcesian.png|300]]
+![[Sarcesian.png|300]]
 
 | Sarcesian | |
 | --- | --- |

@@ -9,7 +9,7 @@ council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
 aliases:
   - G'Folians
 ---
-![[public/attatchments/species/g'folian.png|300]]
+![[G'Folian.png|300]]
 
 | G'Folian | |
 | --- | --- |
