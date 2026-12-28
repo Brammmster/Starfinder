@@ -1,0 +1,55 @@
+---
+tags:
+  - History
+  - Index
+aliases:
+  - Timeline
+  - Galactic History
+---
+**History**, in the records kept by the scholars of the [[Citadel]], is brief where it should be long and silent where it should speak. Everything before the [[Lashunta]] reached the [[Citadel]] is inference. The [[The Precursors|Precursors]] left their station, their [[Warp Gates]], and their [[Keepers]], but they left no word of their own.
+
+Everything after belongs to the species that inherited those works: how they found one another, how they fought, and what they were willing to do to one another to keep the peace.
+
+This index collects what an educated citizen of [[Citadel Space|Citadel space]] is expected to know as of 2165 CE: the founding of the [[The Council|Citadel Council]], the wars that nearly ended it, and the compromises that saved it at a cost the galaxy is still paying. The chronology runs from the settlement of the Citadel to the grant of a human embassy, and the events of the period are summarized beneath it.
+
+## Timeline
+
+- **580 BCE:** The [[Lashunta]] discover and settle the [[Citadel]]. See [[The Discovery of the Citadel]].
+- **520 BCE:** The [[Skittermander]] reach the [[Citadel]], becoming the second species to do so.
+- **500 BCE:** The [[Lashunta]] and [[Skittermander]] found the [[The Council|Citadel Council]]. See [[The Founding of the Citadel Council]].
+- **c. 1 CE:** A [[Skittermander]] expedition opens a dormant [[Warp Gates|Warp Gate]] into [[Shirren]] space. The [[Shirren Wars]] begin.
+- **c. 80 CE:** Facing defeat, the [[The Council|Citadel Council]] uplifts the [[Vesk]] to fight the hives. See [[The Uplift of the Vesk]].
+- **300 CE:** [[Vesk]] and Council forces sterilize [[Suen]], ending the [[Shirren Wars]]. See [[The Fall of Suen]].
+- **c. 700 to 800 CE:** The [[Vesk]] turn on their former allies. The [[Vesk]] Rebellions ravage [[Citadel Space|Citadel space]]. See [[The Vesk Rebellions]].
+- **c. 800 CE:** The [[Skittermander]] develop the [[The Genophage|genophage]] and the [[Shobhad]] deploy it, ending the Rebellions. See [[The Genophage]].
+- **c. 1900 CE:** The [[Kasatha]] and their [[Geth]] fight the Morning War. The [[Kasatha]] are driven from [[Rannoch]]. See [[Morning War]].
+- **1985 CE:** The [[Barathu]] find dying [[Rakhana]] and evacuate the [[Gnome|Gnomes]]. See [[The Waves of Evacuation]].
+- **2148 CE:** [[Human]] prospectors uncover the [[The Precursors|Precursor]] cache beneath the Martian surface. See [[The Expansion of Humanity]].
+- **2149 CE:** Humanity activates the Charon Gate and founds the **Systems Alliance**.
+- **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at Shanxi. See [[First Contact War]].
+- **2165 CE:** The [[The Council|Citadel Council]] grants the [[Human]]s an [[Embassy|embassy]] on the [[Citadel]].
+
+## Events
+
+- **[[The Discovery of the Citadel]]** (580 BCE): The [[Lashunta]] find and settle the empty [[Citadel]], beginning recorded galactic history.
+- **[[The Founding of the Citadel Council]]** (500 BCE): The compact of the [[Lashunta]] and [[Skittermander]] that created the [[The Council|Citadel Council]] and the common law of [[Citadel Space|Citadel space]].
+- **[[Shirren Wars]]** (c. 1 to 300 CE): Three centuries of war against the [[Shirren]] hives, ended by the uplift of the [[Vesk]] and the sterilization of [[Suen]]. The war produced the Council's ban on opening uncharted gates.
+- **[[The Uplift of the Vesk]]** (c. 80 CE): The [[Skittermander]] decision to arm the [[Vesk]] against the hives. It saved the galaxy and armed its next great enemy.
+- **[[The Fall of Suen]]** (300 CE): The final campaign of the [[Shirren Wars]], in which [[Suen]] was sterilized from orbit and the [[Shirren]] were believed extinct.
+- **[[The Vesk Rebellions]]** (c. 700 to 800 CE): The [[Vesk]] conquest of worlds across [[Citadel Space|Citadel space]], the greatest threat the [[Citadel]] had yet faced.
+- **[[The Genophage]]** (c. 800 CE): The [[Skittermander]] biological weapon, deployed by the [[Shobhad]], that rendered nearly all [[Vesk]] births stillborn and ended the Rebellions.
+- **[[Morning War]]** (c. 1900 CE): The [[Kasatha]] war against their own [[Geth]], ending in the [[Kasatha]] expulsion from [[Rannoch]] and the birth of the [[Migrant Fleet]].
+- **[[The Waves of Evacuation]]** (1985 CE): The [[Barathu]] rescue of the [[Gnome|Gnomes]] from dying [[Rakhana]], and the Abandonment of those left behind.
+- **[[First Contact War]]** (2157 CE): [[Human]] expansion through the [[Warp Gates]] meets the [[Shobhad|Shobhad Hierarchy]], ending in peace and a human [[Embassy|embassy]] on the [[Citadel]].
+- **[[The Expansion of Humanity]]** (2026 to 2165 CE): Humanity's rise from a single world to a galactic power, from the first lunar outposts and the [[The Precursors|Precursor]] cache on Mars to the Charon Gate and the [[Embassy|embassy]] on the [[Citadel]].
+
+## See also
+
+- [[The Discovery of the Citadel]]
+- [[The Founding of the Citadel Council]]
+- [[Shirren Wars]]
+- [[The Vesk Rebellions]]
+- [[The Genophage]]
+- [[Morning War]]
+- [[The Expansion of Humanity]]
+- [[First Contact War]]
