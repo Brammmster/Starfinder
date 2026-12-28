@@ -8,7 +8,7 @@ Followers: "Pirates, smugglers, raiders, and voidfarers, chiefly in the [[Termin
 Headquarters: "None; her shrines travel with her crews"
 Holy Sites: "No fixed temples; shipboard shrines and hidden ports"
 ---
-![[Besmara.png|300]]
+![[public/attatchments/religions/besmara.png|300]]
 
 | Besmara | |
 | --- | --- |

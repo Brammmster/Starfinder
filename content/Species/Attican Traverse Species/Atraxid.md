@@ -9,7 +9,7 @@ council ambassador: "None"
 aliases:
   - Atraxids
 ---
-![[Atraxid.png|300]]
+![[public/attatchments/species/atraxid.png|300]]
 
 | Atraxid | |
 | --- | --- |

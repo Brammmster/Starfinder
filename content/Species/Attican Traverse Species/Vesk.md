@@ -7,7 +7,7 @@ Leader: None; the clans answer only to their own chieftains
 Homeworld: "[[Tuchanka]]"
 council ambassador: None
 ---
-![[vesk2.png|300]]
+![[public/attatchments/species/vesk2.png|300]]
 
 | Vesk | |
 | --- | --- |

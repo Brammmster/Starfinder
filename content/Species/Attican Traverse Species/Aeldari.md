@@ -7,7 +7,7 @@ Leader: The Aeldari Conclaves
 Homeworld: "[[Feros]]"
 council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
 ---
-![[aeldari.png|300]]
+![[public/attatchments/species/aeldari.png|300]]
 
 | Aeldari | |
 | --- | --- |

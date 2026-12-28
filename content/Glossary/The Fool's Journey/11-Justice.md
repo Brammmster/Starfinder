@@ -3,7 +3,7 @@ tags:
   - Tarot
   - Major-Arcana
 ---
-![[justice.png]]
+![[public/attatchments/arcana/justice.png]]
 # 11-Justice
 
 The Fool must now decide what this vision means to him personally. He looks back over his life to trace the **cause and effect** relationships that have brought him to this point. He takes **responsibility** for his past actions so he can make amends and ensure a more honest course for the future. The demands of **Justice** (11) must be served so that he can wipe the slate clean.

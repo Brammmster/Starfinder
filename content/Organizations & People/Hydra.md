@@ -12,7 +12,7 @@ Founded: Unknown; the name first appears in the years after the [[First Contact 
 aliases:
   - The Hydra
 ---
-![[Hydra.png|300]]
+![[public/attatchments/organisations/hydra.png|300]]
 
 | Hydra | |
 | --- | --- |

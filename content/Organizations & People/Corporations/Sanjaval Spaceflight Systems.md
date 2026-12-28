@@ -9,7 +9,7 @@ Members: Shipwrights, engineers, and foundry crews
 Affiliation: None; Sanjaval sells to any buyer
 Founded: During the element zero boom on Mars
 ---
-![[Wayfinders.png|300]]
+![[public/attatchments/organisations/wayfinders.png|300]]
 
 | Sanjaval Spaceflight Systems | |
 | --- | --- |

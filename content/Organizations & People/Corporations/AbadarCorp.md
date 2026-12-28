@@ -10,7 +10,7 @@ Members: Millions of employees and franchisees
 Affiliation: "The faith of [[Abadar]]; Citadel Space"
 Founded: Before the Citadel Conventions; the company's charter is older than the Citadel
 ---
-![[AbadarCorp.png|300]]
+![[public/attatchments/corporations/abadarcorp.png|300]]
 
 | AbadarCorp | |
 | --- | --- |

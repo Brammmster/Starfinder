@@ -7,7 +7,7 @@ Leader: "The Queens, absolute hive rule"
 Homeworld: "[[Suen]]"
 council ambassador: "None"
 ---
-![[shirren.png|300]]
+![[public/attatchments/species/shirren.png|300]]
 
 | Shirren | |
 | --- | --- |

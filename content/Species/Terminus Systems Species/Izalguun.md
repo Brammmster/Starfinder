@@ -7,7 +7,7 @@ Leader: "Elder councils; the vault-wardens of the ice"
 Homeworld: "[[Garvug]]"
 council ambassador: "None"
 ---
-![[izalguun.png|300]]
+![[public/attatchments/species/izalguun.png|300]]
 
 | Izalguun | |
 | --- | --- |

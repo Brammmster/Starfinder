@@ -9,7 +9,7 @@ council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
 aliases:
   - Bantrids
 ---
-![[Bantrid.png|300]]
+![[public/attatchments/species/bantrid.png|300]]
 
 | Bantrid | |
 | --- | --- |

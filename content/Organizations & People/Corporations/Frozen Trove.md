@@ -9,7 +9,7 @@ Members: Bioengineers, cyberneticists, and test subjects
 Affiliation: None; it sells to anyone with credit
 Founded: A Noverian biotech firm, now one of the Terminus Systems' most secretive corporations
 ---
-![[Frozen Trove.png|300]]
+![[frozen trove.png|300]]
 
 | Frozen Trove | |
 | --- | --- |

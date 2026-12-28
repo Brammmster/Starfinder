@@ -7,7 +7,7 @@ Leader: The Illuminated Primacy
 Homeworld: "[[Kahje]]"
 council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]; the Illuminated Primacy holds no Council seat"
 ---
-![[barathu.png|200]]
+![[public/attatchments/species/barathu.png|200]]
 
 | Barathu | |
 | --- | --- |

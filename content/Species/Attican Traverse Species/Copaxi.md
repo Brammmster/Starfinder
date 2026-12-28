@@ -9,7 +9,7 @@ council ambassador: "None"
 aliases:
   - Copaxis
 ---
-![[copaxi.png|300]]
+![[public/attatchments/species/copaxi.png|300]]
 
 | Copaxi | |
 | --- | --- |

@@ -10,7 +10,7 @@ aliases:
   - Grays
   - Collectors
 ---
-![[gray.png|300]]
+![[public/attatchments/species/gray.png|300]]
 
 | Gray | |
 | --- | --- |

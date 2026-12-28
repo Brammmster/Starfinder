@@ -6,7 +6,7 @@ aliases:
   - VI
   - virtual intelligence
 ---
-![[Vi.png|300]]
+![[public/attatchments/vi.png|300]]
 
 A **virtual intelligence**, or **VI**, is a narrow program that imitates judgement within a fixed task. It cannot learn beyond its design, desire anything, or disobey an order, so it is permitted everywhere. A program that becomes self-aware is an [[Artificial Intelligence|artificial intelligence]] instead.
 

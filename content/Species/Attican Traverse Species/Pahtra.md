@@ -7,7 +7,7 @@ Leader: "The Pahtra Hegemony"
 Homeworld: "[[Khar'shan]]"
 council ambassador: "None; the Pahtra Hegemony holds no seat on the [[The Council|Citadel Council]]"
 ---
-![[pahtra2.png|300]]
+![[public/attatchments/species/pahtra2.png|300]]
 
 | Pahtra | |
 | --- | --- |

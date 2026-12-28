@@ -7,7 +7,7 @@ Leader: "The Geth consensus: no central ruler"
 Homeworld: "[[Rannoch]]"
 council ambassador: None
 ---
-![[geth.png|300]]
+![[public/attatchments/species/geth.png|300]]
 
 | Geth | |
 | --- | --- |

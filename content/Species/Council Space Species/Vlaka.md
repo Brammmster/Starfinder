@@ -7,7 +7,7 @@ Leader: None; each settlement and circle governs its own affairs
 Homeworld: "[[Lajok]]"
 council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
 ---
-![[Vlaka.png|300]]
+![[public/attatchments/species/vlaka.png|300]]
 
 | Vlaka | |
 | --- | --- |

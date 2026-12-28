@@ -9,7 +9,7 @@ council ambassador: "None"
 aliases:
   - Binnaquids
 ---
-![[Binnaquid.png|300]]
+![[public/attatchments/species/binnaquid.png|300]]
 
 | Binnaquid | |
 | --- | --- |

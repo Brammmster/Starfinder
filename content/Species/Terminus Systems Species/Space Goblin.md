@@ -11,7 +11,7 @@ aliases:
   - Goblins
   - Goblin
 ---
-![[goblin.png|300]]
+![[public/attatchments/species/goblin.png|300]]
 
 | Space Goblin | |
 | --- | --- |

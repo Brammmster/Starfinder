@@ -3,7 +3,7 @@ tags:
   - Tarot
   - Major-Arcana
 ---
-![[strength.png]]
+![[public/attatchments/arcana/strength.png]]
 # 8-Strength
 
 Over time, life presents the Fool with new challenges, some that cause suffering and disillusionment. He has many occasions to draw on the quality of **Strength** (8). He is pressed to develop his courage and resolve and find the heart to keep going despite setbacks.

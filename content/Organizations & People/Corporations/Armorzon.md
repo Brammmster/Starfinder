@@ -9,7 +9,7 @@ Members: Millions of employees, contractors, and delivery drones
 Affiliation: None; Armorzon sells to anyone
 Founded: By a human entrepreneur, before the First Contact War
 ---
-![[Armorzon.png|400]]
+![[public/attatchments/corporations/armorzon.png|400]]
 
 | Armorzon | |
 | --- | --- |

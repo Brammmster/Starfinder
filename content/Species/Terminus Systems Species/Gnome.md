@@ -7,7 +7,7 @@ Leader: "None; the Gnomes serve the [[Barathu]] as a protectorate"
 Homeworld: "[[Rakhana]]"
 council ambassador: "None; the Gnomes are represented on the [[Citadel]] through the [[Barathu]]"
 ---
-![[gnomes.png|300]]
+![[public/attatchments/species/gnomes.png|300]]
 
 | Gnome | |
 | --- | --- |

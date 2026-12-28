@@ -9,7 +9,7 @@ council ambassador: "None"
 aliases:
   - Ijtikris
 ---
-![[Ijtikri.png|300]]
+![[public/attatchments/species/ijtikri.png|300]]
 
 | Ijtikri | |
 | --- | --- |

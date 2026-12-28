@@ -7,7 +7,7 @@ Leader: The Primarch and the Shobhad Hierarchy
 Homeworld: "[[Palavan]]"
 council member: "A seat on the [[The Council|Citadel Council]]; councillor [place holder]"
 ---
-![[shobhad.png|300]]
+![[public/attatchments/species/shobhad.png|300]]
 
 | Shobhad | |
 | --- | --- |

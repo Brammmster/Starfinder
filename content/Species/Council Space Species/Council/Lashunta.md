@@ -7,7 +7,7 @@ Leader: The Lashunta Republics and the Matriarchs
 Homeworld: "[[Thessia]]"
 council member: "A seat on the [[The Council|Citadel Council]]; councillor [place holder]"
 ---
-![[lashuntas.png|200]]
+![[public/attatchments/species/lashuntas.png|200]]
 
 | Lashunta | |
 | --- | --- |

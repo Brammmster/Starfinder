@@ -26,7 +26,7 @@ Leader: Unknown
 Homeworld: Unknown
 council ambassador: None
 ---
-![[precursor.png|300]]
+![[public/attatchments/species/precursor.png|300]]
 
 | Precursors | |
 | --- | --- |
