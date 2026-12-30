@@ -24,16 +24,17 @@ body[data-slug="index"] .article-title {
 .home-marquee-track {
   display: inline-flex;
   white-space: nowrap;
-  animation: home-marquee-scroll 24s linear infinite;
+  animation: home-marquee-scroll 18s linear infinite;
 }
 
 .home-marquee-track:hover {
   animation-play-state: paused;
 }
 
+// Each copy ends with two non-breaking spaces in content/index.md, which
+// separate "Archive" from the next "Starfinder".
 .home-marquee-track span {
   flex: none;
-  padding-right: 4rem;
 }
 
 @keyframes home-marquee-scroll {

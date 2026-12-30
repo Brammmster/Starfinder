@@ -16,10 +16,10 @@ Space Region: "[[Citadel Space|Council Space]]"
 | Type              | [[Station\|Space Station]]                                                               |
 | Population        | 13.2 million (not including [[Keepers]])                                                 |
 | Government        | The [[The Council\|Citadel Council]]                                                     |
-| Major Species     | [[Lashunta]], [[Skittermander]], [[Shobhad]], and dozens of [[Embassy\|embassy]] peoples |
+| Major Species     | [[Lashunta]], [[Skittermander]], [[Shobhad]], and dozens of [[Embassy\|embassy]] species |
 | Primary Languages | Trade, and countless native tongues                                                      |
 
-The **Citadel** is a colossal deep-space station and the capital of the [[The Council|Citadel Council]]. It was built by the [[The Precursors|Precursors]], and much of how it works remains unexplained.
+The **Citadel** is a colossal deep-space station and the capital of the [[The Council|Citadel Council]]. It was built by the [[The Precursors|Precursors]], howe much of how it works remains unexplained.
 
 Gravity aboard comes from rotation: the Wards pull a comfortable 1.02 standard G's, while the Presidium Ring pulls a light 0.3.
 
