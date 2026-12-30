@@ -39,11 +39,11 @@ The **Citadel** has no natural environment. Every horizon within it is deliberat
 
 The **Wards** are the opposite: dense, vertical, and unceasing. Millions live and work in towers sealed against vacuum, because breathable atmosphere is maintained only a few meters above each walkway, so the towers rise out of the air into open void. There is no artificial night on the Wards, and because of that the commerce rarely stops.
 
-Beneath both lies the superstructure, a labyrinth of corridors, conduits, and [[Keepers|keeper]] tunnels whose true extent no one has ever worked out. Breathable air, gravity, and the station's position are maintained by systems whose workings remain hidden, and only the [[Keepers]] tend them.
+Beneath both lies the superstructure, a labyrinth of corridors, conduits, and [[Keepers|keeper]] tunnels whose true extent no one has ever worked out. Breathable air, gravity, and the station's position are maintained by systems whose workings remain hidden,  only known to the [[Keepers]].
 
 ## History
 
-The [[Lashunta]] were the first race to discover the Citadel, in **580 BCE**, soon after learning to use the [[Warp Gates]]. The [[Skittermander]] joined them shortly, and the [[Ysoki]] followed. Other races were contacted by the Lashunta or found the station themselves; each gained an [[Embassy|embassy]] and came under the jurisdiction of the growing [[The Council|Council]]. In time the Council comprised the Lashunta, the Skittermander, and the [[Shobhad]].
+The [[Lashunta]] were the first species to discover the Citadel, in **580 BCE**, soon after learning to use the [[Warp Gates]]. The [[Skittermander]] joined them shortly, and the [[Ysoki]] followed. Other species were contacted by the Lashunta or found the station themselves; each gained an [[Embassy|embassy]] and came under the jurisdiction of the growing [[The Council|Council]]. In time the Council comprised the Lashunta, the Skittermander, and the [[Shobhad]].
 
 The station sits at the junction of a number of [[Warp Gates]] leading to various parts of the galaxy, and it quickly became a hub of activity. It was chosen to house the [[The Council|Citadel Council]], which cemented its importance in the galactic community, and it is accepted as the political and cultural heart of **[[Citadel Space|Citadel space]]**, the unofficial name for all systems under **Citadel species**' control.
 
