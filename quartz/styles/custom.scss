@@ -31,10 +31,11 @@ body[data-slug="index"] .article-title {
   animation-play-state: paused;
 }
 
-// Each copy ends with two non-breaking spaces in content/index.md, which
-// separate "Archive" from the next "Starfinder".
+// The 4rem gap plus the two non-breaking spaces at the end of each copy
+// in content/index.md separate "Archive" from the next "Starfinder".
 .home-marquee-track span {
   flex: none;
+  padding-right: 4rem;
 }
 
 @keyframes home-marquee-scroll {
