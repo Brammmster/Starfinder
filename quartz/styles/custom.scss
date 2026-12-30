@@ -281,12 +281,11 @@ $hologram-pages: 'body:is([data-slug="geography--and--cosmology/citadel/index"],
   border-color: rgba(98, 244, 255, 0.22);
 }
 
-// Images are tinted cyan like a projected hologram.
+// Images keep their original colours; only the frame glows like a hologram.
 #{$hologram-pages} article img {
   border: 1px solid rgba(98, 244, 255, 0.5);
   border-radius: 4px;
   box-shadow: 0 0 22px rgba(60, 220, 240, 0.35);
-  filter: saturate(0.75) hue-rotate(150deg) brightness(1.05) contrast(1.05);
 }
 
 #{$hologram-pages} blockquote {
