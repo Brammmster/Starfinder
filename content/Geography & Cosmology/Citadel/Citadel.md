@@ -2,8 +2,8 @@
 tags:
   - Council-Space
   - Citadel
-Leader:
-Species:
+Leader: "[[Council]]"
+Species: "[[Skittermander]]"
 Starsystem: Widow
 Cluster: Serpent Nebula
 Space Region: "[[Citadel Space|Council Space]]"
