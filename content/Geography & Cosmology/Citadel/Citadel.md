@@ -33,13 +33,6 @@ Gravity aboard comes from rotation: the Wards pull a comfortable 1.02 standard G
 - **Total length (open):** 44.7 km
 - **Diameter (open):** 12.8 km
 
-### Natural environment
-
-The **Citadel** has no natural environment. Every horizon within it is deliberately designed . The **Presidium** is a vast park of lakes, gardens, and open-air corridors beneath a holographic sky. [[Embassy|Embassies]], government offices, and the shops of the wealthy stand among cherry trees and fountains, and its light dims on a fixed twenty-hour cycle, imitating the day and night its residents left behind.
-
-The **Wards** are the opposite: dense, vertical, and unceasing. Millions live and work in towers sealed against vacuum, because breathable atmosphere is maintained only a few meters above each walkway, so the towers rise out of the air into open void. There is no artificial night on the Wards, and because of that the commerce rarely stops.
-
-Beneath both lies the superstructure, a labyrinth of corridors, conduits, and [[Keepers|keeper]] tunnels whose true extent no one has ever worked out. Breathable air, gravity, and the station's position are maintained by systems whose workings remain hidden,  only known to the [[Keepers]].
 
 ## History
 
