@@ -48,3 +48,6 @@ body[data-slug="index"] main.center > hr,
 body[data-slug="index"] main.center > .page-footer {
   order: 3;
 }
+
+/* DEBUG */
+.home-marquee { outline: 3px solid red; min-height: 3rem; }
