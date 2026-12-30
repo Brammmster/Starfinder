@@ -51,9 +51,9 @@ Even after thousands of years of occupation, the **Citadel** keeps many secrets.
 
 ## Layout
 
-The **Citadel** is a massive construct shaped like a pentagram. It consists of a central ring 7.2 kilometers in diameter, from which five arms protrude; each arm is 43.6 km long and 330 m thick. The station can close in on itself when its five arms converge, becoming a long, impenetrable cylinder. It closes only in times of emergency, and normally it keeps its open appearance.
+The **Citadel** is a massive construct shaped like a pentagram. It consists of a central ring 7.2 kilometers in diameter, from which five arms project outward. Each arm is 43.6 km long and 330 m thick. The station can close in on itself when its five arms converge, becoming a long, impenetrable cylinder. It closes only in times of emergency, and normally it keeps its open appearance.
 
-The central ring and the five arms hold the **Presidium** and the **Wards**, respectively. The spaceports also lie on the central ring; that ring is the center of rotation, and so it is easier for ships to reach when docking. The **Citadel** has a labyrinthine interior superstructure, accessible through [[Keepers|keeper]] tunnels.
+The central ring and the five arms hold the **Presidium** and the **Wards**, respectively. The spaceports also lie on the central ring, that ring is the center of rotation, and so it is easier for ships to reach when docking. The **Citadel** has a labyrinthine interior superstructure, accessible through [[Keepers|keeper]] tunnels.
 
 ### Presidium
 
