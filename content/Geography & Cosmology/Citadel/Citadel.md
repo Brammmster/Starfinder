@@ -8,16 +8,16 @@ Starsystem: Widow
 Cluster: Serpent Nebula
 Space Region: "[[Citadel Space|Council Space]]"
 ---
-| Citadel | |
-| --- | --- |
-| Cluster | [[Serpent Nebula]] |
-| System | Widow System |
-| Star | Widow |
-| Type | [[Station\|Space Station]] |
-| Population | 13.2 million (not including [[Keepers]]) |
-| Government | The [[The Council\|Citadel Council]] |
-| Major Species | [[Lashunta]], [[Skittermander]], [[Shobhad]], and dozens of [[Embassy\|embassy]] peoples |
-| Primary Languages | Trade, and countless native tongues |
+| Citadel           |                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------- |
+| Cluster           | [[Serpent Nebula]]                                                                       |
+| System            | Widow System                                                                             |
+| Star              | Widow                                                                                    |
+| Type              | [[Station\|Space Station]]                                                               |
+| Population        | 13.2 million (not including [[Keepers]])                                                 |
+| Government        | The [[The Council\|Citadel Council]]                                                     |
+| Major Species     | [[Lashunta]], [[Skittermander]], [[Shobhad]], and dozens of [[Embassy\|embassy]] peoples |
+| Primary Languages | Trade, and countless native tongues                                                      |
 
 The **Citadel** is a colossal deep-space station and the capital of the [[The Council|Citadel Council]]. It was built by the [[The Precursors|Precursors]], and much of how it works remains unexplained.
 
