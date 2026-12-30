@@ -85,12 +85,15 @@ body[data-slug="index"] main.center > .page-footer {
 }
 
 // ============================================================
-// Hologram test page
-// The slug in this selector is the only page with the hologram look.
-// To move or extend it, change the slug (or duplicate the block).
-// The Citadel page slug is "geography--and--cosmology/citadel/index".
+// Hologram pages
+// Every page matching $hologram-pages gets the hologram look.
+// - Citadel: exact slug
+// - The Alliance folder: prefix match, so every page inside it is included
+// - Human species page: exact slug
 // ============================================================
-body[data-slug="geography--and--cosmology/citadel/index"] {
+$hologram-pages: 'body:is([data-slug="geography--and--cosmology/citadel/index"], [data-slug^="organizations--and--people/the-alliance"], [data-slug="species/council-space-species/human"])';
+
+#{$hologram-pages} {
   --light: #03151b;
   --lightgray: #0a2a33;
   --gray: #57aebb;
@@ -110,7 +113,7 @@ body[data-slug="geography--and--cosmology/citadel/index"] {
 }
 
 // Drawing sweep that travels down the screen.
-body[data-slug="geography--and--cosmology/citadel/index"] #quartz-body::before {
+#{$hologram-pages} #quartz-body::before {
   content: "";
   position: fixed;
   left: 0;
@@ -138,7 +141,7 @@ body[data-slug="geography--and--cosmology/citadel/index"] #quartz-body::before {
 }
 
 // Scanlines over the viewport.
-body[data-slug="geography--and--cosmology/citadel/index"] #quartz-body::after {
+#{$hologram-pages} #quartz-body::after {
   content: "";
   position: fixed;
   inset: 0;
@@ -163,7 +166,7 @@ body[data-slug="geography--and--cosmology/citadel/index"] #quartz-body::after {
 }
 
 // Faint projector flicker on the content column.
-body[data-slug="geography--and--cosmology/citadel/index"] main.center {
+#{$hologram-pages} main.center {
   animation: holo-flicker 9s steps(1) infinite;
 }
 
@@ -185,19 +188,19 @@ body[data-slug="geography--and--cosmology/citadel/index"] main.center {
 }
 
 // Glowing headings and title, with a chromatic split on the title.
-body[data-slug="geography--and--cosmology/citadel/index"] :is(h1, h2, h3, h4, h5, h6) {
+#{$hologram-pages} :is(h1, h2, h3, h4, h5, h6) {
   color: var(--dark);
   text-shadow:
     0 0 8px rgba(98, 244, 255, 0.55),
     0 0 26px rgba(98, 244, 255, 0.35);
 }
 
-body[data-slug="geography--and--cosmology/citadel/index"] h2 {
+#{$hologram-pages} h2 {
   border-bottom: 1px solid rgba(98, 244, 255, 0.28);
   padding-bottom: 0.2rem;
 }
 
-body[data-slug="geography--and--cosmology/citadel/index"] .article-title {
+#{$hologram-pages} .article-title {
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--dark);
@@ -231,16 +234,16 @@ body[data-slug="geography--and--cosmology/citadel/index"] .article-title {
 }
 
 // Faint glow on body text, stronger on links.
-body[data-slug="geography--and--cosmology/citadel/index"] article :is(p, li, td, th) {
+#{$hologram-pages} article :is(p, li, td, th) {
   text-shadow: 0 0 10px rgba(98, 244, 255, 0.16);
 }
 
-body[data-slug="geography--and--cosmology/citadel/index"] a {
+#{$hologram-pages} a {
   color: #7bf8ff;
   text-shadow: 0 0 7px rgba(98, 244, 255, 0.45);
 }
 
-body[data-slug="geography--and--cosmology/citadel/index"] a:hover {
+#{$hologram-pages} a:hover {
   color: #ffffff;
   text-shadow:
     0 0 10px rgba(98, 244, 255, 0.9),
@@ -248,7 +251,7 @@ body[data-slug="geography--and--cosmology/citadel/index"] a:hover {
 }
 
 // The article sits in a translucent projector panel.
-body[data-slug="geography--and--cosmology/citadel/index"] main.center > article {
+#{$hologram-pages} main.center > article {
   border: 1px solid rgba(98, 244, 255, 0.22);
   border-radius: 10px;
   padding: 1.5rem 1.75rem;
@@ -259,7 +262,7 @@ body[data-slug="geography--and--cosmology/citadel/index"] main.center > article 
 }
 
 // Tables read as glowing data panels.
-body[data-slug="geography--and--cosmology/citadel/index"] article .table-container {
+#{$hologram-pages} article .table-container {
   border: 1px solid rgba(98, 244, 255, 0.35);
   border-radius: 8px;
   background: rgba(5, 32, 40, 0.5);
@@ -268,25 +271,25 @@ body[data-slug="geography--and--cosmology/citadel/index"] article .table-contain
     inset 0 0 26px rgba(60, 220, 240, 0.08);
 }
 
-body[data-slug="geography--and--cosmology/citadel/index"] article th {
+#{$hologram-pages} article th {
   background: rgba(60, 220, 240, 0.14);
   color: var(--dark);
   text-shadow: 0 0 8px rgba(98, 244, 255, 0.5);
 }
 
-body[data-slug="geography--and--cosmology/citadel/index"] article :is(td, th, tr) {
+#{$hologram-pages} article :is(td, th, tr) {
   border-color: rgba(98, 244, 255, 0.22);
 }
 
 // Images are tinted cyan like a projected hologram.
-body[data-slug="geography--and--cosmology/citadel/index"] article img {
+#{$hologram-pages} article img {
   border: 1px solid rgba(98, 244, 255, 0.5);
   border-radius: 4px;
   box-shadow: 0 0 22px rgba(60, 220, 240, 0.35);
   filter: saturate(0.75) hue-rotate(150deg) brightness(1.05) contrast(1.05);
 }
 
-body[data-slug="geography--and--cosmology/citadel/index"] blockquote {
+#{$hologram-pages} blockquote {
   border-left: 2px solid rgba(98, 244, 255, 0.6);
   background: rgba(60, 220, 240, 0.06);
   box-shadow: 0 0 18px rgba(60, 220, 240, 0.12);
