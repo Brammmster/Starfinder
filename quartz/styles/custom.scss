@@ -2,18 +2,53 @@
 
 // put your custom CSS here!
 
-// Home page: the scrolling title is a <marquee> element in content/index.md.
+// Home page: the scrolling title is a repeating ticker in content/index.md.
 // Hide the normal frontmatter title there so it is not shown twice.
 body[data-slug="index"] .article-title {
   display: none;
 }
 
+// Seamless ticker: the track holds four copies of the title and slides left
+// by half its width, so the second pair lands exactly where the first began.
+// The line is always full: no blank gap when the text loops.
 .home-marquee {
   display: block;
+  overflow: hidden;
   margin: 2rem 0 1rem;
+  white-space: nowrap;
   font-size: clamp(1.5rem, 4vw, 2.5rem);
   font-weight: 700;
   line-height: 1.2;
+}
+
+.home-marquee-track {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: home-marquee-scroll 24s linear infinite;
+}
+
+.home-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.home-marquee-track span {
+  flex: none;
+  padding-right: 4rem;
+}
+
+@keyframes home-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-marquee-track {
+    animation: none;
+  }
 }
 
 // Home page: put the date and read time directly below the marquee title.
@@ -47,4 +82,213 @@ body[data-slug="index"] .content-meta {
 body[data-slug="index"] main.center > hr,
 body[data-slug="index"] main.center > .page-footer {
   order: 3;
+}
+
+// ============================================================
+// Hologram test page
+// The slug in this selector is the only page with the hologram look.
+// To move or extend it, change the slug (or duplicate the block).
+// The Citadel page slug is "geography--and--cosmology/citadel/index".
+// ============================================================
+body[data-slug="geography--and--cosmology/citadel/index"] {
+  --light: #03151b;
+  --lightgray: #0a2a33;
+  --gray: #57aebb;
+  --darkgray: #a9f4ff;
+  --dark: #e6feff;
+  --secondary: #62f4ff;
+  --tertiary: #8dffdc;
+  --highlight: rgba(98, 244, 255, 0.16);
+  --textHighlight: rgba(98, 244, 255, 0.32);
+
+  background-color: #03151b;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(0, 190, 215, 0.22), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(98, 244, 255, 0.045) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(90deg, rgba(98, 244, 255, 0.045) 0 1px, transparent 1px 48px);
+  background-attachment: fixed;
+}
+
+// Drawing sweep that travels down the screen.
+body[data-slug="geography--and--cosmology/citadel/index"] #quartz-body::before {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: -30vh;
+  height: 30vh;
+  z-index: 998;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(98, 244, 255, 0.07) 60%,
+    rgba(98, 244, 255, 0.16)
+  );
+  animation: holo-sweep 7s linear infinite;
+}
+
+@keyframes holo-sweep {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(160vh);
+  }
+}
+
+// Scanlines over the viewport.
+body[data-slug="geography--and--cosmology/citadel/index"] #quartz-body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.22) 0 1px,
+    transparent 1px 3px
+  );
+  opacity: 0.55;
+  animation: holo-scanlines 10s linear infinite;
+}
+
+@keyframes holo-scanlines {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(6px);
+  }
+}
+
+// Faint projector flicker on the content column.
+body[data-slug="geography--and--cosmology/citadel/index"] main.center {
+  animation: holo-flicker 9s steps(1) infinite;
+}
+
+@keyframes holo-flicker {
+  0%,
+  90%,
+  92%,
+  95%,
+  97%,
+  100% {
+    opacity: 1;
+  }
+  91% {
+    opacity: 0.86;
+  }
+  96% {
+    opacity: 0.92;
+  }
+}
+
+// Glowing headings and title, with a chromatic split on the title.
+body[data-slug="geography--and--cosmology/citadel/index"] :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--dark);
+  text-shadow:
+    0 0 8px rgba(98, 244, 255, 0.55),
+    0 0 26px rgba(98, 244, 255, 0.35);
+}
+
+body[data-slug="geography--and--cosmology/citadel/index"] h2 {
+  border-bottom: 1px solid rgba(98, 244, 255, 0.28);
+  padding-bottom: 0.2rem;
+}
+
+body[data-slug="geography--and--cosmology/citadel/index"] .article-title {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--dark);
+  text-shadow:
+    -1.5px 0 rgba(255, 47, 146, 0.45),
+    1.5px 0 rgba(98, 244, 255, 0.65),
+    0 0 16px rgba(98, 244, 255, 0.85),
+    0 0 48px rgba(98, 244, 255, 0.5);
+  animation: holo-title-flicker 5s infinite;
+}
+
+@keyframes holo-title-flicker {
+  0%,
+  7%,
+  11%,
+  100% {
+    opacity: 1;
+  }
+  8%,
+  10% {
+    opacity: 0.55;
+  }
+  42% {
+    opacity: 1;
+  }
+  43% {
+    opacity: 0.7;
+  }
+  44% {
+    opacity: 1;
+  }
+}
+
+// Faint glow on body text, stronger on links.
+body[data-slug="geography--and--cosmology/citadel/index"] article :is(p, li, td, th) {
+  text-shadow: 0 0 10px rgba(98, 244, 255, 0.16);
+}
+
+body[data-slug="geography--and--cosmology/citadel/index"] a {
+  color: #7bf8ff;
+  text-shadow: 0 0 7px rgba(98, 244, 255, 0.45);
+}
+
+body[data-slug="geography--and--cosmology/citadel/index"] a:hover {
+  color: #ffffff;
+  text-shadow:
+    0 0 10px rgba(98, 244, 255, 0.9),
+    0 0 28px rgba(98, 244, 255, 0.6);
+}
+
+// The article sits in a translucent projector panel.
+body[data-slug="geography--and--cosmology/citadel/index"] main.center > article {
+  border: 1px solid rgba(98, 244, 255, 0.22);
+  border-radius: 10px;
+  padding: 1.5rem 1.75rem;
+  background: linear-gradient(180deg, rgba(8, 45, 56, 0.55), rgba(3, 21, 27, 0.35));
+  box-shadow:
+    0 0 34px rgba(60, 220, 240, 0.14),
+    inset 0 0 42px rgba(60, 220, 240, 0.06);
+}
+
+// Tables read as glowing data panels.
+body[data-slug="geography--and--cosmology/citadel/index"] article .table-container {
+  border: 1px solid rgba(98, 244, 255, 0.35);
+  border-radius: 8px;
+  background: rgba(5, 32, 40, 0.5);
+  box-shadow:
+    0 0 26px rgba(60, 220, 240, 0.18),
+    inset 0 0 26px rgba(60, 220, 240, 0.08);
+}
+
+body[data-slug="geography--and--cosmology/citadel/index"] article th {
+  background: rgba(60, 220, 240, 0.14);
+  color: var(--dark);
+  text-shadow: 0 0 8px rgba(98, 244, 255, 0.5);
+}
+
+body[data-slug="geography--and--cosmology/citadel/index"] article :is(td, th, tr) {
+  border-color: rgba(98, 244, 255, 0.22);
+}
+
+// Images are tinted cyan like a projected hologram.
+body[data-slug="geography--and--cosmology/citadel/index"] article img {
+  border: 1px solid rgba(98, 244, 255, 0.5);
+  border-radius: 4px;
+  box-shadow: 0 0 22px rgba(60, 220, 240, 0.35);
+  filter: saturate(0.75) hue-rotate(150deg) brightness(1.05) contrast(1.05);
+}
+
+body[data-slug="geography--and--cosmology/citadel/index"] blockquote {
+  border-left: 2px solid rgba(98, 244, 255, 0.6);
+  background: rgba(60, 220, 240, 0.06);
+  box-shadow: 0 0 18px rgba(60, 220, 240, 0.12);
 }
