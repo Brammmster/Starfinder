@@ -202,7 +202,6 @@ body[data-slug="geography--and--cosmology/citadel/index"] .article-title {
   letter-spacing: 0.12em;
   color: var(--dark);
   text-shadow:
-    -1.5px 0 rgba(255, 47, 146, 0.45),
     1.5px 0 rgba(98, 244, 255, 0.65),
     0 0 16px rgba(98, 244, 255, 0.85),
     0 0 48px rgba(98, 244, 255, 0.5);
@@ -291,4 +290,80 @@ body[data-slug="geography--and--cosmology/citadel/index"] blockquote {
   border-left: 2px solid rgba(98, 244, 255, 0.6);
   background: rgba(60, 220, 240, 0.06);
   box-shadow: 0 0 18px rgba(60, 220, 240, 0.12);
+}
+
+// ============================================================
+// Clickable image map
+// Usage: wrap an image in <div class="map-explorer"> and add
+// <a class="map-hotspot" href="..." style="left: X%; top: Y%">
+// circles over it. The circles are positioned in percent of the
+// image, so they stay aligned when the image scales.
+// ============================================================
+.map-explorer {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 820px;
+  margin: 1.5rem auto;
+}
+
+.map-explorer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 10px;
+}
+
+.map-hotspot {
+  position: absolute;
+  width: 4%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.map-hotspot:hover,
+.map-hotspot:focus-visible {
+  border-color: #7bf8ff;
+  background: radial-gradient(circle, rgba(123, 248, 255, 0.32), transparent 70%);
+  box-shadow:
+    0 0 14px rgba(123, 248, 255, 0.8),
+    inset 0 0 10px rgba(123, 248, 255, 0.5);
+  outline: none;
+}
+
+// Name label shown above a hot-spot on hover or keyboard focus.
+.map-hotspot::after {
+  content: attr(data-name);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%) translateY(4px);
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  background: var(--dark);
+  color: var(--light);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.15s ease,
+    transform 0.15s ease;
+  z-index: 10;
+}
+
+.map-hotspot:hover::after,
+.map-hotspot:focus-visible::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }

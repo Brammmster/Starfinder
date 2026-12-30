@@ -33,7 +33,7 @@ The map below shows the clusters, nebulae, and stations of the galaxy and the ro
 <a class="map-hotspot" href="../glossary/armstrong-nebula" aria-label="Armstrong Nebula" title="Armstrong Nebula" data-name="Armstrong Nebula" style="left: 93.46%; top: 49.90%;"></a>
 <a class="map-hotspot" href="../glossary/maroon-sea" aria-label="Maroon Sea" title="Maroon Sea" data-name="Maroon Sea" style="left: 79.00%; top: 50.00%;"></a>
 <a class="map-hotspot" href="../glossary/minos-wasteland" aria-label="Minos Wasteland" title="Minos Wasteland" data-name="Minos Wasteland" style="left: 19.63%; top: 51.76%;"></a>
-<a class="map-hotspot" href="../glossary/attrican-beta" aria-label="Attican Beta" title="Attican Beta" data-name="Attican Beta" style="left: 85.06%; top: 52.34%;"></a>
+<a class="map-hotspot" href="../glossary/attican-beta" aria-label="Attican Beta" title="Attican Beta" data-name="Attican Beta" style="left: 85.06%; top: 52.34%;"></a>
 <a class="map-hotspot" href="../glossary/styx-theta" aria-label="Styx Theta" title="Styx Theta" data-name="Styx Theta" style="left: 60.55%; top: 52.73%;"></a>
 <a class="map-hotspot" href="../glossary/argos-rho" aria-label="Argos Rho" title="Argos Rho" data-name="Argos Rho" style="left: 67.97%; top: 56.84%;"></a>
 <a class="map-hotspot" href="../glossary/voyager-cluster" aria-label="Voyager Cluster" title="Voyager Cluster" data-name="Voyager Cluster" style="left: 94.04%; top: 57.42%;"></a>
