@@ -321,7 +321,7 @@ $holo-image-page: 'body[data-slug="glossary/the-fool\'s-journey/0-the-fool"]';
 
 #{$holo-image-page} .image-embed img {
   display: block;
-  filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(7) brightness(1.15) contrast(1.05);
+  filter: grayscale(1) invert(1) sepia(1) hue-rotate(145deg) saturate(8) brightness(1.25) contrast(1.1);
   animation: holo-image-flicker 6s steps(1) infinite;
 }
 
