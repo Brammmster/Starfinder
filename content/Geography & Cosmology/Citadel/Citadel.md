@@ -68,7 +68,7 @@ Numerous skyscrapers rise from the superstructure, sealed against vacuum, becaus
 
 ### Duct rats
 
-**Duct Rats** are poor, homeless children of the **Citadel** who travel in the station's ventilation system. They often die by sudden deadfalls, lacerations from fan blades, starvation, or suffocation when exposed to open vacuum, and often they are simply never found. Assassins and information brokers sometimes use duct rats to gather intelligence on the Citadel.
+**Duct Rats** are poor, homeless children of the **Citadel** who travel in the station's ventilation system. They often die by sudden deadfalls, lacerations from fan blades, starvation, or suffocation when exposed to open vacuum, and often they are simply never found. Assassins and information brokers sometimes use **duct rats** to gather intelligence on the Citadel.
 
 ### [[Keepers]]
 
