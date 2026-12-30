@@ -13,4 +13,4 @@ At the start of his trip, the Fool is a newborn - **fresh, open and spontaneous*
 
 The Fool stands somewhat outside the rest of the major arcana. Zero is an unusual number. It rests in the exact middle of the number system - poised between the positive and negative. At birth, the Fool is set in the middle of his own individual universe. He is strangely empty (as is zero), but imbued with a desire to go forth and learn. This undertaking would seem to be **folly**, but is it?
 
-**Next:** [[1-The Magician|The Magician]]
+**Next:** [[1 - The Magician|The Magician]]

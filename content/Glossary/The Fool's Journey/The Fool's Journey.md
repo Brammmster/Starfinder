@@ -14,10 +14,10 @@ tags:
 
 | No. | Card | Stage |
 | --- | --- | --- |
-| 0 | [[0-The Fool\|The Fool]] | Beginnings, innocence, the leap into life |
-| 1 | [[1-The Magician\|The Magician]] | Will, conscious power, creative impulse |
-| 2 | [[2-The High Priestess\|The High Priestess]] | The unconscious, potential, the Shadow |
-| 3 | [[3-The Empress\|The Empress]] | Nature, the senses, abundance |
+| 0 | [[0 - The Fool\|The Fool]] | Beginnings, innocence, the leap into life |
+| 1 | [[1 - The Magician\|The Magician]] | Will, conscious power, creative impulse |
+| 2 | [[2 - The High Priestess\|The High Priestess]] | The unconscious, potential, the Shadow |
+| 3 | [[3 - The Empress\|The Empress]] | Nature, the senses, abundance |
 | 4 | [[4-The Emperor\|The Emperor]] | Structure, authority, order |
 | 5 | [[5-The Hierophant\|The Hierophant]] | Tradition, belief, belonging |
 | 6 | [[6-The Lovers\|The Lovers]] | Relationship, love, friendship, chosen values |

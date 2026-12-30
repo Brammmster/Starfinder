@@ -13,4 +13,4 @@ Positive and negative do not mean good and bad. Those are human distinctions, an
 
 The negative side may be viewed as the **Shadow**. Without shadows there is no seeing the light, and without a ground of potential there is nothing to create. The Fool learns this at the outset: the world he is about to enter holds what he can see and what he can only sense, and both are real.
 
-**Previous:** [[1-The Magician|The Magician]] · **Next:** [[3-The Empress|The Empress]]
+**Previous:** [[1 - The Magician|The Magician]] · **Next:** [[3 - The Empress|The Empress]]
