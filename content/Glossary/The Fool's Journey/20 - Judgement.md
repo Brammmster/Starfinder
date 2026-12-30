@@ -4,7 +4,7 @@ tags:
   - Major-Arcana
 ---
 ![[judgement.png]]
-# 20-Judgement
+# 20 - Judgement
 
 The Fool has been **reborn**. His false, ego-self has been shed, allowing his radiant, true self to manifest. He has discovered that joy, not fear, is at life's center.
 
@@ -14,4 +14,4 @@ It is time for the Fool to make a deeper **Judgement** (20) about his life. His 
 
 The angel on Card 20 is the Fool's Higher Self **calling** him to rise up and fulfill his promise. He discovers his true vocation - his reason for entering this life. Doubts and hesitations vanish, and he is ready to follow his dream.
 
-**Previous:** [[19-The Sun|The Sun]] · **Next:** [[21-The World|The World]]
+**Previous:** [[19 - The Sun|The Sun]] · **Next:** [[21 - The World|The World]]

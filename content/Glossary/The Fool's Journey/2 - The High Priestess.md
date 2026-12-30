@@ -5,7 +5,7 @@ tags:
   - TheHighPriestess
 ---
 ![[the high priestress.png]]
-# 2-The High Priestess
+# 2 - The High Priestess
 
 **The High Priestess** is the **negative** side of the pair that frames the perceived world. She is the **mysterious unconscious**. She is the **fertile ground** in which creative events occur. She is **unrealized potential**, still waiting for an active principle to bring it into expression.
 

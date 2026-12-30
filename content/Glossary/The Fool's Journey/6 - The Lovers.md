@@ -5,7 +5,7 @@ tags:
   - TheLovers
 ---
 ![[the lovers.png]]
-# 6-The Lovers
+# 6 - The Lovers
 
 
 
@@ -19,4 +19,4 @@ That yearning is not only romantic. The card speaks to every bond in which two p
 
 The Fool also needs to decide upon his **own beliefs**. It is well enough to conform while he learns and grows, but at some point, he must determine his own **values** if he is to be true to himself. He must start to question received opinion.
 
-**Previous:** [[5-The Hierophant|The Hierophant]] · **Next:** [[7-The Chariot|The Chariot]]
+**Previous:** [[5 - The Hierophant|The Hierophant]] · **Next:** [[7 - The Chariot|The Chariot]]

@@ -5,7 +5,7 @@ tags:
   - TheFool
 ---
 ![[the fool.png]]
-# 0-The Fool
+# 0 - The Fool
 
 We begin with the Fool (0), a card of **beginnings**. The Fool stands for each of us as we begin our journey of life. He is a fool because only a simple soul has the innocent **faith** to undertake such a journey with all its hazards and pain.
 

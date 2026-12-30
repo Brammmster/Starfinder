@@ -5,7 +5,7 @@ tags:
   - TheEmpress
 ---
 ![[the empress.png]]
-# 3-The Empress
+# 3 - The Empress
 
 As he grows, the Fool becomes more and more aware of his surroundings. As with most babies, he first recognizes his **Mother** - the warm, loving woman who nourishes and cares for him. He also comes to know Mother Earth, who nurtures him in a larger sense.
 

@@ -5,7 +5,7 @@ tags:
   - TheMagician
 ---
 ![[the magician.png]]
-# 1-The Magician
+# 1 - The Magician
 
 **The Magician** is the **positive** side of the first pair of forces the Fool encounters. On setting out, the Fool meets the Magician and the High Priestess at once. Together they are the great balancing forces that make up the perceived world. The material universe works this way: name any part of experience, and its opposite rises to meet it.
 
