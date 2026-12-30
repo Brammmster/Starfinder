@@ -1,3 +1,17 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Home page: the scrolling title is a <marquee> element in content/index.md.
+// Hide the normal frontmatter title there so it is not shown twice.
+body[data-slug="index"] .article-title {
+  display: none;
+}
+
+.home-marquee {
+  display: block;
+  margin: 2rem 0 1rem;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
