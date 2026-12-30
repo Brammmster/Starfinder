@@ -84,6 +84,13 @@ body[data-slug="index"] main.center > .page-footer {
   order: 3;
 }
 
+// The Fool's Journey folder page already lists every card in its own table,
+// so hide the automatic folder listing under the note; otherwise the cards
+// appear twice on the page.
+body[data-slug="glossary/the-fool's-journey/index"] .page-listing {
+  display: none;
+}
+
 // ============================================================
 // Hologram theme, applied to the whole site.
 // Every page has a body[data-slug], so this selector matches all of them.
