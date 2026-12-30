@@ -13,4 +13,4 @@ A Hierophant is someone who interprets arcane knowledge and mysteries. On Card 5
 
 The child is trained in all the practices of his society and becomes part of a particular culture and worldview. He learns to identify with a **group** and discovers a sense of belonging. He enjoys learning the customs of his society and showing how well he can **conform** to them.
 
-**Previous:** [[4-The Emperor|The Emperor]] · **Next:** [[6-The Lovers|The Lovers]]
+**Previous:** [[4 - The Emperor|The Emperor]] · **Next:** [[6-The Lovers|The Lovers]]

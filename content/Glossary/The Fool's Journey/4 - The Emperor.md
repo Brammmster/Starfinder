@@ -5,7 +5,7 @@ tags:
   - TheEmperor
 ---
 ![[the emperor.png]]
-# 4-The Emperor
+# 4 - The Emperor
 
 The next person the Fool encounters is the **Father** in the figure of the Emperor (4). He is the representative of **structure** and **authority**. As a baby leaves his mother's arms, he learns that there are patterns to his world. Objects respond in predictable ways that can be explored. The child experiences a new kind of pleasure that comes from discovering order.
 
