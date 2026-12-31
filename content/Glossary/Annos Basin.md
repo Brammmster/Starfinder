@@ -6,7 +6,7 @@ tags:
   - Annos
 ---
 
-The **Annos Basin** is the home cluster of the [[Skittermander]] within [[Citadel Space]]. Its principal world is [[Sur'Kesh]], a [[Garden World]], the Skittermander homeworld, and the seat of the [[Dalatrass]].
+The **Annos Basin** is the home cluster of the [[Skittermander]] within [[Citadel Space]]. Its principal world is [[Sur'Kesh]], a [[Garden World]], the [[Skittermander]] homeworld, and the seat of the [[Dalatrass]].
 
 | Annos Basin | |
 | --- | --- |
