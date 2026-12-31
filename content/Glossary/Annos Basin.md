@@ -17,9 +17,9 @@ The **Annos Basin** is the home cluster of the [[Skittermander]] within [[Citade
 
 ## Notable worlds
 
-| World | Type | Inhabitants | Note |
-| --- | --- | --- | --- |
-| [[Sur'Kesh]] | [[Garden World]] | [[Skittermander]] | Homeworld of the Skittermander and seat of the Dalatrass |
+| World        | Type             | Inhabitants       | Note                                                             |
+| ------------ | ---------------- | ----------------- | ---------------------------------------------------------------- |
+| [[Sur'Kesh]] | [[Garden World]] | [[Skittermander]] | Homeworld of the [[Skittermander]] and seat of the [[Dalatrass]] |
 
 ## See also
 
