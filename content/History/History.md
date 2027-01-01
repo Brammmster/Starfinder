@@ -24,10 +24,11 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
 - **1961 CE:** Yuri Gagarin aboard the Vostok 1 becomes the first [[Human]] to travel in space. Humanity becomes a spacefaring species.
 - **1969 CE:** Apollo 11 lands on Luna. Neil Armstrong becomes the first [[human]] to walk on Luna, and the first [[human]] to walk on an astronomical object other than [[Terra]]
 - **1985 CE:** The [[Barathu]] find dying [[Rakhana]] and evacuate the [[Gnome|Gnomes]]. 
+- 2069 CE: Armstrong Outpost at Shackleton Crater is formally founded as the first [[human]] settlement on Luna, on the 100th anniversary of the first lunar landing.
 - **2148 CE:** [[Human]] prospectors uncover the [[The Precursors|Precursor]] cache beneath the Martian surface. 
 - **2149 CE:** Humanity activates the Charon Gate and founds the [[The Alliance|Systems Alliance]].
 - **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at Shanxi. 
-- **2165 CE:** The [[The Council|Citadel Council]] grants [[Hu]] an [[Embassy|embassy]] on the [[Citadel]].
+- **2165 CE:** The [[The Council|Citadel Council]] grants [[Human|Humanity]] an [[Embassy|embassy]] on the [[Citadel]].
 
 ## Events
 
