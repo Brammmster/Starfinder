@@ -5,7 +5,10 @@ tags:
   - Council-Space-Species
 Leader: The Systems Alliance Parliament
 Homeworld: "[[Terra]]"
-council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]"
+council ambassador: An embassy on the [[Citadel]]; ambassador [place holder]
+aliases:
+  - Humans
+  - Humanity
 ---
 ![[human2.png|300]]
 
