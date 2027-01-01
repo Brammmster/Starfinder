@@ -30,6 +30,7 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
 - **2149 CE:** Following information from the translated data cache on **Mars**, humans discover that **Charon**, **Pluto's** moon, is actually a massive piece of dormant [[The Precursors|Precursor]] technology, a [[Warp Gates|Warp Gate]], encased in ice. Once activated, **Jon Grissom** leads the first team of explorers through the relay, which instantaneously transports them to another **relay** in [[Arcturus]], 36 light-years away. The explorers discover that the [[Warp Gates]] are part of a vast network, making travel across the galaxy possible.
   The [[The Alliance|Systems Alliance]] charter is signed by the eighteen largest nations on [[Terra]]. [[The Alliance]] soon becomes the military and exploratory spearhead of [[Human|Humanity]].
 - **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at **Shanxi**. 
+- **2158 CE:** [[Human|Humanity]] learn the potential of [[psio. An international effort to track element zero exposures begins. Roughly 10% of recorded exposed children show indications of biotic ability.
 - **2165 CE:** The [[The Council|Citadel Council]] grants [[Human|Humanity]] an [[Embassy|embassy]] on the [[Citadel]].
 
 ## Events
