@@ -9,7 +9,7 @@ aliases:
   - Human Space
 ---
 
-**Alliance Space** (also known as Systems Alliance Space or Human Space) is the region settled and claimed by [[Human|humanity]] under the [[The Alliance|Systems Alliance]]. It is governed from [[Arcturus Station]] and holds an [[Embassy|embassy]] on the [[Citadel]], not a seat on [[The Council|the Council]].
+**Alliance Space** (also known as Systems Alliance Space or Human Space) is the region settled and claimed by [[Human|humanity]] under the [[The Alliance|Systems Alliance]]. It is governed from [[Arcturus Station]] and holds an [[Embassy|embassy]] on the [[Citadel]]
 
 | Alliance Space | |
 | --- | --- |

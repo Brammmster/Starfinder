@@ -44,7 +44,7 @@ The settlements of the Verge are small and scattered. [[Human]] colonies and [[P
 
 ### Origins
 
-The Verge was known to [[Pahtra]] traders and settlers long before it was known to [[Human|Humans]], and the [[Pahtra|Hegemony]] has never stopped regarding it as its own. Human expansion past the Charon Gate brought [[The Alliance|Alliance]] colonists into the same systems, and the two peoples found themselves competing for the same worlds.
+The Verge was known to [[Pahtra]] traders and settlers long before it was known to [[Human|Humans]], and the [[Pahtra|Pahtra Hegemony]] has never stopped regarding it as its own. Human expansion past the Charon Gate brought [[The Alliance|Alliance]] colonists into the same systems, and the two peoples found themselves competing for the same worlds.
 
 ### Major events
 
