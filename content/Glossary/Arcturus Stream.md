@@ -14,19 +14,6 @@ The **Arcturus Stream** is the gateway cluster of human space, where traffic bet
 | Notable Systems | Arcturus             |
 | Notable Worlds  | None of note         |
 | Stations        | [[Arcturus Station]] |
-boo
-
-
-
-
-
-
-
-boo
-
-
-
-
 
 ## Notable worlds
 
