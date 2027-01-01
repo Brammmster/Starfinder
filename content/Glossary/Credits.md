@@ -4,6 +4,9 @@ tags:
   - Credits
   - Ysoki
   - ChuchOfAbadar
+  - MONEY
+aliases:
+  - Credit
 ---
 ![[icon_money_credits.png|25]]
 
