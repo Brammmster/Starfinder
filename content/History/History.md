@@ -6,9 +6,6 @@ aliases:
   - Timeline
   - Galactic History
 ---
-**History**, in the records kept by the scholars of the [[Citadel]], is brief where it should be long and silent where it should speak. Everything before the [[Lashunta]] reached the [[Citadel]] is inference. The [[The Precursors|Precursors]] left their station, their [[Warp Gates]], and their [[Keepers]], but they left no word of their own.
-
-Everything after belongs to the species that inherited those works: how they found one another, how they fought, and what they were willing to do to one another to keep the peace.
 
 This index collects what an educated citizen of [[Citadel Space|Citadel space]] is expected to know as of 2183 CE: the founding of the [[The Council|Citadel Council]], the wars that nearly ended it, and the compromises that saved it at a cost the galaxy is still paying. The chronology runs from the settlement of the Citadel to the grant of a human embassy, and the events of the period are summarized beneath it.
 
