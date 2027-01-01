@@ -19,7 +19,7 @@ aliases:
 | Core worlds       | [[Terra]], [[Eden Prime]], [[Terra Nova]]                                                                                       |
 | Borders           | [[Citadel Space]] and the [[Attican Traverse]]                                                                                  |
 | Clusters          | [[Arcturus Stream]], [[Artemis Tau]], [[Exodus Cluster]], [[Gemini Sigma]], [[Hades Gamma]], [[Solar System]], [[Petra Nebula]] |
-| Council authority | An [[Embassy\|embassy                                                                                                           |
+| Council authority | An [[Embassy]]                                                                                                                  |
 
 ## See also
 
