@@ -6,6 +6,7 @@ tags:
 aliases:
   - Shirren Wars
   - Rachni Wars
+  - war
 ---
 
 | Shirren Wars | |

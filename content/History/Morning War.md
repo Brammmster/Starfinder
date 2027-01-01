@@ -7,6 +7,7 @@ tags:
 aliases:
   - Geth War
   - Kasatha Exodus
+  - war
 ---
 
 | Morning War | |
