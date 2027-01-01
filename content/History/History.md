@@ -31,7 +31,7 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
   The [[The Alliance|Systems Alliance]] charter is signed by the eighteen largest nations on [[Terra]]. [[The Alliance]] soon becomes the military and exploratory spearhead of [[Human|Humanity]].
 - **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at **Shanxi**. 
 - **2158 CE:** [[Human|Humanity]] learn the potential of [[Psionics|psionic]]. An international effort to track [[Element Zero]] exposures begins. Roughly 5% of recorded exposed children show indications of [[Psionics|psionic]] ability.
-- **2165 CE:** The [[The Council|Citadel Council]] grants [[Human|Humanity]] an [[Embassy|embassy]] on the [[Citadel]].
+- **2165 CE:** [[Human|Humanity]] continues to expand, founding more colonies and establishing trade alliances with many of the other species who recognize the authority of the [[The Council|Citadel Council]]. A, the Council makes official recognition of humanity's growing power and influence in the galactic community. Humanity is granted an embassy on the [Citadel](https://masseffect.fandom.com/wiki/Citadel "Citadel"), the political and economic heart of the galaxy. Tensions grow between humans and [batarians](https://masseffect.fandom.com/wiki/Batarians "Batarians") as they compete for territory in the [Skyllian Verge](https://masseffect.fandom.com/wiki/Skyllian_Verge "Skyllian Verge").
 
 ## Events
 
