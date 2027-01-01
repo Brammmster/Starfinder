@@ -15,4 +15,5 @@ A homeworld says who a people were. These places say what they are doing now.
 - [[Illium]]
 - [[Noveria]]
 - [[Omega]]
+- [[Skyllian Verge]]
 - [[Terra Nova]]
