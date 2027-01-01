@@ -2,6 +2,8 @@
 tags:
   - Precursors
   - WarpGates
+aliases:
+  - Warp Gate
 ---
 
 **Warp Gates** are Precursor-built mass transit installations that form a galaxy-spanning network. A Gate can convey a starship to another Gate in the network in hours or days, far faster than any [[FTL Drive|FTL drive]].
