@@ -3,10 +3,12 @@ tags:
   - Religion
   - Council-Space
   - Abadar
-Deity/Focus: "Abadar, the Master of the First Vault"
-Followers: "Merchants, bankers, magistrates, and city officials, chiefly in [[Citadel Space|Citadel space]]"
-Headquarters: "The First Vault, the oldest temple-bank; its location is not disclosed to outsiders"
-Holy Sites: "Banks, courthouses, and market halls"
+Deity/Focus: Abadar, the Master of the First Vault
+Followers: Merchants, bankers, magistrates, and city officials, chiefly in [[Citadel Space|Citadel space]]
+Headquarters: The First Vault, the oldest temple-bank; its location is not disclosed to outsiders
+Holy Sites: Banks, courthouses, and market halls
+aliases:
+  - Church of Abadar
 ---
 ![[Abadar.png|200]]
 

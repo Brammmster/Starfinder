@@ -1,3 +1,9 @@
+---
+tags:
+  - Glossary
+  - Credits
+  - Ysoki
+---
 ![[icon_money_credits.png|25]]
 
 The basic currency of the galaxy is the credit. Interplanetary business is conducted through the trade of credits standardized by the strenuous banking regulations of various interstellar powers and organizations, like the Church of Abadar and the Ysoki. 
