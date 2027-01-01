@@ -18,13 +18,13 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
 - **c. 1 CE:** The [[Shirren]], a species of highly intelligent hive-minded insects, are discovered when a Citadel expedition opens a dormant mass relay leading to their star systems. The [[Shirren]] prove to be hostile and begin a [[Shirren Wars|war]] with the rest of the galaxy. Negotiation with the [[Shirren]] Queens is impossible because they cannot be contacted in their underground nests on the toxic rachni worlds.
 - **c. 80 CE:** The [[Shirren Wars|Shirren Wars]] continue. The [[Skittermander|skittermanders]] make first contact with and uplift the primitive [[Vesk]], manipulating them into acting as soldiers for the [[The Council|Citadel Council]]. The [[vesk]] prove able to survive the harsh environments of the [[Shirren]] worlds and pursue the [[Shirren]] into their nests, systematically eradicating queens and eggs.
 - **300 CE:** The [[Shirren]] are declared extinct. In gratitude for their aid during the [[Shirren Wars]], the Council rewards the [[Vesk]] a new homeworld. Free of the harsh environment of [[Tuchanka]], the krogan population explodes.
-- **c. 700 to 800 CE:** The [[Vesk]] turn on their former allies. The [[Vesk]] Rebellions ravage [[Citadel Space|Citadel space]]. See [[The Vesk Rebellions]].
-- **c. 800 CE:** The [[Skittermander]] develop the [[The Genophage|genophage]] and the [[Shobhad]] deploy it, ending the Rebellions. See [[The Genophage]].
-- **c. 1900 CE:** The [[Kasatha]] and their [[Geth]] fight the Morning War. The [[Kasatha]] are driven from [[Rannoch]]. See [[Morning War]].
-- **1985 CE:** The [[Barathu]] find dying [[Rakhana]] and evacuate the [[Gnome|Gnomes]]. See [[The Waves of Evacuation]].
-- **2148 CE:** [[Human]] prospectors uncover the [[The Precursors|Precursor]] cache beneath the Martian surface. See [[The Expansion of Humanity]].
+- **c. 700 to 800 CE:** The [[Vesk]] turn on their former allies. The [[Vesk]] Rebellions ravage [[Citadel Space|Citadel space]]. 
+- **c. 800 CE:** The [[Skittermander]] develop the [[The Genophage|genophage]] and the [[Shobhad]] deploy it, ending the Rebellions.
+- **c. 1900 CE:** The [[Kasatha]] and their [[Geth]] fight the [[Morning War]]. The [[Kasatha]] are driven from [[Rannoch]]. 
+- **1985 CE:** The [[Barathu]] find dying [[Rakhana]] and evacuate the [[Gnome|Gnomes]]. 
+- **2148 CE:** [[Human]] prospectors uncover the [[The Precursors|Precursor]] cache beneath the Martian surface. 
 - **2149 CE:** Humanity activates the Charon Gate and founds the **Systems Alliance**.
-- **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at Shanxi. See [[First Contact War]].
+- **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at Shanxi. 
 - **2165 CE:** The [[The Council|Citadel Council]] grants the [[Human]]s an [[Embassy|embassy]] on the [[Citadel]].
 
 ## Events
