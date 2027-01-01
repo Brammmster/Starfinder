@@ -17,9 +17,9 @@ The **Armstrong Nebula** is a quiet cluster on the edge of the [[Attican Travers
 
 ## Notable worlds
 
-| World | Type | Inhabitants | Note |
-| --- | --- | --- | --- |
-| [[Casbin]] | [[Terrestrial World]] | [[Binnaquid]] | Homeworld of the Binnaquid; source of the first szandite crystals |
+| World      | Type                  | Inhabitants   | Note                                                              |
+| ---------- | --------------------- | ------------- | ----------------------------------------------------------------- |
+| [[Casbin]] | [[Terrestrial World]] | [[Binnaquid]] | Homeworld of the Binnaquid, source of the first szandite crystals |
 
 ## See also
 
