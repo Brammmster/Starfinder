@@ -6,6 +6,9 @@ tags:
 Leader: The Dalatrass and the Skittermander Union
 Homeworld: "[[Sur'Kesh]]"
 council member: A seat on the [[The Council|Citadel Council]; councillor [place holder]
+aliases:
+  - skittermanders
+  - Skittermanders
 ---
 ![[skittermander.png|300]]
 

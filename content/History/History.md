@@ -16,7 +16,7 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
 
 - **580 BCE:** After developing [[FTL Drive|FTL]] spacefaring capabilities based upon [[The Precursors|Precursor]] technology, the [[Lashunta]]begin to explore the mass relay network, and eventually discover the huge [[Citadel]] space station at a hub of many mass relays.
 - **520 BCE:** The [[Skittermander]] reach the [[Citadel]], becoming the second species to do so, and open diplomatic relations with the [[Lashunta]].
-- **500 BCE:** The [Citadel Council](https://masseffect.fandom.com/wiki/Citadel_Council "Citadel Council") is formed. The asari and salarians together colonize the Citadel and establish it as a center of the galactic community, led by the Council. This year is also known as 0 GS, the beginning of the Galactic Standard (GS) timeline.
+- **500 BCE:** The [[The Council|Citadel Council]] is formed. The [[Lashunta]] and [[Skittermander|skittermanders]] together colonize the [[Citadel]] and establish it as a center of the galactic community, led by the [[Council]]. This year is also known as 0 GS, the beginning of the Galactic Standard (GS) timeline.
 - **c. 1 CE:** A [[Skittermander]] expedition opens a dormant [[Warp Gates|Warp Gate]] into [[Shirren]] space. The [[Shirren Wars]] begin.
 - **c. 80 CE:** Facing defeat, the [[The Council|Citadel Council]] uplifts the [[Vesk]] to fight the hives. See [[The Uplift of the Vesk]].
 - **300 CE:** [[Vesk]] and Council forces sterilize [[Suen]], ending the [[Shirren Wars]]. See [[The Fall of Suen]].
