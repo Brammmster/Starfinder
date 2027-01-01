@@ -40,12 +40,12 @@ In two generations a crowded, quarrelling homeworld had become one of the most a
 
 ## Naming convention
 
-- **Pattern:** Given + family name, following [[Terra|Earth]]'s own traditions. Family-name-first orders (Chinese, Japanese, Hungarian, Korean) are kept, not "corrected."
+- **Pattern:** Given + family name, following [[Terra]]'s own traditions. Family-name-first orders (Chinese, Japanese, Hungarian, Korean) are kept, not "corrected."
 - **Male names:** James, Idris, Tomas, Dmitri, Kwame, Hiroshi, Rafael, Oskar, Malik, Andrei, Diego, Chen, Samuel, Yusuf, Arjun, Ewan
 - **Female names:** Amara, Sofia, Mei, Astrid, Ngozi, Clara, Priya, Yuki, Layla, Ingrid, Rosa, Hana, Chidi, Mira, Elena, Saanvi
 - **Houses / clans / families:** Okafor, Reyes, Lindqvist, Nakamura, Petrov, Ferreira, Haddad, Whitlock, Okonkwo, Moreau, Sørensen, Takahashi, Achebe, Vance, Delgado, Rossi
 - **Full-name examples:** Amara Okafor · Dmitri Petrov · Mei Nakamura · Kwame Haddad
-- **Build your own:** pick one [[Terra|Earth]] tradition and stay inside it for the whole family. Western: H-, M-, R-, S-, T- + a/e/i + -a, -en, -on, -er, -is. Slavic: V-, D-, M-, K-, B- + a/o/i + -slav, -mir, -ov, -enko, -ova. Japanese order: family name first, given name Ta-, Ha-, Yu-, Ma-, Ka- + -ki, -ko, -to, -mi, -na.
+- **Build your own:** pick one [[Terra]] tradition and stay inside it for the whole family. Western: H-, M-, R-, S-, T- + a/e/i + -a, -en, -on, -er, -is. Slavic: V-, D-, M-, K-, B- + a/o/i + -slav, -mir, -ov, -enko, -ova. Japanese order: family name first, given name Ta-, Ha-, Yu-, Ma-, Ka- + -ki, -ko, -to, -mi, -na.
 - **Address & custom:** Humans have no naming constraint at all. Mix cultures freely. Century-long lifespans have flattened generational naming, so given names are chosen for sound rather than for grandmothers.
 
 ## See also

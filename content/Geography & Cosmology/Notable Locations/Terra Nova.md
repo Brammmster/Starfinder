@@ -43,7 +43,7 @@ Its people prize self-reliance and their distance from the homeworld. More than 
 
 ### Natural environment
 
-**Terra Nova** is a hospitable, unspectacular garden world. It is neither as lush as [[Eden Prime]] nor as harsh as the worlds [[Human|humanity]] would later settle, but it is generous in exactly the ways a new colony needs. Its native life is compatible enough with [[Terra|Earth]] crops that farming took hold quickly, and its rivers and coasts offered obvious sites for the first cities.
+**Terra Nova** is a hospitable, unspectacular garden world. It is neither as lush as [[Eden Prime]] nor as harsh as the worlds [[Human|humanity]] would later settle, but it is generous in exactly the ways a new colony needs. Its native life is compatible enough with [[Terra]] crops that farming took hold quickly, and its rivers and coasts offered obvious sites for the first cities.
 
 The colony's growth has transformed large parts of the planet. Where the first settlers found grassland and forest, there are now cities, farm belts, and an industrial base that supports worlds far beyond the [[Exodus Cluster]]. Tracts of wilderness survive, protected by a colonial culture that prizes the frontier it came from.
 
