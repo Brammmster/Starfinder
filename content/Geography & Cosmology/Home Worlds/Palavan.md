@@ -12,18 +12,18 @@ Starsystem: Trebia
 Cluster: Apien Cluster
 Space Region: "[[Citadel Space|Council Space]]"
 ---
-| Palavan | |
-| --- | --- |
-| Cluster | [[Apien Cluster]] |
-| System | Trebia System |
-| Star | Trebia |
-| Type | [[Garden World]] |
-| Population | ~6.1 billion |
-| Government | [[Shobhad]] Hierarchy |
-| Major Species | [[Shobhad]] |
-| Capital | Cipritine |
-| Major Settlements | Cipritine, Mavris, Vontis |
-| Primary Languages | [[Shobhad]] ([[Shobhad]] dialects) |
+| Palavan                |                                                                    |
+| ---------------------- | ------------------------------------------------------------------ |
+| Cluster                | [[Apien Cluster]]                                                  |
+| System                 | Trebia System                                                      |
+| Star                   | Trebia                                                             |
+| Type                   | [[Garden World]]                                                   |
+| Population             | ~6.1 billion                                                       |
+| Government             | [[Shobhad]] Hierarchy                                              |
+| Major Species          | [[Shobhad]]                                                        |
+| Capital                | Cipritine                                                          |
+| Major Settlements      | Cipritine, Mavris, Vontis                                          |
+| Primary Languages      | [[Shobhad]] ([[Shobhad]] dialects)                                 |
 | Council Representative | [[Shobhad]] representative on the [[The Council\|Citadel Council]] |
 
 **Palavan** is the homeworld of the [[Shobhad]] and the seat of the [[Shobhad]] Hierarchy, the most militarized of the [[Citadel]] powers. It is a hot, arid world whose weak magnetic field offers little protection from its star's radiation. Its surface is bathed in ultraviolet light that would be lethal to most species, and [[Shobhad]] life adapted to that punishment by evolving metal-rich tissues and armored plating. The world's hostile sunlight shaped a civilization as disciplined and hardened as its biology.

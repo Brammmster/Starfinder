@@ -6,7 +6,7 @@ tags:
   - Apien
 ---
 
-The **Apien Cluster** is the home cluster of the [[Shobhad]] Hierarchy and one of the three pillars of [[Citadel Space]]. Its principal world is [[Palavan]], a [[Garden World]] and the seat of the [[Primarch]].
+The **Apien Cluster** is the home cluster of the [[Shobhad]] Hierarchy. Its principal world is [[Palavan]], a [[Garden World]] and the seat of the [[Primarch]].
 
 | Apien Cluster | |
 | --- | --- |
