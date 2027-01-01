@@ -14,7 +14,7 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
 
 ## Timeline
 
-- **580 BCE:** The [[Lashunta]] discover and settle the [[Citadel]]. See [[The Discovery of the Citadel]].
+- **580 BCE:** After developing [[FTL Drive|FTL]] spacefaring capabilities based upon [[The Precursors|Precursor]] technology, the [[Lashunta]]begin to explore the mass relay network, and eventually discover the huge [[cit]] space station at a hub of many mass relays.
 - **520 BCE:** The [[Skittermander]] reach the [[Citadel]], becoming the second species to do so.
 - **500 BCE:** The [[Lashunta]] and [[Skittermander]] found the [[The Council|Citadel Council]]. See [[The Founding of the Citadel Council]].
 - **c. 1 CE:** A [[Skittermander]] expedition opens a dormant [[Warp Gates|Warp Gate]] into [[Shirren]] space. The [[Shirren Wars]] begin.
