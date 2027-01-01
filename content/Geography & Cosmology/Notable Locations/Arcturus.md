@@ -10,15 +10,15 @@ Planet Type: Star
 Starsystem: Arcturus
 Cluster: Arcturus Stream
 ---
-| Arcturus | |
-| --- | --- |
-| Cluster | [[Arcturus Stream]] |
-| System | Arcturus System |
-| Type | Star, late-stage |
-| Spectral Class | Orange giant, unstable |
-| Notable Bodies | [[Arcturus Station]] |
-| Notable Phenomena | [[Novian]] births |
-| Region | [[Citadel Space\|Citadel space]], human territory |
+| Arcturus          |                                                   |
+| ----------------- | ------------------------------------------------- |
+| Cluster           | [[Arcturus Stream]]                               |
+| System            | Arcturus System                                   |
+| Type              | Star, late-stage                                  |
+| Spectral Class    | Orange giant, unstable                            |
+| Notable Bodies    | [[Arcturus Station]]                              |
+| Notable Phenomena | [[Novian]] births                                 |
+| Region            | [[Citadel Space\|Citadel space]], human territory |
 
 **Arcturus** is a dying star in the [[Arcturus Stream]]. After the Sun, it is the most important star in human space. It is old, swollen, and unstable, and it has already begun to shed its outer layers into the dark. It is also the junction where the Charon Gate meets the wider [[Warp Gates|Warp Gate]] network, so every human ship leaving Sol arrives within its light.
 
