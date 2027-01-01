@@ -7,7 +7,7 @@ Leader: None; competing packs, each led by its most dominant individual
 Homeworld: "[[Parnack]]"
 council ambassador: None; [[Parnack]] is quarantined by the [[The Council|Citadel Council]]
 aliases:
-  - Yagh
+  - Orcs
 ---
 ![[orc2.png|300]]
 

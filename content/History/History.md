@@ -25,7 +25,7 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
 - **1969 CE:** **Apollo 11** lands on **Luna**. **Neil Armstrong** becomes the first [[human]] to walk on Luna, and the first [[human]] to walk on an astronomical object other than [[Terra]]
 - **1985 CE:** The [[Barathu]] find dying [[Rakhana]] and evacuate the [[Gnome|Gnomes]]. 
 - **2069 CE:** **Armstrong Outpost** at **Shackleton Crater** is formally founded as the first [[human]] settlement on **Luna**, on the 100th anniversary of the first **lunar** landing.
-- **2125 CE:** The [[, an intelligent pre-spaceflight race, are discovered on the planet Parnack. Ambassadors representing the [Citadel Council](https://masseffect.fandom.com/wiki/Citadel_Council "Citadel Council") arrive on the planet and attempt to open diplomatic contact. After the ambassadors are killed by the predatory yahg, the Council ceases all contact with the yahg and declares Parnack off-limits.
+- **2125 CE:** The [[Orc|Orcs]], an intelligent pre-spaceflight race, are discovered on the planet [[Parnack]]. Ambassadors representing the [[Council]] arrive on the planet and attempt to open diplomatic contact. After the ambassadors are killed by the predatory [[orcs]], the [[Council]] ceases all contact with the [[orcs]] and declares [[Parnack]] off-limits.
 - **2148 CE:** [[Human]] prospectors uncover the [[The Precursors|Precursor]] cache beneath the **Martian** surface. 
 - **2149 CE:** [[Human|Humanity]] activates the **Charon Gate** and founds the [[The Alliance|Systems Alliance]].
 - **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at **Shanxi**. 
