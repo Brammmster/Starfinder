@@ -31,7 +31,7 @@ This index collects what an educated citizen of [[Citadel Space|Citadel space]] 
   The [[The Alliance|Systems Alliance]] charter is signed by the eighteen largest nations on [[Terra]]. [[The Alliance]] soon becomes the military and exploratory spearhead of [[Human|Humanity]].
 - **2157 CE:** [[Human]] expansion meets the [[Shobhad|Shobhad Hierarchy]] at **Shanxi**. 
 - **2158 CE:** [[Human|Humanity]] learn the potential of [[Psionics|psionic]]. An international effort to track [[Element Zero]] exposures begins. Roughly 5% of recorded exposed children show indications of [[Psionics|psionic]] ability.
-- **2165 CE:** [[Human|Humanity]] continues to expand, founding more colonies and establishing trade alliances with many of the other species who recognize the authority of the [[The Council|Citadel Council]]. Additionally, the [[Council]] makes official recognition of [[Human|Humanity]]'s growing power and influence in the galactic community. [[Human|Humanity]] is granted an embassy on the [[Citadel]], the political and economic heart of the galaxy. Tensions grow between [[Human|Humans]] and [[Pahtra]] as they compete for territory in the [[skyllian.
+- **2165 CE:** [[Human|Humanity]] continues to expand, founding more colonies and establishing trade alliances with many of the other species who recognize the authority of the [[The Council|Citadel Council]]. Additionally, the [[Council]] makes official recognition of [[Human|Humanity]]'s growing power and influence in the galactic community. [[Human|Humanity]] is granted an embassy on the [[Citadel]], the political and economic heart of the galaxy. Tensions grow between [[Human|Humans]] and [[Pahtra]] as they compete for territory in the [[skyllian Verge]].
 
 ## Events
 
