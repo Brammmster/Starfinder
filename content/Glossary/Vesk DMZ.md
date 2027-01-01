@@ -6,7 +6,7 @@ tags:
   - Vesk
 ---
 
-The **Vesk DMZ** is the demilitarised zone surrounding [[Tuchanka]], the homeworld of the [[Vesk]]. It is closely watched by both sides and governed by treaty.
+The **[[Vesk]] DMZ** is the demilitarised zone surrounding [[Tuchanka]], the homeworld of the [[Vesk]]. It is closely watched by both sides and governed by treaty.
 
 | Vesk DMZ | |
 | --- | --- |
@@ -19,7 +19,7 @@ The **Vesk DMZ** is the demilitarised zone surrounding [[Tuchanka]], the homewor
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Tuchanka]] | [[Post-Garden World]] | [[Vesk]] | Homeworld of the Vesk |
+| [[Tuchanka]] | [[Post-Garden World]] | [[Vesk]] | Homeworld of the [[Vesk]] |
 
 ## See also
 

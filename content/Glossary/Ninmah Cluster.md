@@ -6,7 +6,7 @@ tags:
   - Ninmah
 ---
 
-The **Ninmah Cluster** is a dense, mineral-rich cluster near the galactic core and the heart of the [[Leagues of Votann]]. Its principal world is [[H-019]], an [[Ice Giant]] hollowed out into a major Kin Hold-world.
+The **Ninmah Cluster** is a dense, mineral-rich cluster near the galactic core and the heart of the [[Leagues of Votann]]. Its principal world is [[H-019]], an [[Ice Giant]] hollowed out into a major [[Leagues of Votann|Kin]] Hold-world.
 
 | Ninmah Cluster | |
 | --- | --- |
@@ -19,7 +19,7 @@ The **Ninmah Cluster** is a dense, mineral-rich cluster near the galactic core a
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[H-019]] | [[Ice Giant]] | [[Leagues of Votann\|Kin]] | Major Kin Hold-world |
+| [[H-019]] | [[Ice Giant]] | [[Leagues of Votann\|Kin]] | Major [[Leagues of Votann\|Kin]] Hold-world |
 
 ## See also
 

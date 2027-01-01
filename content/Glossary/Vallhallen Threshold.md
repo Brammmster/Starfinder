@@ -19,7 +19,7 @@ The **Vallhallen Threshold** is the contested region of the [[Terminus Systems]]
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Garvug]] | [[Post-Garden World]] | [[Izalguun]] | Homeworld of the Izalguun; contested by the Kett |
+| [[Garvug]] | [[Post-Garden World]] | [[Izalguun]] | Homeworld of the [[Izalguun]]; contested by the [[Kett]] |
 
 ## See also
 

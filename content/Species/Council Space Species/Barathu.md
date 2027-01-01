@@ -29,11 +29,11 @@ A **Barathu** is a great translucent medusa of soft, boneless tissue. Pink and m
 
 ## History
 
-The **Barathu** evolved as solitary, drifting hunters in the sunlit shallows of [[Kahje]]. Their first civilizations were built of coral and current rather than stone or fire. That history changed forever when they descended into the planet's deep trenches and discovered the engineered vaults and alloys of the [[The Precursors|Enkindlers]]. Unable to explain such works as their own, they concluded that the Enkindlers had deliberately raised them toward thought and speech, and they reorganized their whole society around that belief.
+The **Barathu** evolved as solitary, drifting hunters in the sunlit shallows of [[Kahje]]. Their first civilizations were built of coral and current rather than stone or fire. That history changed forever when they descended into the planet's deep trenches and discovered the engineered vaults and alloys of the [[The Precursors|Enkindlers]]. Unable to explain such works as their own, they concluded that [[The Precursors|the Enkindlers]] had deliberately raised them toward thought and speech, and they reorganized their whole society around that belief.
 
-Guided by recovered relic-technology, the **Barathu** achieved spaceflight, found the [[Citadel]], and founded the Illuminated Primacy to govern [[Kahje]] in the Enkindlers' name. In 1985 CE they discovered the dying [[Gnome]] homeworld of [[Rakhana]] and mounted the Waves of Evacuation. That act of mercy made the [[Gnome|Gnomes]] their clients and their closest companions.
+Guided by recovered relic-technology, the **Barathu** achieved spaceflight, found the [[Citadel]], and founded the Illuminated Primacy to govern [[Kahje]] in [[The Precursors|the Enkindlers]]' name. In 1985 CE they discovered the dying [[Gnome]] homeworld of [[Rakhana]] and mounted the [[The Waves of Evacuation|Waves of Evacuation]]. That act of mercy made the [[Gnome|Gnomes]] their clients and their closest companions.
 
-Today the **Barathu** remain among the most articulate voices in [[Citadel Space|Citadel space]] despite lacking a [[Council Seat|Council seat]], and they guard the Sacred Deep against any who would open the Enkindlers' vaults for profit.
+Today the **Barathu** remain among the most articulate voices in [[Citadel Space|Citadel space]] despite lacking a [[Council Seat|Council seat]], and they guard the Sacred Deep against any who would open [[The Precursors|the Enkindlers]]' vaults for profit.
 
 ## Naming convention
 

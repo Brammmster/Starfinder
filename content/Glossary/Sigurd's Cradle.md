@@ -19,7 +19,7 @@ tags:
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[The Cradle]] | [[Terrestrial World]] | [[Sarcesian]] | Homeworld of the Sarcesian |
+| [[The Cradle]] | [[Terrestrial World]] | [[Sarcesian]] | Homeworld of the [[Sarcesian]] |
 
 ## See also
 

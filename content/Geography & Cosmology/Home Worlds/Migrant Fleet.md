@@ -76,7 +76,7 @@ That choice created the Migrant Fleet: a nation without territory, sailing betwe
 ### Major events
 
 - **Creation of the [[Geth]]:** The [[Kasatha]] build the [[Geth]] as a networked race of synthetic laborers, expecting them to serve without question.
-- **The Morning War:** The [[Geth]] awaken to self-awareness. The [[Kasatha]] attempt to destroy them, and the war ends with the [[Kasatha]] expelled from [[Rannoch]].
+- **The [[Morning War]]:** The [[Geth]] awaken to self-awareness. The [[Kasatha]] attempt to destroy them, and the war ends with the [[Kasatha]] expelled from [[Rannoch]].
 - **The Exodus:** The surviving [[Kasatha]] gather their remaining ships into a single migratory fleet rather than scattering among other species.
 - **The Long Voyage:** For three centuries the Fleet wanders from system to system, unwelcome on most worlds and unable to settle on any.
 - **The [[Pilgrimage]]:** Every [[Kasatha]] comes of age by leaving the Fleet and returning with something of value. The tradition supplies the Fleet's resources and keeps its population within its means.

@@ -6,7 +6,7 @@ tags:
   - SolarSystem
 ---
 
-The **Solar System** is the cluster containing Sol and [[Terra]], the human homeworld. It is the birthplace and political centre of human space.
+The **Solar System** is the cluster containing Sol and [[Terra]], the [[Human|human]] homeworld. It is the birthplace and political centre of [[Alliance Space|human space]].
 
 | Solar System | |
 | --- | --- |
@@ -19,7 +19,7 @@ The **Solar System** is the cluster containing Sol and [[Terra]], the human home
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Terra]] | [[Garden World]] | [[Human\|Humans]] | Human homeworld |
+| [[Terra]] | [[Garden World]] | [[Human\|Humans]] | [[Human]] homeworld |
 
 ## See also
 

@@ -36,7 +36,7 @@ Gravity aboard comes from rotation: the Wards pull a comfortable 1.02 standard G
 
 ## History
 
-The [[Lashunta]] were the first species to discover the Citadel, in **580 BCE**, soon after learning to use the [[Warp Gates]]. The [[Skittermander]] joined them shortly, and the [[Ysoki]] followed suit. Other species were contacted by the Lashunta or found the station themselves, each gained an [[Embassy|embassy]] and came under the jurisdiction of the growing [[The Council|Council]]. In time the Council comprised the [[Lashunta]], the [[Skittermander]], and the [[Shobhad]].
+The [[Lashunta]] were the first species to discover the Citadel, in **580 BCE**, soon after learning to use the [[Warp Gates]]. The [[Skittermander]] joined them shortly, and the [[Ysoki]] followed suit. Other species were contacted by the [[Lashunta]] or found the station themselves, each gained an [[Embassy|embassy]] and came under the jurisdiction of the growing [[The Council|Council]]. In time [[The Council|the Council]] comprised the [[Lashunta]], the [[Skittermander]], and the [[Shobhad]].
 
 The station sits at the junction of a number of [[Warp Gates]] leading to various parts of the galaxy, and it quickly became a hub of activity. It was chosen to house the [[The Council|Citadel Council]], which cemented its importance in the galactic community, and it is accepted as the political and cultural heart of **[[Citadel Space|Citadel space]]**, the unofficial name for all systems under **Citadel species**' control.
 
@@ -56,7 +56,7 @@ A [[Virtual Intelligence|VI]] monitors the **Presidium**. Unlike the **Wards**, 
 
 ### Citadel Tower
 
-The **Tower** at the center of the **Presidium** houses the Council Chambers and the main traffic control for the station; any ship within a few thousand kilometers comes under **Citadel** Control. The Chambers are not open to the public, and access is granted only to officials and those with special clearance. They are beautifully furnished with cherry trees, fountains, and numerous staircases leading up to the central platform where the [[The Council|Council]] convenes.
+The **Tower** at the center of the **Presidium** houses [[The Council|the Council]] Chambers and the main traffic control for the station; any ship within a few thousand kilometers comes under **Citadel** Control. The Chambers are not open to the public, and access is granted only to officials and those with special clearance. They are beautifully furnished with cherry trees, fountains, and numerous staircases leading up to the central platform where the [[The Council|Council]] convenes.
 
 ### Wards
 

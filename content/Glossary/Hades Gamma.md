@@ -19,7 +19,7 @@ tags:
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Faringor]] | [[Ice World]] | [[Contemplative]] | Cold homeworld of the Contemplative |
+| [[Faringor]] | [[Ice World]] | [[Contemplative]] | Cold homeworld of the [[Contemplative]] |
 
 ## See also
 

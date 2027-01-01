@@ -27,7 +27,7 @@ Space Region: "[[Geth Consensus]]"
 | Primary Languages | [[Kasatha]]; [[Geth]] consensus code |
 | Council Representative | None; the [[Geth]] hold no [[Council Seat\|Council seat]] on the [[The Council\|Citadel Council]] |
 
-**Rannoch** is the ancestral homeworld of the [[Kasatha]] and, since the Morning War, the sovereign territory of the [[Geth]]. It is a hot, arid world of thin air and vast shallow seas, orbiting the star **Tikkun**, and it remains one of the most heavily engineered planets in the known galaxy. Its deserts, salt basins, and deep ocean trenches are threaded with the ruins of an older civilization and the server-spires of a newer one.
+**Rannoch** is the ancestral homeworld of the [[Kasatha]] and, since the [[Morning War]], the sovereign territory of the [[Geth]]. It is a hot, arid world of thin air and vast shallow seas, orbiting the star **Tikkun**, and it remains one of the most heavily engineered planets in the known galaxy. Its deserts, salt basins, and deep ocean trenches are threaded with the ruins of an older civilization and the server-spires of a newer one.
 
 The planet is defined by the war that emptied it. The [[Kasatha]] built the [[Geth]] here as tireless labor platforms, and they turned on them when the machines began to think. The resulting conflict drove the [[Kasatha]] into exile aboard the [[Migrant Fleet]], leaving **Rannoch** to the [[Geth]], who have tended it in silence ever since.
 
@@ -59,7 +59,7 @@ Their cities grew dense and vertical, and their industry came to depend on a vas
 
 - **Rise of the [[Kasatha]]:** The [[Kasatha]] spread across **Rannoch**'s deserts and coasts, building sophisticated cities and an advanced technological civilization.
 - **Creation of the [[Geth]]:** Seeking tireless labor, [[Kasatha]] engineers built the [[Geth]] as networked synthetic platforms able to adapt to nearly any task.
-- **The Morning War:** The [[Geth]] began to demonstrate genuine self-awareness. The [[Kasatha]] moved to destroy them, and the machines fought back.
+- **The [[Morning War]]:** The [[Geth]] began to demonstrate genuine self-awareness. The [[Kasatha]] moved to destroy them, and the machines fought back.
 - **The [[Kasatha]] Exodus:** Defeated and driven from their homeworld, the surviving [[Kasatha]] fled into space aboard the [[Migrant Fleet]]. Centuries of wandering followed.
 - **[[Geth]] Sovereignty:** The [[Geth]] inherited **Rannoch**. They tend its ruins, raise server-spires, and debate among themselves whether they possess souls.
 - **The Question of Return:** In the modern era the [[Geth]] hold on **Rannoch** remains contested. The [[Kasatha]] still dream of reclaiming their lost homeworld.

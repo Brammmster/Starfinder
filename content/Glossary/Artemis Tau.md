@@ -11,7 +11,7 @@ tags:
 | Artemis Tau | |
 | --- | --- |
 | Region | [[Alliance Space]] |
-| Notable Systems | Therum |
+| Notable Systems | [[Therum]] |
 | Notable Worlds | [[Therum]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ tags:
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Therum]] | [[Volcanic World]] | [[G'Folian]] | Homeworld of the G'Folian |
+| [[Therum]] | [[Volcanic World]] | [[G'Folian]] | Homeworld of the [[G'Folian]] |
 
 ## See also
 

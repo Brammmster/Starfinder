@@ -19,7 +19,7 @@ The **Omega Nebula** is the wealthiest and most dangerous cluster in the [[Termi
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Omega]] | [[Station\|Space Station]] | Mixed | Terminus capital and eezo refinery |
+| [[Omega]] | [[Station\|Space Station]] | Mixed | [[Terminus Systems\|Terminus]] capital and [[Element Zero\|eezo]] refinery |
 
 ## See also
 

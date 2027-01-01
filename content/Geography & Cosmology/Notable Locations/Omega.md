@@ -23,7 +23,7 @@ Space Region: "[[Terminus Systems]]"
 | Capital | **Omega** itself; the station is its own capital |
 | Major Settlements | The Wards, the lower levels, and the markets of the central atrium |
 | Primary Languages | Trade, and the private tongues of a hundred peoples |
-| Council Representative | None; **Omega** is a Terminus station and recognizes no [[The Council\|Citadel Council]] authority |
+| Council Representative | None; **Omega** is a [[Terminus Systems\|Terminus]] station and recognizes no [[The Council\|Citadel Council]] authority |
 
 **Omega** is the largest and most infamous space station in the [[Terminus Systems]]. By its own reckoning, it is the true capital of the galaxy's underworld. The station is carved from a hollowed asteroid in the Sahrabarik system, and the amber glow of the nebula around it is the only daylight it has.
 

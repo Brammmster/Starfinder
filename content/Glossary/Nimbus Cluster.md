@@ -6,12 +6,12 @@ tags:
   - Nimbus
 ---
 
-The **Nimbus Cluster** is an ancient, settled and deeply religious region of [[Citadel Space]] and the home cluster of the [[Barathu]]. Its principal world is [[Kahje]], an [[Ocean World]] and the Barathu homeworld.
+The **Nimbus Cluster** is an ancient, settled and deeply religious region of [[Citadel Space]] and the home cluster of the [[Barathu]]. Its principal world is [[Kahje]], an [[Ocean World]] and the [[Barathu]] homeworld.
 
 | Nimbus Cluster | |
 | --- | --- |
 | Region | [[Citadel Space\|Council Space]] |
-| Notable Systems | Kahje |
+| Notable Systems | [[Kahje]] |
 | Notable Worlds | [[Kahje]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ The **Nimbus Cluster** is an ancient, settled and deeply religious region of [[C
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Kahje]] | [[Ocean World]] | [[Barathu]] | Homeworld of the Barathu |
+| [[Kahje]] | [[Ocean World]] | [[Barathu]] | Homeworld of the [[Barathu]] |
 
 ## See also
 

@@ -8,7 +8,7 @@ aliases:
   - Citadel space
 ---
 
-**Citadel space** (also known as Council Space) is the collective name for every system under the protection or control of the [[The Council|Citadel Council]] and its member species. It has no single border, no constitution, and no army of its own, only the Council, the fleets its members contribute, and a shared body of law.
+**Citadel space** (also known as Council Space) is the collective name for every system under the protection or control of the [[The Council|Citadel Council]] and its member species. It has no single border, no constitution, and no army of its own, only [[The Council|the Council]], the fleets its members contribute, and a shared body of law.
 
 | Citadel Space | |
 | --- | --- |

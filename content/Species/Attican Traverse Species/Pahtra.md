@@ -21,7 +21,7 @@ council ambassador: "None; the Pahtra Hegemony holds no seat on the [[The Counci
 
 **Pahtra** society is governed by a strict hereditary caste system that fixes every individual's place from birth. The Hegemony enforces that order with a formidable military and a pervasive internal security apparatus, and it has made slavery an accepted institution since long before the **Pahtra** reached the wider galaxy. Enslaved peoples, taken in raids, trade, and conquest, form the lowest tier of a hierarchy that the highest castes regard as natural and eternal.
 
-Having once held an [[Embassy|embassy]] on the [[Citadel]], the Hegemony withdrew in protest when the [[The Council|Citadel Council]] refused to restrain [[Human]] expansion into regions the **Pahtra** claimed. It remains outside the Council to this day, isolated by its slave trade and its castes, and it answers to no authority but its own.
+Having once held an [[Embassy|embassy]] on the [[Citadel]], the Hegemony withdrew in protest when the [[The Council|Citadel Council]] refused to restrain [[Human]] expansion into regions the **Pahtra** claimed. It remains outside [[The Council|the Council]] to this day, isolated by its slave trade and its castes, and it answers to no authority but its own.
 
 ## Appearance
 

@@ -19,7 +19,7 @@ The **Apien Cluster** is the home cluster of the [[Shobhad]] Hierarchy. Its prin
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Palavan]] | [[Garden World]] | [[Shobhad]] | Homeworld of the Shobhad and seat of the Primarch |
+| [[Palavan]] | [[Garden World]] | [[Shobhad]] | Homeworld of the [[Shobhad]] and seat of the [[Primarch]] |
 
 ## See also
 

@@ -59,7 +59,7 @@ Khar'shan is the ancestral homeworld of the [[Pahtra]], who evolved there long b
 
 - **Rise of the Hegemony:** The rival dynasties of Khar'shan are united under a single ruling line, which establishes the Hegemony and the hereditary caste order that governs [[Pahtra]] society to this day.
 - **First Contact with the [[Citadel]]:** The [[Pahtra]] make contact with the [[The Council|Citadel Council]] and gain an [[Embassy|embassy]] on the [[Citadel]], though their slave trade and rigid caste system keep them at arm's length from other species.
-- **Withdrawal from the Council:** After the [[The Council|Citadel Council]] declines to restrain [[Human]] expansion into regions the Hegemony claims, the [[Pahtra]] close their [[Embassy|embassy]] and sever diplomatic ties with the [[Citadel]], becoming a non-Citadel power.
+- **Withdrawal from [[The Council|the Council]]:** After the [[The Council|Citadel Council]] declines to restrain [[Human]] expansion into regions the Hegemony claims, the [[Pahtra]] close their [[Embassy|embassy]] and sever diplomatic ties with the [[Citadel]], becoming a non-Citadel power.
 
 ## See also
 

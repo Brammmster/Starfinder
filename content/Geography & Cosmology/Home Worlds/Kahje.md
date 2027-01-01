@@ -28,7 +28,7 @@ Space Region: "[[Citadel Space|Council Space]]"
 
 **Kahje** is the homeworld of the [[Barathu]] and the seat of the Illuminated Primacy. A warm ocean world, it lies more than nine-tenths beneath water. Volcanic island chains break the surface of the sea, and shallow reef shelves support the [[Barathu]]'s cities. Native life fills the seas, while warm, humid weather thickens the skies.
 
-To the wider galaxy Kahje matters chiefly as a holy world. The ruins of the [[The Precursors|Precursors]] lie on its seafloor; the [[Barathu]] revere these builders as the Enkindlers and credit them with their own uplift. The planet is also home to the [[Gnome]], a dying people whom the [[Barathu]] rescued from [[Rakhana]] and shelter as a protectorate.
+To the wider galaxy Kahje matters chiefly as a holy world. The ruins of the [[The Precursors|Precursors]] lie on its seafloor; the [[Barathu]] revere these builders as [[The Precursors|the Enkindlers]] and credit them with their own uplift. The planet is also home to the [[Gnome]], a dying people whom the [[Barathu]] rescued from [[Rakhana]] and shelter as a protectorate.
 
 ## Environment
 
@@ -51,13 +51,13 @@ The abyssal trenches hold Kahje's greatest mystery. In their cold, lightless dep
 
 ### Origins
 
-The [[Barathu]] evolved in the shallow seas of Kahje, developing intelligence, language, and a markedly contemplative culture long before they possessed metal tools or fire. Their early history was one of gradual development conducted wholly within the planet's warm coastal waters.
+The [[Barathu]] evolved in the shallow seas of Kahje, developing intelligence, language, and a markedly [[Contemplative|contemplative]] culture long before they possessed metal tools or fire. Their early history was one of gradual development conducted wholly within the planet's warm coastal waters.
 
 The discovery of the ruins of the [[The Precursors|Precursors]] on the seafloor changed that pace sharply. The [[Barathu]] recovered technologies they could not have invented, and they came to believe that the ruins' builders had deliberately guided their species toward civilization.
 
 ### Major events
 
-- **The Enkindlers:** While exploring the deep trenches, the [[Barathu]] discovered the ruins of the [[The Precursors|Precursors]] and came to revere them as the Enkindlers who had uplifted their people.
+- **The [[The Precursors|Enkindlers]]:** While exploring the deep trenches, the [[Barathu]] discovered the ruins of the [[The Precursors|Precursors]] and came to revere them as [[The Precursors|the Enkindlers]] who had uplifted their people.
 - **The [[Barathu]] Ascend:** Guided by Enkindler relics, the [[Barathu]] achieved spaceflight, discovered the [[Citadel]], and established an [[Embassy|embassy]] there.
 - **Founding of the Illuminated Primacy:** The [[Barathu]] merged their faith and government into the Illuminated Primacy, which has governed Kahje ever since.
 - **The Rescue of the [[Gnome|Gnomes]]:** When the [[Gnome]] homeworld of [[Rakhana]] began to die, the [[Barathu]] evacuated hundreds of thousands of survivors and settled them on Kahje.

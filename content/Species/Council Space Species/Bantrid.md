@@ -19,7 +19,7 @@ aliases:
 | Leader | The Republic of Hibb (disputed) |
 | Council representitive | An [[Embassy\|embassy]] on the [[Citadel]]; ambassador [place holder] |
 
-The **bantrids** are headless creatures that roll rather than walk. They emerged less than five years ago from aeons of stasis beneath [[Eden Prime]], a people forgotten by the galaxy and forgetful of it in turn. Their vault records were damaged, leaving only fragments of their past, and they stepped into a world of [[The Precursors|Ancients]]' ruins and Citadel law without knowing how either had come to be.
+The **bantrids** are headless creatures that roll rather than walk. They emerged less than five years ago from aeons of stasis beneath [[Eden Prime]], a people forgotten by the galaxy and forgetful of it in turn. Their vault records were damaged, leaving only fragments of their past, and they stepped into a world of [[The Precursors|Ancients]]' ruins and [[The Council|Citadel]] law without knowing how either had come to be.
 
 Each bantrid travels on a single dense organic sphere, called the "foot orb," that is ringed by sheaths and driven by countless cilia. On level ground this arrangement gives them speed and makes them nearly impossible to trip. Above the orb rises a stout, striped column of a torso containing eyes, ears, and a small mouth. Bantrids have no head and cannot smell. They are sexless and reproduce by budding, and a newborn's orb needs months of growth before it can move on its own.
 
@@ -35,7 +35,7 @@ The bantrids were made as a servitor species by the **sivvs**, an ancient power 
 
 The vessel's engines were incomplete. Knowing that stasis would erase their memories, the bantrids entered it anyway, hoping that whoever found them would prove kinder than their makers.
 
-For ages the Worldseed drifted before coming to rest beneath the ruins of Eden Prime. Its vaults were taken for part of the Ancients' complex. Less than five years ago the stasis systems failed, and the bantrids emerged into a galaxy they did not recognize and that did not recognize them.
+For ages the Worldseed drifted before coming to rest beneath the ruins of [[Eden Prime]]. Its vaults were taken for part of [[The Precursors|the Ancients]]' complex. Less than five years ago the stasis systems failed, and the bantrids emerged into a galaxy they did not recognize and that did not recognize them.
 
 Their history remains inside the vault-city they call **Hibb**, and the bantrids disagree about what to do with it. The **Republic of Hibb** seeks a mediated democracy and a quiet protectorate. A development faction wants industry and independence. The **Unbroken Sphere** maintains that the ancient bantrids ruled the stars and demands that the offworlders leave. The **Church of Sleep** regards the awakening as a mistake and wishes to return to stasis. The argument is loud, young, and wholly bantrid.
 

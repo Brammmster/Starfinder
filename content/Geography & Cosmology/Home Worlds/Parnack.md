@@ -59,7 +59,7 @@ The [[Orc]] developed a degree of tool use and social complexity before ever lea
 - **First Contact:** The [[The Council|Citadel Council]] makes contact with the [[Orc]] on **Parnack**. It is the first and only attempt at formal diplomacy with the species.
 - **The Death of the Envoy:** The diplomatic envoy is killed by an [[Orc]]. The [[The Council|Council]] concludes that the species cannot be safely approached.
 - **The Quarantine of Parnack:** The [[The Council|Citadel Council]] declares **Parnack** off-limits. Further contact is forbidden, and the [[Orc]] are effectively removed from galactic affairs.
-- **The Shadow Broker:** A single [[Orc]] is smuggled off **Parnack** and eventually rises to become the [[The Shadow Broker]]. A species the galaxy had chosen to ignore becomes one of its most powerful hidden actors.
+- **[[The Shadow Broker]]:** A single [[Orc]] is smuggled off **Parnack** and eventually rises to become the [[The Shadow Broker]]. A species the galaxy had chosen to ignore becomes one of its most powerful hidden actors.
 
 ## See also
 - [[Orc]]

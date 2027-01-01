@@ -19,7 +19,7 @@ tags:
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Khar'shan]] | [[Garden World]] | [[Pahtra]] | Homeworld of the Pahtra and seat of the Hegemony |
+| [[Khar'shan]] | [[Garden World]] | [[Pahtra]] | Homeworld of the [[Pahtra]] and seat of the Hegemony |
 
 ## See also
 

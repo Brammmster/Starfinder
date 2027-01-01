@@ -19,7 +19,7 @@ The **Caleston Rift** is an industrial cluster of the [[Attican Traverse]] built
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Arvuna]] | [[Ocean World]] | [[Kalo]] | Ocean world of the Kalo |
+| [[Arvuna]] | [[Ocean World]] | [[Kalo]] | Ocean world of the [[Kalo]] |
 
 ## See also
 

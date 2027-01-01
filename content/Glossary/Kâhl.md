@@ -7,7 +7,7 @@ aliases:
   - Kâhls
 ---
 
-A **Kâhl** is the leader of a [[Leagues of Votann|Kin]] Hold. The Kâhl carries out the Votann's Judgements, commands the Hold's warriors, and answers for its output to the wider League.
+A **Kâhl** is the leader of a [[Leagues of Votann|Kin]] Hold. The Kâhl carries out the [[Leagues of Votann|Votann]]'s Judgements, commands the Hold's warriors, and answers for its output to the wider League.
 
 | Kâhl | |
 | --- | --- |

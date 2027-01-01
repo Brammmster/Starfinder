@@ -14,9 +14,9 @@ aliases:
 | Location | The [[Citadel]], Widow system |
 | Belligerents | None |
 | Result | [[Lashunta]] settlement of the [[Citadel]] and the opening of the station to the wider galaxy |
-| Consequences | The rise of the Citadel as the political and cultural heart of [[Citadel Space\|Citadel space]]; the later founding of the [[The Council\|Citadel Council]] |
+| Consequences | The rise of the [[Citadel]] as the political and cultural heart of [[Citadel Space\|Citadel space]]; the later founding of the [[The Council\|Citadel Council]] |
 
-The **Discovery of the Citadel** (also **the Finding of the Citadel**) is the finding and settling of the [[Citadel]] by the [[Lashunta]] in **580 BCE**, shortly after that people learned to use the [[Warp Gates]].
+The **Discovery of the [[Citadel]]** (also **the Finding of the [[Citadel]]**) is the finding and settling of the [[Citadel]] by the [[Lashunta]] in **580 BCE**, shortly after that people learned to use the [[Warp Gates]].
 
 The station is vast and unaccountably ancient. It was found unoccupied but not abandoned, its systems running and its [[Keepers]] at work. The [[Lashunta]] claimed it as the seat of a civilization that would one day govern the galaxy.
 
@@ -26,7 +26,7 @@ The discovery is counted as the beginning of recorded galactic history. Everythi
 
 The [[Lashunta]] of [[Thessia]] were among the earliest species to achieve interstellar flight after the [[The Precursors|Precursors]]. They were the first to master the [[Warp Gates]] well enough to explore the network deliberately.
 
-The Lashunta had long possessed an innate command of [[Psionics|psionic powers]]. Lives approaching a thousand years gave them the patience to hunt for answers slowly.
+The [[Lashunta]] had long possessed an innate command of [[Psionics|psionic powers]]. Lives approaching a thousand years gave them the patience to hunt for answers slowly.
 
 Their explorers followed the gates outward for generations, charting primary and secondary links, before they found the station at the junction of a remarkable number of routes. It was not the largest object they had met in the dark. It was unmistakably the work of hands, and no hand now living had shaped it.
 
@@ -44,7 +44,7 @@ The answer, or part of it, was the [[Keepers]]. They are a mute, insectile peopl
 
 They answered no question, obeyed no order, and accepted no payment. They had plainly been grown for the purpose, though no one could say by whom.
 
-The [[Lashunta]] concluded, as every species since has concluded with more or less confidence, that the [[Keepers]] were the work of the [[The Precursors|Precursors]], the builders of the [[Citadel]] and the [[Warp Gates]]. What the [[Keepers]] wanted, and what the station had been built to do, remained as hidden as the Citadel's own core.
+The [[Lashunta]] concluded, as every species since has concluded with more or less confidence, that the [[Keepers]] were the work of the [[The Precursors|Precursors]], the builders of the [[Citadel]] and the [[Warp Gates]]. What the [[Keepers]] wanted, and what the station had been built to do, remained as hidden as the [[Citadel]]'s own core.
 
 ## Settlement
 

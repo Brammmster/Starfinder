@@ -29,16 +29,16 @@ The chapel takes its name from the Iron Veil, a curtain of hammered iron that ha
 - **The Litany of the Anvil:** The chapel's litany is sung over the anvil, short, rhythmic, and loud, timed to the hammer.
 
 ## History
-- **Foundation:** A smith refused a place in the Veiled Chapel because she could not fight founded a forge instead, vowing that the Order would never lack a wall.
+- **Foundation:** A smith refused a place in the [[Veiled Chapel]] because she could not fight founded a forge instead, vowing that the Order would never lack a wall.
 - **The Great Division:** The chapel remained neutral, holding that a Saint may be declared by anyone who needs one, regardless of who does the declaring.
-- **The Ash Purges:** The chapel armed the Veiled Chapel for the Battle of the Ashen Rose. It has never sold arms to the Ash Cells and has three times refused their money.
+- **The Ash Purges:** The chapel armed the [[Veiled Chapel]] for the Battle of the Ashen Rose. It has never sold arms to the [[Ash Cells]] and has three times refused their money.
 - **The Present:** As of 2165 CE the chapel is among the Order's most important houses. Its forges run day and night, and its engineers are in demand across the frontier.
 
 ## Relations
 - **The Chapelhouse:** The [[Chapelhouse of the Ninefold Vow]] commissions the chapel's walls and armour.
-- **The Veiled Chapel:** The [[Veiled Chapel]] is its best customer; the bond between the two houses predates either Master.
-- **The Ash Cells:** The [[Ash Cells]] have sought to buy the chapel's arms, have been refused, and have not forgotten.
-- **The Alliance:** The [[The Alliance|Alliance]] buys the chapel's walls for frontier forts, and the chapel does not ask what the forts are for.
+- **The [[Veiled Chapel]]:** The [[Veiled Chapel]] is its best customer; the bond between the two houses predates either Master.
+- **The [[Ash Cells]]:** The [[Ash Cells]] have sought to buy the chapel's arms, have been refused, and have not forgotten.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] buys the chapel's walls for frontier forts, and the chapel does not ask what the forts are for.
 
 ## See also
 - [[Chapelhouse of the Ninefold Vow]]

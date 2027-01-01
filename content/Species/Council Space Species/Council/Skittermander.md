@@ -36,7 +36,7 @@ The **Skittermander Union**, ruled by the female [[Dalatrass|Dalatrasses]], is l
 
 With so little time, they built empires not of stone but of information. Their civilization came to prize wit, invention, and leverage above all else. Their government, the **Skittermander Union**, is a maze of intermarried [[Dalatrass]] lineages, each scheming against the others while presenting a single face to the galaxy.
 
-**Skittermander** reached the stars early and joined the [[The Council|Citadel Council]] as a founding member, contributing their unmatched science and their intelligence arm, the **Special Tasks Group**. When the [[Shirren Wars]] threatened to consume the galaxy, **Skittermander** geneticists uplifted the [[Vesk]] into an army. When that army turned conqueror, the same geneticists devised the **genophage**.
+**Skittermander** reached the stars early and joined the [[The Council|Citadel Council]] as a founding member, contributing their unmatched science and their intelligence arm, the **Special Tasks Group**. When the [[Shirren Wars]] threatened to consume the galaxy, **Skittermander** geneticists uplifted the [[Vesk]] into an army. When that army turned conqueror, the same geneticists devised the **[[The Genophage|genophage]]**.
 
 The Union has rarely apologized for either act, preferring to judge its choices by their results. A species that lives so briefly tends to be remembered, for good and ill, by the far longer-lived peoples it has helped and harmed.
 

@@ -17,21 +17,21 @@ Founded: During the element zero boom on Mars
 | Headquarters | The Hive, a shipyard district on Mars |
 | Members | Shipwrights, engineers, and foundry crews |
 | Affiliation | None; Sanjaval sells to any buyer |
-| Founded | During the element zero boom on Mars |
+| Founded | During the [[Element Zero\|element zero]] boom on Mars |
 
-**Sanjaval Spaceflight Systems** is a human shipbuilder based in the Hive, a shipyard district on Mars. It is known for rugged, affordable hulls and engines that run long after their warranties expire. Frontier captains trust Sanjaval ships, and Citadel procurement officers pretend not to notice them. The company's motto is simple: a ship that comes back is worth more than a ship that wins.
+**Sanjaval Spaceflight Systems** is a [[Human|human]] shipbuilder based in the Hive, a shipyard district on Mars. It is known for rugged, affordable hulls and engines that run long after their warranties expire. Frontier captains trust Sanjaval ships, and Citadel procurement officers pretend not to notice them. The company's motto is simple: a ship that comes back is worth more than a ship that wins.
 
 Sanjaval is governed by a board led by a chief executive and employs shipwrights, engineers, and foundry crews. It sells to any buyer. As of 2165 CE it is a major shipbuilder with yards on Mars and a research division at the Lucent Shipyards. It is not the largest company in the galaxy, but it is one of the most trusted.
 
 ## History
 
-Sanjaval began as a modest aerospace workshop in the Hive, manufacturing shuttle components and repair kits for the Martian mining fleets. Its founder, a human engineer, held that the best vessel was one its crew could repair without outside help.
+Sanjaval began as a modest aerospace workshop in the Hive, manufacturing shuttle components and repair kits for the Martian mining fleets. Its founder, a [[Human|human]] engineer, held that the best vessel was one its crew could repair without outside help.
 
 The [[Element Zero|element zero]] boom brought wealth. Sanjaval's thrusters were inexpensive, dependable, and simple to maintain, and freighter captains throughout the [[Warp Gates|Warp Gate]] network sought them out. When the [[Element Zero|element zero]] market collapsed, the firm diversified into munitions, firearms, and colony ships, surviving a downturn that eliminated half its competitors.
 
 The expansion of the [[Warp Gates|Warp Gate]] network opened a new market. Sanjaval hulls were not the swiftest, but they were the ones that returned, and frontier worlds purchased them in quantity.
 
-A contract with the Systems Alliance Navy transformed the company, which built tenders, transports, and escort hulls for the Alliance and thereby became a major defense contractor. Inheritorworks, its weapons subsidiary, manufactures the guns, missiles, and armor installed in Sanjaval hulls; it also supplies the mercenary market, a subject the board prefers not to discuss.
+A contract with the [[The Alliance|Systems Alliance]] Navy transformed the company, which built tenders, transports, and escort hulls for [[The Alliance|the Alliance]] and thereby became a major defense contractor. Inheritorworks, its weapons subsidiary, manufactures the guns, missiles, and armor installed in Sanjaval hulls; it also supplies the mercenary market, a subject the board prefers not to discuss.
 
 ## Starship models
 - **Drake:** A light freighter and the firm's bestseller: slow, unattractive, and exceptionally difficult to destroy.
@@ -58,7 +58,7 @@ Its rivals include [[AbadarCorp]]'s shipping division, the [[Aspis Consortium]],
 
 Sanjaval is dependable, affordable, and indifferent to the identity of its customers. A Sanjaval hull in pirate hands is a matter the company prefers not to consider. The board is cautious and conservative, more concerned with keeping the yards operating than with enlarging the brand, and it has rejected every takeover offer and risky contract.
 
-Sanjaval has built hulls for [[Spectres]] who wished no shipyard name on the registry. The company completes the paperwork, accepts the credit, and asks no questions.
+Sanjaval has built hulls for [[Spectres]] who wished no shipyard name on the registry. The company completes the paperwork, accepts the [[Credits|credit]], and asks no questions.
 
 ## See also
 - [[AbadarCorp]]

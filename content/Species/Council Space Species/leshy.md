@@ -14,8 +14,8 @@ council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]; t
 | Species | **leshy** |
 | Homeworld | [[Dekuuna]] |
 | Lifespan | Several centuries. |
-| Leader | The Courts of Dekuuna |
-| Council representitive | An [[Embassy\|embassy]] on the [[Citadel]]; ambassador [place holder]; the Courts of Dekuuna hold no [[Council Seat\|Council seat]] |
+| Leader | The Courts of [[Dekuuna]] |
+| Council representitive | An [[Embassy\|embassy]] on the [[Citadel]]; ambassador [place holder]; the Courts of [[Dekuuna]] hold no [[Council Seat\|Council seat]] |
 
 **Leshies** are immortal spirits of nature from [[Dekuuna]] who dwell within plant vessels shaped like humanoids or animals. When a **leshy** incarnates into a new body it leaves behind most of its memories and experiences, so that the new vessel allows it to perceive the universe afresh, free of mortal preconceptions.
 
@@ -39,7 +39,7 @@ One correlation seems to hold: that between a leshy's vessel and its gender. Les
 
 The **leshy** evolved beneath the canopy of [[Dekuuna]], in a world where movement was costly and haste was punished. Their first societies grew around the slow cultivation of the forest, and their scattered woodland communities united not by conquest but by arbitration: neighbors submitted disputes to neutral mediators, and the resulting rulings accumulated into a body of law.
 
-That tradition became the Courts of Dekuuna, the deliberative government that still governs the planet and measures every question against the long horizon of a world counted in centuries. Contact with the wider galaxy brought the **leshy** an [[Embassy|embassy]] on the [[Citadel]] and a reputation as diplomats and heavy-world engineers. In the modern era the Courts continue to advocate cautious, patient policy, resisting as always the pressure of faster-moving species.
+That tradition became the Courts of [[Dekuuna]], the deliberative government that still governs the planet and measures every question against the long horizon of a world counted in centuries. Contact with the wider galaxy brought the **leshy** an [[Embassy|embassy]] on the [[Citadel]] and a reputation as diplomats and heavy-world engineers. In the modern era the Courts continue to advocate cautious, patient policy, resisting as always the pressure of faster-moving species.
 
 ## Naming convention
 

@@ -47,7 +47,7 @@ For several years a novice studies law, accounting, and ritual before taking the
 
 The faith arose alongside the earliest cities that kept written records. It followed trade routes and came to the [[Citadel]] with merchants who required a god of contracts more urgently than a god of war.
 
-Recurrent disputes over the proper extent of law have divided the faith. The Strict Ledger maintains that an unregulated market is a failure; the Open Hand insists that temples must extend credit to the poor. Each accuses the other of venerating the count rather than the covenant.
+Recurrent disputes over the proper extent of law have divided the faith. The Strict Ledger maintains that an unregulated market is a failure; the Open Hand insists that temples must extend [[Credits|credit]] to the poor. Each accuses the other of venerating the count rather than the covenant.
 
 By 2165 CE Abadar's temples rank among the wealthiest institutions in [[Citadel Space|Citadel space]], and the faith carries sufficient respect that few politicians acknowledge disregarding it. [[AbadarCorp]] observes his teachings after its own fashion, a fact the temples contemplate with mingled pride and caution.
 

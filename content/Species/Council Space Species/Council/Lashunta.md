@@ -14,7 +14,7 @@ council member: "A seat on the [[The Council|Citadel Council]]; councillor [plac
 | Species | **Lashunta** |
 | Homeworld | [[Thessia]] |
 | Lifespan | Roughly 1,000 years. |
-| Leader | The **Lashunta** Republics and the Matriarchs |
+| Leader | The **Lashunta** Republics and the [[Matriarch\|Matriarchs]] |
 | Council representitive | A seat on the [[The Council\|Citadel Council]]; councillor [place holder] |
 
 The **Lashunta** are native to [[Thessia]] and are often regarded as the most influential and respected sentient species in the galaxy, renowned for their elegance, diplomacy, and innate magical capacity. Part of that standing rests on age: they were among the earliest species to achieve interstellar flight after the [[The Precursors|Ancients]], and the first to discover and settle the [[Citadel]].
@@ -35,7 +35,7 @@ The Lashunta have an innate capacity for [[Psionics|psionics]], and lifespans ap
 
 Thinking in centuries rather than decades, **Lashunta** seldom act in haste. Their society, a loose federation of **Lashunta Republics**, is guided in practice by its **[[Matriarch|Matriarchs]]**, elder citizens whose long experience carries enormous weight.
 
-**Lashunta** serve the Council as its diplomats, mediators, and quiet brokers. Their commandos and justicars enforce a personal code that often outruns galactic law. Where the [[Shobhad]] are the Council's shield and the [[Skittermander]] its eyes, the **Lashunta** are its voice, and they intend to keep that voice at the centre of galactic society for centuries to come.
+**Lashunta** serve [[The Council|the Council]] as its diplomats, mediators, and quiet brokers. Their commandos and justicars enforce a personal code that often outruns galactic law. Where the [[Shobhad]] are [[The Council|the Council]]'s shield and the [[Skittermander]] its eyes, the **Lashunta** are its voice, and they intend to keep that voice at the centre of galactic society for centuries to come.
 
 ## Naming convention
 

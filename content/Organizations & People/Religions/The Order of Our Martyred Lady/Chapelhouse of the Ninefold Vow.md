@@ -31,13 +31,13 @@ The Chapelhouse holds the Ninefold Reliquary, the archives of the dead, and the 
 ## History
 - **Foundation:** The Chapelhouse stands on the site of the pass where the Martyred Lady died. The first chapel was a tent, the second a stone room, the third a fortress; the present building is the fourth.
 - **The Great Division:** The Chapelhouse lay at the centre of the Great Division, the argument over whether a Saint may be declared by a chapel or only by the whole Vow. It insisted on the Nine and has never fully won the point.
-- **The Ash Purges:** The Chapelhouse condemned the Ash Cells after the first purges and has spent years trying to bring them to heel. It has never proved that some of its own Masters sheltered them.
+- **The Ash Purges:** The Chapelhouse condemned the [[Ash Cells]] after the first purges and has spent years trying to bring them to heel. It has never proved that some of its own Masters sheltered them.
 - **The Present:** As of 2165 CE the Chapelhouse remains the Order's centre, though its authority is moral rather than military. It can declare a chapel in error; it cannot make a chapel obey.
 
 ## Relations
 - **The Chapels:** The Chapelhouse is the mother house of [[Chapel of the Broken Sword]], [[Veiled Chapel]], [[Knights of the Ninth Vow]], [[Ash Cells]], [[Chapel of the Ashen Rose]], [[Chapel of the Iron Veil]], and [[Chapel of the Last Wall]].
-- **The Alliance:** The [[The Alliance|Alliance]] keeps the Chapelhouse under close watch. The Grand Master is tolerated, not trusted.
-- **The Citadel:** Governments across [[Citadel Space|Citadel space]] have protested the Chapelhouse's shrines and sermons, and more than one diplomatic incident has begun at its door.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] keeps the Chapelhouse under close watch. The Grand Master is tolerated, not trusted.
+- **The [[Citadel]]:** Governments across [[Citadel Space|Citadel space]] have protested the Chapelhouse's shrines and sermons, and more than one diplomatic incident has begun at its door.
 
 ## See also
 - [[The Order of Our Martyred Lady]]

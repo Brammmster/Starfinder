@@ -31,8 +31,8 @@ Keepers move in quick, precise scuttles, with none of the noise or hesitation of
 ## History
 
 - **Origins:** Where the **Keepers** came from is unknown, and this is the one point on which every scholar of the [[Citadel]] agrees. They are believed to have been created by the [[The Precursors|Precursors]] as part of the station's original design, caretakers grown to keep the [[Citadel]] running long after its makers were gone. No examination has settled whether they are machine, organism, or something between the two.
-- **The Keeping:** The **Keepers** work to a schedule measured in centuries or millennia rather than days, ignoring the [[Embassy|embassies]], the Wards, the Council, and the residents who owe them their lives. Their numbers remain constant, or nearly so, although the records of the [[Citadel]] note that the count occasionally shifts for reasons no one has determined.
-- **The Question:** Attempts to study a living **Keeper** have a way of quietly failing. When a **Keeper** dies, its fellows reclaim it, and no body has ever been recovered for examination. What the **Keepers** want, if they want anything, and what purpose they still serve beyond the keeping of the station, remain as hidden as the Citadel's own core.
+- **The Keeping:** The **Keepers** work to a schedule measured in centuries or millennia rather than days, ignoring the [[Embassy|embassies]], the Wards, [[The Council|the Council]], and the residents who owe them their lives. Their numbers remain constant, or nearly so, although the records of the [[Citadel]] note that the count occasionally shifts for reasons no one has determined.
+- **The Question:** Attempts to study a living **Keeper** have a way of quietly failing. When a **Keeper** dies, its fellows reclaim it, and no body has ever been recovered for examination. What the **Keepers** want, if they want anything, and what purpose they still serve beyond the keeping of the station, remain as hidden as the [[Citadel]]'s own core.
 
 ## See also
 - [[Citadel]]

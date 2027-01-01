@@ -23,7 +23,7 @@ Space Region: "[[Terminus Systems]]"
 | Major Species          | [[Space Goblin\|Goblin]]                                                                                                |
 | Capital                | Hatash (disputed)                                                                                                       |
 | Major Settlements      | Hatash, Ushk, Vhor                                                                                                      |
-| Primary Languages      | Goblin                                                                                                                  |
+| Primary Languages      | [[Space Goblin\|Goblin]]                                                                                                                  |
 | Council Representative | None; the [[Space Goblin\|Goblins]] have no unified government and hold no seat on the [[The Council\|Citadel Council]] |
 
 A [[The Alliance|Systems Alliance]] official once summarized his tour of the [[Space Goblin|Goblin]] homeworld as follows: "You can make your own **Heshtok** in two steps: take hell, then add [[Space Goblin|Goblins]]." The planet is highly volcanically active, leading to periodic releases of toxic gases into the air and water supplies, as well as other extreme situations that gave rise to the [[Space Goblin|Goblin]]'s legendary adaptability. Overcrowding and the extermination of most of their ecology led to a planet covered in weeds and hardy vermin.
@@ -45,7 +45,7 @@ Heshtok is small and violent, formed by constant geological activity. Lava field
 
 Life on Heshtok is opportunistic and nearly impossible to kill. Overcrowding and scavenging destroyed the planet's larger ecology long ago. Hardy weeds, mats of chemosynthetic growth, and swarms of vermin that eat almost anything now cover the surface. The [[Space Goblin|Goblins]] dominate the planet and rank as its most successful scavengers, adapted to survive radiation, toxins, and the periodic catastrophes that would kill most other humanoids.
 
-Goblins live wherever they can, crowding into scrap warrens within the ruins of older settlements and the shelter of volcanic tunnels. Agriculture is minimal and large-scale industry nonexistent. The population survives by scavenging, salvaging, and raiding, and communities are as likely to fight over a working air scrubber as to cooperate. Outsiders see Heshtok as a hell world. Its inhabitants see simply home, and for most of them it is the only place they will ever know.
+[[Space Goblin|Goblins]] live wherever they can, crowding into scrap warrens within the ruins of older settlements and the shelter of volcanic tunnels. Agriculture is minimal and large-scale industry nonexistent. The population survives by scavenging, salvaging, and raiding, and communities are as likely to fight over a working air scrubber as to cooperate. Outsiders see Heshtok as a hell world. Its inhabitants see simply home, and for most of them it is the only place they will ever know.
 
 ## History
 
@@ -59,7 +59,7 @@ The [[Space Goblin|Goblins]] never produced a single government. Short lifespans
 
 - **Rise of the Bloodline Gangs:** [[Space Goblin]] society takes shape around bloodline gangs and tribal chieftains, the only enduring form of organization the species has sustained.
 - **First Contact:** A [[Citadel]] survey vessel makes contact with the [[Space Goblin|Space Goblins]]. Much of the galaxy treats them as vermin rather than a peer species.
-- **The Goblin Diaspora:** [[Space Goblin|Space Goblins]] depart Heshtok in large numbers. Powers that value their numbers and adaptability hire them off-world as mercenaries, laborers, and shock troops.
+- **The [[Space Goblin|Goblin]] Diaspora:** [[Space Goblin|Space Goblins]] depart Heshtok in large numbers. Powers that value their numbers and adaptability hire them off-world as mercenaries, laborers, and shock troops.
 - **Service in the Mercenary Companies:** [[Space Goblin]] gangs are absorbed into multispecies mercenary outfits, and the species gains a reputation as expendable but effective soldiers.
 
 ## See also

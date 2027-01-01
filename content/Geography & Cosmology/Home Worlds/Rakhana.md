@@ -24,7 +24,7 @@ Space Region: "[[Terminus Systems]]"
 | Capital | None surviving; the ruins of the former capital of **Ishara** stand abandoned |
 | Major Settlements | No functioning major settlements; scattered enclaves cluster around the last viable aquifers |
 | Primary Languages | [[Gnome]]; archaic regional dialects |
-| Council Representative | None; the [[Gnome\|Gnomes]] are represented on the Citadel through the [[Barathu]] |
+| Council Representative | None; the [[Gnome\|Gnomes]] are represented on the [[Citadel]] through the [[Barathu]] |
 
 **Rakhana** is the dying homeworld of the [[Gnome|Gnomes]], an arid world whose seas and soils were spent by the civilization that grew upon it. It was once a temperate planet of shallow oceans and broad grasslands, but centuries of unchecked industry and runaway population growth stripped it of its resources. What remains is a desert world of dry seabeds, salt flats, and the ruins of cities built for a planet that no longer exists.
 
@@ -64,7 +64,7 @@ The planet's decline was gradual and self-inflicted. [[Gnome]] industry and popu
 - **The Great Drying:** Rakhana's seas shrink. Its aquifers fall. Its grasslands turn to desert as the [[Gnome|Gnomes]] recognize too late that their world cannot be restored.
 - **The Wars of Scarcity:** Water and arable land run out. The [[Gnome|Gnomes]]' nations fall into generations of conflict that further devastate what remains of the planet.
 - **First Contact with the [[Barathu]]:** In 1985 CE, the [[Barathu]] discover Rakhana. They find a dying world whose people have no way off it.
-- **The Waves of Evacuation:** The [[Barathu]] evacuate [[Gnome|Gnomes]] in a series of waves. They carry away only a few hundred thousand of the planet's billions before the effort ends.
+- **[[The Waves of Evacuation]]:** The [[Barathu]] evacuate [[Gnome|Gnomes]] in a series of waves. They carry away only a few hundred thousand of the planet's billions before the effort ends.
 - **The Abandonment:** The evacuation ceases. The [[Gnome|Gnomes]] of Rakhana are left behind to a slow extinction, a fact that shapes the identity of every [[Gnome]] born afterward.
 
 ## See also

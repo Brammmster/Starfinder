@@ -6,7 +6,7 @@ tags:
   - Silean
 ---
 
-The **Silean Nebula** is a quiet, green region of [[Citadel Space]] and the home cluster of the [[leshy]]. Its principal world is [[Dekuuna]], a [[Garden World]] and the leshy homeworld.
+The **Silean Nebula** is a quiet, green region of [[Citadel Space]] and the home cluster of the [[leshy]]. Its principal world is [[Dekuuna]], a [[Garden World]] and the [[leshy]] homeworld.
 
 | Silean Nebula | |
 | --- | --- |
@@ -19,7 +19,7 @@ The **Silean Nebula** is a quiet, green region of [[Citadel Space]] and the home
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Dekuuna]] | [[Garden World]] | [[leshy]] | Homeworld of the leshy |
+| [[Dekuuna]] | [[Garden World]] | [[leshy]] | Homeworld of the [[leshy]] |
 
 ## See also
 

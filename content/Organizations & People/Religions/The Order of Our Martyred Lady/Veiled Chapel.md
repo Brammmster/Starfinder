@@ -31,15 +31,15 @@ The Veiled Chapel is not a monastery. It is a barracks with an altar. Its member
 ## History
 - **Foundation:** The survivors of the pass, the battle in which the Martyred Lady died, brought the Veil home and built a chapel around it.
 - **The Great Division:** The chapel sided with the Chapelhouse and has never wavered, holding that a Saint may be declared only by the whole Vow.
-- **The Ash Purges:** The chapel fought the Ash Cells at the Battle of the Ashen Rose and has never forgiven them. Its Master keeps a list of the Ash Cells' dead, and it is not short.
+- **The Ash Purges:** The chapel fought the [[Ash Cells]] at the Battle of the Ashen Rose and has never forgiven them. Its Master keeps a list of the [[Ash Cells]]' dead, and it is not short.
 - **The Present:** As of 2165 CE the chapel is the Order's most visible military face. When a crusade is preached, the Veiled Chapel answers first.
 
 ## Relations
 - **The Chapelhouse:** The [[Chapelhouse of the Ninefold Vow]] confirms the Master and guards the Veil's provenance.
 - **The Broken Sword:** The [[Chapel of the Broken Sword]] sends penitents who have completed their penance.
-- **The Knights of the Ninth Vow:** The [[Knights of the Ninth Vow]] escort the Veil when it leaves the chapel.
-- **The Ash Cells:** The [[Ash Cells]] are the chapel's enemy, whom the chapel has fought in the open.
-- **The Alliance:** The [[The Alliance|Alliance]] watches the chapel closely; its officers regard the Veiled Company as a useful and dangerous ally.
+- **The [[Knights of the Ninth Vow]]:** The [[Knights of the Ninth Vow]] escort the Veil when it leaves the chapel.
+- **The [[Ash Cells]]:** The [[Ash Cells]] are the chapel's enemy, whom the chapel has fought in the open.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] watches the chapel closely; its officers regard the Veiled Company as a useful and dangerous ally.
 
 ## See also
 - [[The Order of Our Martyred Lady]]

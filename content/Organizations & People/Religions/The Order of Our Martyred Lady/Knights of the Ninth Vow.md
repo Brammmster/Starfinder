@@ -31,14 +31,14 @@ The Knights are not the Order's shock troops. They are its honour guard. A Knigh
 ## History
 - **Foundation:** The Knights were founded by the Grand Master who moved the Order's seat to the Chapelhouse. She wanted a guard that could fight and a procession that could impress, and she got both.
 - **The Great Division:** The Knights stayed neutral, and that neutrality is why the Chapelhouse still has a guard. A Knight who takes sides is asked to leave.
-- **The Ash Purges:** The Knights refused to ride with the Ash Cells, who have never forgiven them. The Knights have lost three lances to Ash ambushes and replaced them.
+- **The Ash Purges:** The Knights refused to ride with the [[Ash Cells]], who have never forgiven them. The Knights have lost three lances to Ash ambushes and replaced them.
 - **The Present:** As of 2165 CE the Knights remain the Order's ceremonial face. They are fewer than they were, and more careful.
 
 ## Relations
 - **The Chapelhouse:** The [[Chapelhouse of the Ninefold Vow]] is the Knights' home and the resting place of the reliquary.
-- **The Veiled Chapel:** The [[Veiled Chapel]] fights and the Knights ride; the two chapels respect each other and do not mix.
-- **The Ash Cells:** The [[Ash Cells]] are the Knights' enemy, and the Knights do not take prisoners.
-- **The Alliance:** The [[The Alliance|Alliance]] counts the Knights harmless, and the Knights encourage that view.
+- **The [[Veiled Chapel]]:** The [[Veiled Chapel]] fights and the Knights ride; the two chapels respect each other and do not mix.
+- **The [[Ash Cells]]:** The [[Ash Cells]] are the Knights' enemy, and the Knights do not take prisoners.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] counts the Knights harmless, and the Knights encourage that view.
 
 ## See also
 - [[The Order of Our Martyred Lady]]

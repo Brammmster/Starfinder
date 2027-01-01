@@ -7,7 +7,7 @@ aliases:
   - The Collective
 ---
 
-The **Szandite Collective** is a loose commonwealth of frontier worlds linked by the [[Szandite]] crystal network. Member worlds govern themselves and send representatives to a standing assembly that coordinates trade, defence, and the network. It holds no seat or [[Embassy|embassy]] on the [[Citadel]].
+The **[[Szandite]] Collective** is a loose commonwealth of frontier worlds linked by the [[Szandite]] crystal network. Member worlds govern themselves and send representatives to a standing assembly that coordinates trade, defence, and the network. It holds no seat or [[Embassy|embassy]] on the [[Citadel]].
 
 | Szandite Collective | |
 | --- | --- |

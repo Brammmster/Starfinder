@@ -11,7 +11,7 @@ tags:
 | Argos Rho | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Caleston |
+| Notable Systems | [[Caleston]] |
 | Notable Worlds | [[Caleston]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ tags:
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Caleston]] | [[Terrestrial World]] | [[Copaxi]] | Industrial homeworld of the Copaxi |
+| [[Caleston]] | [[Terrestrial World]] | [[Copaxi]] | Industrial homeworld of the [[Copaxi]] |
 
 ## See also
 

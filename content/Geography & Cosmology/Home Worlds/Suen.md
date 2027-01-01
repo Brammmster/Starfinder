@@ -58,7 +58,7 @@ For reasons that remain debated, the [[Shirren]] eventually expanded beyond **Su
 
 - **1 CE: The [[Shirren Wars]]:** The [[Shirren]] erupt from **Suen** into the galaxy, beginning a series of wars that would last nearly three centuries.
 - **The Uplift of the [[Vesk]]:** Facing defeat, the [[The Council|Citadel Council]] elevates the [[Vesk]] as a weapon against the hives. It is a decision with consequences far beyond the war.
-- **300 CE: The Fall of Suen:** [[Vesk]] and [[The Council|Council]] forces drive the [[Shirren]] back to their homeworld and sterilize it from orbit. The Queens are destroyed, and the species is believed extinct.
+- **300 CE: [[The Fall of Suen]]:** [[Vesk]] and [[The Council|Council]] forces drive the [[Shirren]] back to their homeworld and sterilize it from orbit. The Queens are destroyed, and the species is believed extinct.
 
 ## See also
 - [[Shirren]]

@@ -6,7 +6,7 @@ tags:
   - Crescent
 ---
 
-The **Crescent Nebula** is a lightly regulated Terminus cluster on the seam between [[Citadel Space]] and the [[Terminus Systems]]. Its principal world is [[Heshtok]], a [[Volcanic World]] and the homeworld of the [[Space Goblin|Space Goblins]].
+The **Crescent Nebula** is a lightly regulated [[Terminus Systems|Terminus]] cluster on the seam between [[Citadel Space]] and the [[Terminus Systems]]. Its principal world is [[Heshtok]], a [[Volcanic World]] and the homeworld of the [[Space Goblin|Space Goblins]].
 
 | Crescent Nebula | |
 | --- | --- |
@@ -19,7 +19,7 @@ The **Crescent Nebula** is a lightly regulated Terminus cluster on the seam betw
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Heshtok]] | [[Volcanic World]] | [[Space Goblin\|Space Goblins]] | Homeworld of the Space Goblins |
+| [[Heshtok]] | [[Volcanic World]] | [[Space Goblin\|Space Goblins]] | Homeworld of the [[Space Goblin\|Space Goblins]] |
 
 ## See also
 

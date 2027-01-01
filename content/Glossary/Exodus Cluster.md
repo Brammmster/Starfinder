@@ -6,12 +6,12 @@ tags:
   - Exodus
 ---
 
-The **Exodus Cluster** is the first region of space humanity settled beyond its own system. Its principal worlds are [[Eden Prime]] and [[Terra Nova]], two early [[Garden World]] colonies.
+The **Exodus Cluster** is the first region of space [[Human|humanity]] settled beyond its own system. Its principal worlds are [[Eden Prime]] and [[Terra Nova]], two early [[Garden World]] colonies.
 
 | Exodus Cluster | |
 | --- | --- |
 | Region | [[Alliance Space]] |
-| Notable Systems | Utopia, Terra Nova |
+| Notable Systems | Utopia, [[Terra Nova]] |
 | Notable Worlds | [[Eden Prime]], [[Terra Nova]] |
 | Stations | None recorded |
 
@@ -19,8 +19,8 @@ The **Exodus Cluster** is the first region of space humanity settled beyond its 
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Eden Prime]] | [[Garden World]] | [[Human\|Humans]] | Early Alliance colony |
-| [[Terra Nova]] | [[Garden World]] | [[Human\|Humans]] | Loyalist colony; major Alliance world |
+| [[Eden Prime]] | [[Garden World]] | [[Human\|Humans]] | Early [[The Alliance\|Alliance]] colony |
+| [[Terra Nova]] | [[Garden World]] | [[Human\|Humans]] | Loyalist colony; major [[The Alliance\|Alliance]] world |
 
 ## See also
 

@@ -30,15 +30,15 @@ An Ash Cell is small, secret, and hard to find. Its members do not wear the Orde
 
 ## History
 - **Origin:** The Ash Cells appeared after the earliest frontier purges, when a band of veterans concluded that the Chapelhouse's rules of restraint were a luxury the frontier could not afford. They adopted the Ash Rose as their sign and have been burning ever since.
-- **The Condemnation:** The Chapelhouse issued its condemnation after the burning of a settlement that had sheltered a human family. The condemnation was public; the cells outlived it.
+- **The Condemnation:** The Chapelhouse issued its condemnation after the burning of a settlement that had sheltered a [[Human|human]] family. The condemnation was public; the cells outlived it.
 - **The Battle of the Ashen Rose:** [[Veiled Chapel]] fought the cells at the Battle of the Ashen Rose and broke them. Within a year they had reformed.
 - **The Present:** As of 2165 CE the Ash Cells remain scattered and secret. The Chapelhouse denies they are a chapel, and the [[The Alliance|Alliance]] has posted bounties on their leaders.
 
 ## Relations
 - **The Chapelhouse:** The [[Chapelhouse of the Ninefold Vow]] condemns the cells, and has never succeeded in proving that some of its Masters give them shelter.
 - **The Broken Sword:** The [[Chapel of the Broken Sword]] counts itself the cells' enemy. The cells have burned its ward; the chapel has buried its own.
-- **The Veiled Chapel:** The [[Veiled Chapel]] met the cells at the Battle of the Ashen Rose, and the cells have not forgotten.
-- **The Alliance:** The [[The Alliance|Alliance]] treats the cells as a terrorist movement and offers bounties for their leaders.
+- **The [[Veiled Chapel]]:** The [[Veiled Chapel]] met the cells at the Battle of the Ashen Rose, and the cells have not forgotten.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] treats the cells as a terrorist movement and offers bounties for their leaders.
 
 ## See also
 - [[The Order of Our Martyred Lady]]

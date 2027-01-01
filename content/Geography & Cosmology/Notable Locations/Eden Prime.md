@@ -26,11 +26,11 @@ Space Region: "[[Alliance Space]]"
 | Primary Languages | English; Trade |
 | Council Representative | None directly; represented by the [[Human]] [[Embassy\|embassy]] on the [[Citadel]] |
 
-**Eden Prime** is one of humanity's earliest and most beloved colonies, a green, temperate garden world of low hills, working farms, and quiet towns. It was among the first worlds the [[Human|Systems Alliance]] planted after the Charon Gate opened, and for many humans it remains the symbol of everything expansion promised: room to breathe, land to farm, and a horizon wide enough for anyone.
+**Eden Prime** is one of [[Human|humanity]]'s earliest and most beloved colonies, a green, temperate garden world of low hills, working farms, and quiet towns. It was among the first worlds the [[Human|Systems Alliance]] planted after the Charon Gate opened, and for many [[Human|humans]] it remains the symbol of everything expansion promised: room to breathe, land to farm, and a horizon wide enough for anyone.
 
-**Eden Prime** is not only a farm world. Beneath its fields and hills lie the ruins of the [[The Precursors|Precursors]], evidence that the species humanity found on Mars once walked this world too. The discovery made the colony a place of study as well as settlement, and the Alliance guards the ruins carefully.
+**Eden Prime** is not only a farm world. Beneath its fields and hills lie the ruins of the [[The Precursors|Precursors]], evidence that the species [[Human|humanity]] found on Mars once walked this world too. The discovery made the colony a place of study as well as settlement, and [[The Alliance|the Alliance]] guards the ruins carefully.
 
-The planet's fame rests on what it is rather than what it holds: a quiet, prosperous world, and what humans like to believe the future should look like.
+The planet's fame rests on what it is rather than what it holds: a quiet, prosperous world, and what [[Human|humans]] like to believe the future should look like.
 
 ## Environment
 
@@ -51,13 +51,13 @@ The colony is deliberately low-density. **Eden Prime**'s people live in scattere
 
 ### Origins
 
-**Eden Prime** was settled in the early years of human expansion, one of the first garden worlds the [[Human|Systems Alliance]] found beyond Sol. Its habitability made it a natural choice, as did its distance from anything threatening. Its townships grew quickly into one of the most prosperous human communities outside the homeworld.
+**Eden Prime** was settled in the early years of [[Human|human]] expansion, one of the first garden worlds the [[Human|Systems Alliance]] found beyond Sol. Its habitability made it a natural choice, as did its distance from anything threatening. Its townships grew quickly into one of the most prosperous [[Human|human]] communities outside the homeworld.
 
 ### Major events
 
-- **The first settlements:** **Eden Prime** is founded as one of humanity's earliest colonies, its fertile plains drawing settlers from across the Sol system.
+- **The first settlements:** **Eden Prime** is founded as one of [[Human|humanity]]'s earliest colonies, its fertile plains drawing settlers from across the Sol system.
 - **The discovery of the ruins:** [[The Precursors|Precursor]] ruins are uncovered in the northern hills, and the colony becomes a site of science as well as agriculture.
-- **Modern era:** **Eden Prime** remains among the most prosperous and best-loved [[Human]] colonies. It is the garden world the Alliance shows to the galaxy, proof that humanity means to build rather than merely take.
+- **Modern era:** **Eden Prime** remains among the most prosperous and best-loved [[Human]] colonies. It is the garden world [[The Alliance|the Alliance]] shows to the galaxy, proof that [[Human|humanity]] means to build rather than merely take.
 
 ## See also
 - [[Exodus Cluster]]

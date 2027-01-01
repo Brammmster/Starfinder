@@ -25,7 +25,7 @@ That competition has never escalated into outright war, but it has produced a nu
 
 The Verge is patrolled by the [[The Alliance|Systems Alliance]] military, which does not have enough ships to police the region properly. Patrols are thin and widely spaced, and in many instances a patrol ship arrives at a colony in trouble only after the damage is done.
 
-The [[Pahtra]] hold the Verge to be rightfully theirs and have consistently opposed the [[The Alliance|Alliance]] being allowed to colonize planets there. These tensions later led to the Skyllian Blitz, a large pirate and slaver assault on an Alliance colony in the Verge.
+The [[Pahtra]] hold the Verge to be rightfully theirs and have consistently opposed the [[The Alliance|Alliance]] being allowed to colonize planets there. These tensions later led to the Skyllian Blitz, a large pirate and slaver assault on an [[The Alliance|Alliance]] colony in the Verge.
 
 ## Environment
 
@@ -44,13 +44,13 @@ The settlements of the Verge are small and scattered. [[Human]] colonies and [[P
 
 ### Origins
 
-The Verge was known to [[Pahtra]] traders and settlers long before it was known to [[Human|Humans]], and the [[Pahtra|Pahtra Hegemony]] has never stopped regarding it as its own. Human expansion past the Charon Gate brought [[The Alliance|Alliance]] colonists into the same systems, and the two peoples found themselves competing for the same worlds.
+The Verge was known to [[Pahtra]] traders and settlers long before it was known to [[Human|Humans]], and the [[Pahtra|Pahtra Hegemony]] has never stopped regarding it as its own. [[Human]] expansion past the Charon Gate brought [[The Alliance|Alliance]] colonists into the same systems, and the two peoples found themselves competing for the same worlds.
 
 ### Major events
 
-- **The Pahtra claim:** The [[Pahtra]] hold the Verge to be rightfully theirs, and they oppose the [[The Alliance|Alliance]] being allowed to colonize planets in the region.
-- **The embassy closes:** In protest at the refusal of the [[The Council|Citadel Council]] to limit [[Human]] expansion in the Verge, the [[Pahtra]] close their [[Embassy|embassy]] on the [[Citadel]], withdraw into their home systems, and effectively become a rogue state.
-- **The Skyllian Blitz:** Tensions between the two peoples later break into open violence when a large pirate and slaver force assaults an Alliance colony in the Verge.
+- **The [[Pahtra]] claim:** The [[Pahtra]] hold the Verge to be rightfully theirs, and they oppose the [[The Alliance|Alliance]] being allowed to colonize planets in the region.
+- **The [[Embassy|embassy]] closes:** In protest at the refusal of the [[The Council|Citadel Council]] to limit [[Human]] expansion in the Verge, the [[Pahtra]] close their [[Embassy|embassy]] on the [[Citadel]], withdraw into their home systems, and effectively become a rogue state.
+- **The Skyllian Blitz:** Tensions between the two peoples later break into open violence when a large pirate and slaver force assaults an [[The Alliance|Alliance]] colony in the Verge.
 
 ## See also
 

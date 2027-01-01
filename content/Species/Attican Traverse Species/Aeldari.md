@@ -21,7 +21,7 @@ The **Aeldari** are an ancient, long-lived species native to [[Feros]]. Tall, sl
 
 Aeldari civilization grew up among the ruins of the [[The Precursors|Ancients]], whose abandoned domed cities cover [[Feros]]. The Aeldari have spent the ages since as custodians as much as rulers. They are a people in slow, graceful decline: their numbers no longer grow, their great age has passed, and their energies turn now to art, scholarship, and the preservation of memory. They keep an [[Embassy|embassy]] on the [[Citadel]] but hold no [[Council Seat|Council seat]] on the [[The Council|Citadel Council]], and they are often the first to be consulted and the last to be heeded.
 
-As of 2165 CE, the Aeldari remain a small but influential presence in Citadel affairs. Their standing rests on memory and counsel rather than on numbers or expansion, and on a history that reaches back to the Ancients themselves.
+As of 2165 CE, the Aeldari remain a small but influential presence in Citadel affairs. Their standing rests on memory and counsel rather than on numbers or expansion, and on a history that reaches back to [[The Precursors|the Ancients]] themselves.
 
 ## Appearance
 
@@ -31,7 +31,7 @@ Dress is a work of art, as their cities are. The Aeldari favour flowing robes an
 
 ## History
 
-The **Aeldari** arose on [[Feros]] among the ruins of the [[The Precursors|Ancients]]. Their oldest traditions hold that the Ancients shaped their earliest civilization, though the nature of that contact, like the Ancients themselves, is lost to time. From those beginnings they built a culture of great cities and deep scholarship, and in time they carried their learning to the [[Warp Gates]] and the wider galaxy.
+The **Aeldari** arose on [[Feros]] among the ruins of the [[The Precursors|Ancients]]. Their oldest traditions hold that [[The Precursors|the Ancients]] shaped their earliest civilization, though the nature of that contact, like [[The Precursors|the Ancients]] themselves, is lost to time. From those beginnings they built a culture of great cities and deep scholarship, and in time they carried their learning to the [[Warp Gates]] and the wider galaxy.
 
 They never expanded as their neighbors did. Long lives, a small birthrate, and a profound attachment to [[Feros]] kept them close to home. Other species multiplied, while the **Aeldari** measured themselves by what they preserved, not by what they conquered. Their civilization grew old rather than large, and over the ages it settled into a long, quiet decline. They are respected, courted for their wisdom, and regarded by many as a people nearer to their ending than their beginning.
 

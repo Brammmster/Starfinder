@@ -11,7 +11,7 @@ tags:
 | Sentry Omega | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Virmire |
+| Notable Systems | [[Virmire]] |
 | Notable Worlds | [[Virmire]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ tags:
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Virmire]] | [[Ocean World]] | [[Ijtikri]] | Homeworld of the Ijtikri; vesk vassal world |
+| [[Virmire]] | [[Ocean World]] | [[Ijtikri]] | Homeworld of the [[Ijtikri]]; [[Vesk\|vesk]] vassal world |
 
 ## See also
 

@@ -19,7 +19,7 @@ council ambassador: "An embassy on the [[Citadel]]; ambassador [place holder]; t
 
 The **Ysoki** of [[Irune]] are a small, quick-breeding people native to one of the galaxy's least hospitable worlds: a high-gravity planet wrapped in crushing pressure and an ammonia-rich atmosphere that no other known species can breathe. Unable to survive unaided anywhere else, the **Ysoki** turned outward through trade. A remarkable talent for numbers, risk, and paperwork earned them influence far beyond their physical stature.
 
-They are, above all, the bankers of the galaxy. The standardized credit underpinning trade across the [[Citadel]] and much of known space was devised by **Ysoki** financiers and remains in their administration. Few governments or corporations do not owe a **Ysoki** bank something. The **Ysoki** Protectorate rules [[Irune]] and its scattered holdings as a client state of the [[Shobhad]] Hierarchy, a relationship the **Ysoki** endure for the protection it buys.
+They are, above all, the bankers of the galaxy. The standardized [[Credits|credit]] underpinning trade across the [[Citadel]] and much of known space was devised by **Ysoki** financiers and remains in their administration. Few governments or corporations do not owe a **Ysoki** bank something. The **Ysoki** Protectorate rules [[Irune]] and its scattered holdings as a client state of the [[Shobhad]] Hierarchy, a relationship the **Ysoki** endure for the protection it buys.
 
 For all their economic weight, the **Ysoki** have never been granted a seat on the [[The Council|Citadel Council]]. An ambassador and their own leverage represent them instead, and they have spent centuries petitioning for more. That grievance colors nearly every **Ysoki** account of galactic politics.
 
@@ -33,7 +33,7 @@ For all their economic weight, the **Ysoki** have never been granted a seat on t
 
 Once they reached the wider galaxy, they found that no other world would let them breathe unaided. They therefore made themselves useful rather than numerous, building a reputation as brokers and negotiators. The **Ysoki** Protectorate allied itself with the [[Shobhad]] Hierarchy as a client state, exchanging some of its sovereignty for military protection it could not supply itself.
 
-In the same era **Ysoki** financiers devised the credit, the common currency that made interstellar commerce practical and the **Ysoki** indispensable. The [[The Council|Citadel Council]] welcomed their money and their ledgers but not their voice. Despite centuries of petitions the **Ysoki** still lack a seat and are represented only by an ambassador, a slight they have never stopped resenting and have never stopped profiting from.
+In the same era **Ysoki** financiers devised the [[Credits|credit]], the common currency that made interstellar commerce practical and the **Ysoki** indispensable. The [[The Council|Citadel Council]] welcomed their money and their ledgers but not their voice. Despite centuries of petitions the **Ysoki** still lack a seat and are represented only by an ambassador, a slight they have never stopped resenting and have never stopped profiting from.
 
 ## Naming convention
 

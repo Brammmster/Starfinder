@@ -17,7 +17,7 @@ aliases:
 | Result | A few hundred thousand [[Gnome\|Gnomes]] evacuated; [[Rakhana]] abandoned and its remaining billions left behind |
 | Consequences | The [[Gnome\|Gnomes]] as a [[Barathu]] protectorate; the **Abandonment**; a debt and a grief that define [[Gnome]] identity |
 
-The **Waves of Evacuation** (also **the Evacuation of Rakhana**) are the [[Barathu]] effort, beginning in **1985 CE**, to rescue the [[Gnome|Gnomes]] from the dying world of [[Rakhana]]. Over successive waves the [[Barathu]] carried away a few hundred thousand [[Gnome|Gnomes]] out of a population of billions. Then they ended the effort and abandoned the planet. Every [[Gnome]] now living beyond [[Rakhana]] descends from those few who got off.
+The **Waves of Evacuation** (also **the Evacuation of [[Rakhana]]**) are the [[Barathu]] effort, beginning in **1985 CE**, to rescue the [[Gnome|Gnomes]] from the dying world of [[Rakhana]]. Over successive waves the [[Barathu]] carried away a few hundred thousand [[Gnome|Gnomes]] out of a population of billions. Then they ended the effort and abandoned the planet. Every [[Gnome]] now living beyond [[Rakhana]] descends from those few who got off.
 
 The Waves are remembered as an act of mercy. They are also a monument to a disaster that could not be undone. The [[Barathu]] spent enormous wealth to save a people that was not their own. The [[Gnome|Gnomes]] were left, in the great majority, behind. Both facts are true, and the tension between them shapes the relationship between the two species to this day.
 
@@ -58,7 +58,7 @@ The survivors, settled as a [[Barathu]] protectorate, traded their labor and the
 - **A protectorate:** The [[Gnome|Gnomes]] became the [[Barathu]]'s closest companions and clients. They are represented on the [[Citadel]] through the [[Barathu]] and serve as their operatives, artisans, and envoys throughout [[Citadel Space|Citadel space]].
 - **The [[Gnome|Gnomes]] in [[Citadel Space]]:** A few hundred thousand survivors grew, over the centuries, into a small but far-flung people. They are present in every port, valued for hands that are never idle and a memory that never quite forgets.
 - **Kepral's:** [[Kahje]]'s humid air, so like the world the [[Gnome|Gnomes]] were saved to, gradually fills a [[Gnome]]'s lungs with a degenerative illness the [[Barathu]] call **Kepral's**. The climate that keeps them alive is also the thing that slowly drowns them. Most [[Gnome|Gnomes]] choose to spend their remaining decades in service rather than in comfort.
-- **The memory of Rakhana:** The Abandonment endures in [[Gnome]] culture as both wound and discipline. The [[Gnome|Gnomes]] remember everything, every face left behind on [[Rakhana]], and their philosophers treat that memory as the only homeland they were allowed to keep.
+- **The memory of [[Rakhana]]:** The Abandonment endures in [[Gnome]] culture as both wound and discipline. The [[Gnome|Gnomes]] remember everything, every face left behind on [[Rakhana]], and their philosophers treat that memory as the only homeland they were allowed to keep.
 
 ## See also
 

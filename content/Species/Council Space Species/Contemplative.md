@@ -35,7 +35,7 @@ The contemplatives were once humanoids, and what they are now was their own choi
 
 What remains is a scattered people with a long memory and no homeland. Contemplative enclaves are quiet, cold, and deliberately difficult to enter. Their inhabitants rest portions of their brains in shifts, a practice they call "logging," and maintain a communal memory capable of outlasting any single individual. They value debate, despise flattery, and are capable of terrifying retaliation when attacked.
 
-On Faringor no colony disturbs them. The contemplatives keep to sealed caverns warmed by the planet's tidal heat, and the few prospectors who pass through the system seldom notice that anyone lives there at all.
+On [[Faringor]] no colony disturbs them. The contemplatives keep to sealed caverns warmed by the planet's tidal heat, and the few prospectors who pass through the system seldom notice that anyone lives there at all.
 
 ## Naming convention
 

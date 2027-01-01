@@ -6,7 +6,7 @@ aliases:
   - Warp Gate
 ---
 
-**Warp Gates** are Precursor-built mass transit installations that form a galaxy-spanning network. A Gate can convey a starship to another Gate in the network in hours or days, far faster than any [[FTL Drive|FTL drive]].
+**Warp Gates** are [[The Precursors|Precursor]]-built mass transit installations that form a galaxy-spanning network. A Gate can convey a starship to another Gate in the network in hours or days, far faster than any [[FTL Drive|FTL drive]].
 
 | Warp Gates | |
 | --- | --- |
@@ -30,7 +30,7 @@ A Gate opens a mass-free corridor to a matching Gate, moving the ship across spa
 
 ## History
 
-Since the [[Shirren Wars]], Council species have refused to open a primary Gate without knowing its destination. Humanity's disregard of that rule led to the [[First Contact War]]. The Charon Gate, orbiting Pluto, was the first Gate humanity used.
+Since the [[Shirren Wars]], Council species have refused to open a primary Gate without knowing its destination. [[Human|Humanity]]'s disregard of that rule led to the [[First Contact War]]. The Charon Gate, orbiting Pluto, was the first Gate [[Human|humanity]] used.
 
 ## See also
 

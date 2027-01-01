@@ -7,7 +7,7 @@ aliases:
   - Dalatrasses
 ---
 
-The **Dalatrass** is the head of state of the [[Skittermander]] Union and the person who speaks for the Skittermander on the [[The Council|Citadel Council]]. The title is always held by a woman.
+The **Dalatrass** is the head of state of the [[Skittermander]] Union and the person who speaks for the [[Skittermander]] on the [[The Council|Citadel Council]]. The title is always held by a woman.
 
 | Dalatrass | |
 | --- | --- |

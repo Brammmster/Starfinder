@@ -61,8 +61,8 @@ When [[Skittermander]] explorers found the [[Citadel]], they found it already oc
 ### Major events
 
 - **520 BCE:** [[Skittermander]] explorers discover the [[Citadel]], becoming the second spacefaring species to reach it.
-- **500 BCE:** The [[Skittermander]] and [[Lashunta]] establish the **Citadel Council**, creating the political foundation of the modern galactic community.
-- **c. 1 CE:** The [[Shirren Wars]] begin. [[Skittermander]] science and intelligence services become indispensable to the Council war effort.
+- **500 BCE:** The [[Skittermander]] and [[Lashunta]] establish the **[[The Council|Citadel Council]]**, creating the political foundation of the modern galactic community.
+- **c. 1 CE:** The [[Shirren Wars]] begin. [[Skittermander]] science and intelligence services become indispensable to [[The Council|the Council]] war effort.
 - **c. 80 CE:** The [[Skittermander]] uplift the [[Vesk]], unleashing them upon the [[Shirren]] and turning the tide of the war.
 - **c. 800 CE:** The [[Skittermander]] develop the [[The Genophage|genophage]], which the [[Shobhad]] deploy to end the [[Vesk]] Rebellions.
 - **Modern Era:** **Sur'Kesh** remains the scientific heart of the [[Citadel]]. The [[Skittermander]] Union's Special Tasks Group is counted among the most effective intelligence services in the galaxy.

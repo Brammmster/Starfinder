@@ -59,7 +59,7 @@ Their world offered few easy routes to expansion and few neighbors worth conquer
 
 - **Evolution of the [[Ysoki]]:** Irune's crushing gravity and ammonia atmosphere formed the [[Ysoki]] into a resilient, industrious, deeply pragmatic species.
 - **The [[Ysoki]] Protectorate:** The [[Ysoki]] united their pressure-dome cities under the [[Ysoki]] Protectorate, a government organized around commerce, law, and negotiation rather than armed force.
-- **The Citadel Credit:** [[Ysoki]] financiers established the credit as the standard currency of [[Citadel Space|Citadel space]], making Irune's banking houses indispensable to the wider galactic economy.
+- **The [[Citadel]] [[Credits|Credit]]:** [[Ysoki]] financiers established the [[Credits|credit]] as the standard currency of [[Citadel Space|Citadel space]], making Irune's banking houses indispensable to the wider galactic economy.
 - **Client of the Hierarchy:** Lacking the military strength to defend themselves, the [[Ysoki]] accepted the protection of the [[Shobhad]] Hierarchy and became its client state.
 - **The Denied Seat:** Despite their economic influence, the [[Ysoki]] Protectorate has repeatedly been refused a seat on the [[The Council|Citadel Council]]. As of 2165 CE the grievance still shapes [[Ysoki]] politics.
 

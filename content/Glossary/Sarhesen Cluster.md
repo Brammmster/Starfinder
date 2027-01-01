@@ -11,7 +11,7 @@ The **Sarhesen Cluster** is the heart of the [[Kett]] dominion, a region of fort
 | Sarhesen Cluster | |
 | --- | --- |
 | Region | [[Terminus Systems]] |
-| Notable Systems | Sarhesen |
+| Notable Systems | [[Sarhesen]] |
 | Notable Worlds | [[Sarhesen]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ The **Sarhesen Cluster** is the heart of the [[Kett]] dominion, a region of fort
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Sarhesen]] | [[Fortress World]] | [[Kett]] | Throne-world of the Kett and seat of the Archon |
+| [[Sarhesen]] | [[Fortress World]] | [[Kett]] | Throne-world of the [[Kett]] and seat of the [[Archon]] |
 
 ## See also
 

@@ -31,14 +31,14 @@ The chapel takes its name from the last wall of a settlement that held long enou
 ## History
 - **Foundation:** The survivors of the last wall, who had held it long enough for the settlement to evacuate and lost everyone else, built the chapel around its stone and swore to hold the next wall.
 - **The Great Division:** The chapel sided with the Chapels of the Wall, holding that a Saint may be declared by a chapel, since a last stand is always local.
-- **The Ash Purges:** The chapel refused to hold a line for the Ash Cells, who burned a settlement in retaliation. The chapel has never forgiven them.
+- **The Ash Purges:** The chapel refused to hold a line for the [[Ash Cells]], who burned a settlement in retaliation. The chapel has never forgiven them.
 - **The Present:** As of 2165 CE the chapel is small and always recruiting. Its members do not expect to survive, and the chapel does not promise they will.
 
 ## Relations
 - **The Chapelhouse:** The [[Chapelhouse of the Ninefold Vow]] regards the chapel as necessary and difficult.
-- **The Veiled Chapel:** The [[Veiled Chapel]] fights at the front and the Last Wall holds the rear; the two chapels are the Order's two hands.
-- **The Ash Cells:** The [[Ash Cells]] are the chapel's enemy, and the chapel has held lines against them and buried its dead.
-- **The Alliance:** The [[The Alliance|Alliance]] uses the chapel's rearguards and does not always remember to thank them.
+- **The [[Veiled Chapel]]:** The [[Veiled Chapel]] fights at the front and the Last Wall holds the rear; the two chapels are the Order's two hands.
+- **The [[Ash Cells]]:** The [[Ash Cells]] are the chapel's enemy, and the chapel has held lines against them and buried its dead.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] uses the chapel's rearguards and does not always remember to thank them.
 
 ## See also
 - [[Chapelhouse of the Ninefold Vow]]

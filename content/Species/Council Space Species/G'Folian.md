@@ -35,7 +35,7 @@ For millennia the g'folian ditties lived apart, each in its own canyon or on its
 
 The one bond they shared was reverence for dance. When two ditties could not agree, they resolved the matter through movement, with witnesses and rules. The ritual outlived the reasons for it long after those reasons were forgotten.
 
-Contact with the wider galaxy changed everything. The ditties came together and joined the Cooperative of Worlds, an altruistic federation that seemed to promise a larger purpose. Then the **Smiling Day** virus, a catastrophic cyberattack on the Cooperative, convinced many conservative ditties that the outside galaxy was more dangerous than they had believed. Therum withdrew from the Cooperative, and many ditties left the world to maintain their own ties with it. The split remains raw.
+Contact with the wider galaxy changed everything. The ditties came together and joined the Cooperative of Worlds, an altruistic federation that seemed to promise a larger purpose. Then the **Smiling Day** virus, a catastrophic cyberattack on the Cooperative, convinced many conservative ditties that the outside galaxy was more dangerous than they had believed. [[Therum]] withdrew from the Cooperative, and many ditties left the world to maintain their own ties with it. The split remains raw.
 
 G'folians are still a people who would rather debate a question for a decade than answer it badly. They can breathe fire, but they consider using it to heat a meal faintly ridiculous.
 

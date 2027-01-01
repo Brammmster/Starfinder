@@ -23,7 +23,7 @@ The **mecenaics** are stoic, mollusk-like psychics of the [[Szandite Collective]
 
 Mecenaic life is regimented into stages. Childhood lasts roughly a quarter-century, during which a young mecenaic is expected to explore, study, and discover the specialty it will pursue for the rest of its life; adulthood is spent in disciplined work. At seventy-five, a mecenaic enters the **Leisure Stage**, a final period in which it is expected to serve as a diplomat, advisor, and steadying presence, and to prepare its community for its departure. To outsiders the result can look cold; to mecenaics it is simply the only sensible response to a deadline they have always known.
 
-They hold no [[Council Seat|Council seat]] and no [[Embassy|embassy]]. The Collective speaks for them, and the mecenaics prefer it that way.
+They hold no [[Council Seat|Council seat]] and no [[Embassy|embassy]]. The [[Szandite Collective|Collective]] speaks for them, and the mecenaics prefer it that way.
 
 ## Appearance
 
@@ -31,9 +31,9 @@ A mecenaic is a mollusk-like humanoid, soft-bodied and slow-moving, protected by
 
 ## History
 
-Mecenaic civilization grew up in the high canopy and flooded lowlands of Eletania, where the jungle's predators made patience and planning more useful than speed. Their certainty about their own lifespan appears to be biological rather than cultural: every mecenaic knows the date of its death from birth. That certainty produced a society that prizes order, duty, and long-term preparation above almost anything else. Children are educated broadly until they find their specialty, adults are expected to master it, and the elderly are expected to serve.
+Mecenaic civilization grew up in the high canopy and flooded lowlands of [[Eletania]], where the jungle's predators made patience and planning more useful than speed. Their certainty about their own lifespan appears to be biological rather than cultural: every mecenaic knows the date of its death from birth. That certainty produced a society that prizes order, duty, and long-term preparation above almost anything else. Children are educated broadly until they find their specialty, adults are expected to master it, and the elderly are expected to serve.
 
-The [[Szandite Collective]] found the mecenaics already waiting for it. The crystals that linked the Collective's worlds carried the first messages between Eletania and its neighbors, and the mecenaics joined with the same calm with which they do everything. They remain the Collective's record-keepers and diplomats, the people who remember what was promised and who is owed what. A mecenaic does not waste time, and it does not forgive a broken deadline lightly.
+The [[Szandite Collective]] found the mecenaics already waiting for it. The crystals that linked the [[Szandite Collective|Collective]]'s worlds carried the first messages between [[Eletania]] and its neighbors, and the mecenaics joined with the same calm with which they do everything. They remain the [[Szandite Collective|Collective]]'s record-keepers and diplomats, the people who remember what was promised and who is owed what. A mecenaic does not waste time, and it does not forgive a broken deadline lightly.
 
 ## Naming convention
 

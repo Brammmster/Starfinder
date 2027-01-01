@@ -41,7 +41,7 @@ Most novian travellers become soldiers, vanguards, or mystics, and they tend to 
 
 - **Pattern:** Single given name, then the star they were born from.
 - **Names:** Solith, Vey, Nareth, Corun, Ashir, Delv, Eren, Hallis, Iryan, Kell, Lor, Maru, Nyx, Oseth, Pess, Qor, Ren, Sarv, Tir, Ulm
-- **Full-name examples:** Solith of Arcturus · Nareth of the Dying Light
+- **Full-name examples:** Solith of [[Arcturus]] · Nareth of the Dying Light
 - **Build your own:** One or two syllables ending in a soft consonant: Sol-ith, Sarv, Os-eth.
 - **Address & custom:** The birth-star is the closest thing a novian has to family. They will correct anyone who assumes otherwise.
 

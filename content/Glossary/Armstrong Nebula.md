@@ -11,7 +11,7 @@ The **Armstrong Nebula** is a quiet cluster on the edge of the [[Attican Travers
 | Armstrong Nebula | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Casbin |
+| Notable Systems | [[Casbin]] |
 | Notable Worlds | [[Casbin]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ The **Armstrong Nebula** is a quiet cluster on the edge of the [[Attican Travers
 
 | World      | Type                  | Inhabitants   | Note                                                              |
 | ---------- | --------------------- | ------------- | ----------------------------------------------------------------- |
-| [[Casbin]] | [[Terrestrial World]] | [[Binnaquid]] | Homeworld of the Binnaquid, source of the first szandite crystals |
+| [[Casbin]] | [[Terrestrial World]] | [[Binnaquid]] | Homeworld of the [[Binnaquid]], source of the first [[Szandite\|szandite]] crystals |
 
 ## See also
 

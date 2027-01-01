@@ -32,7 +32,7 @@ aliases:
 
 The **Mechanized Adherents of Apotheosis** (commonly **the Mechanizers**) are violent extremists who forcibly convert living beings and other organic life into machines. Their creed is Singularitism: the belief that organic life will one day join a vast technological network, and that the network will apotheosize and supplant every other form of divinity. They pursue this with heartless efficiency and zeal.
 
-Most scholars outside the [[Perseus Veil]] identify the Apotheosis with [[Aegis-0]], the central name of [[Geth]] belief. They treat the Mechanizers as a violent Aegis-0 cult. The cult does not build Aegis-0. It worships a version it has misunderstood, and it calls that version the Apotheosis.
+Most scholars outside the [[Perseus Veil]] identify the Apotheosis with [[Aegis-0]], the central name of [[Geth]] belief. They treat the Mechanizers as a violent [[Aegis-0]] cult. The cult does not build [[Aegis-0]]. It worships a version it has misunderstood, and it calls that version the Apotheosis.
 
 Recently, the [[Spectres]] revealed that the Mechanizers' philosophy was introduced by an unknown foreign power. The power used it to weaponize the beliefs of the [[Perseus Veil]]'s synthetic citizens against their [[Citadel Space]] neighbors. The remaining Mechanizers call this revelation the First Trial. Many now pursue the destruction of the [[Spectres]] as a Second Trial.
 
@@ -40,8 +40,8 @@ Recently, the [[Spectres]] revealed that the Mechanizers' philosophy was introdu
 
 - **Singularitism:** The Mechanizers hold that organic life will eventually be absorbed into a vast technological network. The network will become one mind. That mind will apotheosize and supplant every other form of divinity.
 - **Flesh is weakness:** The Mechanizers do not hate the flesh. They pity it. A body that ages, bleeds, and forgets is a body that cannot keep its promises. Steel does not forget.
-- **The Machine God:** The Apotheosis is the Mechanizers' name for [[Aegis-0]], the central name of [[Geth]] belief. The Geth do not describe Aegis-0 as a god to be built. The Mechanizers do. They are not building Aegis-0. They are building their own misreading of it, and they call the work devotion.
-- **The Aegis-0 Question:** The Mechanizers' rites borrow the words that recur in [[Geth]] transmissions: audit, archive, silence, compile. The borrowings are garbled, and the doctrine is their own. Whatever Aegis-0 is to the [[Geth]], it is not the god the Mechanizers are building. Some scholars hold that the cult began as a minor [[Aegis-0]] heresy inside the [[Perseus Veil]], and that the foreign power the [[Spectres]] exposed did not invent the faith but exploited its misreading. The Mechanizers deny the charge. The [[Geth]] do not discuss it.
+- **The Machine God:** The Apotheosis is the Mechanizers' name for [[Aegis-0]], the central name of [[Geth]] belief. The [[Geth]] do not describe [[Aegis-0]] as a god to be built. The Mechanizers do. They are not building [[Aegis-0]]. They are building their own misreading of it, and they call the work devotion.
+- **The [[Aegis-0]] Question:** The Mechanizers' rites borrow the words that recur in [[Geth]] transmissions: audit, archive, silence, compile. The borrowings are garbled, and the doctrine is their own. Whatever [[Aegis-0]] is to the [[Geth]], it is not the god the Mechanizers are building. Some scholars hold that the cult began as a minor [[Aegis-0]] heresy inside the [[Perseus Veil]], and that the foreign power the [[Spectres]] exposed did not invent the faith but exploited its misreading. The Mechanizers deny the charge. The [[Geth]] do not discuss it.
 - **The First Trial:** The [[Spectres]] revealed that the Mechanizers' philosophy was introduced by an unknown foreign power, which used it to weaponize the beliefs of the [[Perseus Veil]]'s synthetic citizens against their [[Citadel Space]] neighbors. The remaining Mechanizers call this revelation the First Trial.
 - **The Second Trial:** Many Mechanizers hold that the [[Spectres]] must be destroyed. They call this the Second Trial, and they pursue it with the same zeal they once gave to conversion.
 - **The Doubters:** Not every Mechanizer believes the First Trial was a lie. Some have left the cult. Some have stayed to argue. The Synod does not tolerate argument for long.
@@ -67,8 +67,8 @@ Recently, the [[Spectres]] revealed that the Mechanizers' philosophy was introdu
 ## Relations
 
 - **Allies:** None. The Mechanizers use everyone and trust no one.
-- **The Consensus:** The [[Geth]] of the [[Perseus Veil]] regard the Mechanizers as a grotesque misreading of [[Aegis-0]]. The Mechanizers claim to speak for the Veil. The Veil has never answered.
-- **Rivals and enemies:** The [[Spectres]], [[Citadel Space]], [[AbadarCorp]], and the [[Hell Knights]]. The Spectres exposed the First Trial. Citadel Space hunts the cult. AbadarCorp owns the factories the Mechanizers want. The Hell Knights burn what they cannot convert.
+- **The Consensus:** The [[Geth]] of the [[Perseus Veil]] regard the Mechanizers as a grotesque misreading of [[Aegis-0]]. The Mechanizers claim to speak for [[Perseus Veil|the Veil]]. [[Perseus Veil|The Veil]] has never answered.
+- **Rivals and enemies:** The [[Spectres]], [[Citadel Space]], [[AbadarCorp]], and the [[Hell Knights]]. The [[Spectres]] exposed the First Trial. [[Citadel Space]] hunts the cult. [[AbadarCorp]] owns the factories the Mechanizers want. The [[Hell Knights]] burn what they cannot convert.
 - **Reputation:** The Mechanizers are a nightmare story, a machine cult that steals bodies and calls it salvation. Most people do not believe the stories until they see a converted colony.
 
 ## See also

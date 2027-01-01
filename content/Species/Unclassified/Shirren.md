@@ -31,7 +31,7 @@ It bears four arms, a broad plated upper pair and a smaller secondary pair benea
 
 ## History
 
-By the **Shirren**'s own account their kind is older than most species now living. Their Queens once ruled a domain of many worlds from the hive-cradle of [[Suen]]. How and why the **Shirren** turned upon the galactic community is remembered differently on every side: the hives recall a war of survival, the [[The Council|Citadel Council]] a war of annihilation. The result is not disputed. The [[Shirren Wars]] spread across the stars, and only the united fleets of the Council, fighting world by world, were able to end them. [[Suen]] was destroyed in the final campaign, its Queens with it.
+By the **Shirren**'s own account their kind is older than most species now living. Their Queens once ruled a domain of many worlds from the hive-cradle of [[Suen]]. How and why the **Shirren** turned upon the galactic community is remembered differently on every side: the hives recall a war of survival, the [[The Council|Citadel Council]] a war of annihilation. The result is not disputed. The [[Shirren Wars]] spread across the stars, and only the united fleets of [[The Council|the Council]], fighting world by world, were able to end them. [[Suen]] was destroyed in the final campaign, its Queens with it.
 
 With the last hive silenced, the **Shirren** were believed extinct. For centuries that was the settled history. Then, long after any living witness had died, a single **Shirren** Queen was rediscovered, dormant, hidden, or merely forgotten. The question of what to do about a species that might yet return has troubled the [[The Council|Citadel Council]] ever since.
 

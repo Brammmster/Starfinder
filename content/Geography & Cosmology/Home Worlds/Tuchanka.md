@@ -54,7 +54,7 @@ The [[Vesk]] themselves are the planet's most successful adaptation. Redundant o
 
 That rivalry ended in catastrophe. In a global nuclear war, the [[Vesk]] destroyed their own civilization and reduced their once-fertile world to a radioactive wasteland. The survivors reverted to a pre-industrial existence, and for centuries the [[Vesk]] endured on a dying planet, shaped by scarcity, radiation, and constant violence.
 
-When the [[Skittermander]] uplifted the [[Vesk]] to fight the [[Shirren]], they believed they were rescuing a dying species and arming a grateful ally. The [[Vesk]] instead became the galaxy's most feared soldiers, and then its most feared enemy. The [[Citadel]] answered [[Vesk]] expansion with the genophage, and **Tuchanka** has never recovered from either catastrophe.
+When the [[Skittermander]] uplifted the [[Vesk]] to fight the [[Shirren]], they believed they were rescuing a dying species and arming a grateful ally. The [[Vesk]] instead became the galaxy's most feared soldiers, and then its most feared enemy. The [[Citadel]] answered [[Vesk]] expansion with [[The Genophage|the genophage]], and **Tuchanka** has never recovered from either catastrophe.
 
 ### Major events
 
@@ -63,8 +63,8 @@ When the [[Skittermander]] uplifted the [[Vesk]] to fight the [[Shirren]], they 
 - **c. 80 CE:** During the [[Shirren Wars]], [[Skittermander]] scientists uplift the [[Vesk]], granting them advanced technology in exchange for their service as soldiers.
 - **The [[Shirren Wars]]:** The [[Vesk]]'s explosive breeding and battlefield resilience break the [[Shirren]] and save the [[The Council|Citadel Council]] from defeat.
 - **c. 700 to 800 CE:** The [[Vesk]] Rebellions: a rapidly growing [[Vesk]] population seizes worlds across [[Citadel Space|Citadel space]]. The [[Vesk]] become the greatest threat the [[Citadel]] has ever faced.
-- **c. 800 CE:** The [[Skittermander]] develop and the [[Shobhad]] deploy the genophage, a biological weapon that renders nearly all [[Vesk]] births stillborn and breaks [[Vesk]] civilization a second time.
-- **Modern Era:** Under the reformist leadership of Clan Urdnot, the clans begin to unite, gathering [[Vesk]] hopes for a cure to the genophage and a restored homeworld.
+- **c. 800 CE:** The [[Skittermander]] develop and the [[Shobhad]] deploy [[The Genophage|the genophage]], a biological weapon that renders nearly all [[Vesk]] births stillborn and breaks [[Vesk]] civilization a second time.
+- **Modern Era:** Under the reformist leadership of Clan Urdnot, the clans begin to unite, gathering [[Vesk]] hopes for a cure to [[The Genophage|the genophage]] and a restored homeworld.
 
 ## See also
 - [[Vesk]]

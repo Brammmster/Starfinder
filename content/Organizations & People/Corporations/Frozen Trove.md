@@ -16,12 +16,12 @@ Founded: A Noverian biotech firm, now one of the Terminus Systems' most secretiv
 | Leader | Aralydio, a pale [[Dragonkin]] and chief executive |
 | Headquarters | The Trove, a sealed arcology on [[Noveria]] |
 | Members | Bioengineers, cyberneticists, and test subjects |
-| Affiliation | None; it sells to anyone with credit |
-| Founded | A Noverian biotech firm, now one of the Terminus Systems' most secretive corporations |
+| Affiliation | None; it sells to anyone with [[Credits\|credit]] |
+| Founded | A Noverian biotech firm, now one of the [[Terminus Systems]]' most secretive corporations |
 
-**Frozen Trove** is an unscrupulous Noverian corporation that specializes in biotech and cybernetic augmentation. Most of its breakthroughs come from illegal testing operations at secret outposts in the [[Terminus Systems]] or the Attican Traverse.
+**Frozen Trove** is an unscrupulous Noverian corporation that specializes in biotech and cybernetic augmentation. Most of its breakthroughs come from illegal testing operations at secret outposts in the [[Terminus Systems]] or the [[Attican Traverse]].
 
-The company is led by Aralydio, a pale [[Dragonkin]] and chief executive, and is headquartered at the Trove, a sealed arcology on [[Noveria]]. It sells to anyone with credit. As of 2165 CE, it is counted among the most secretive corporations of the Terminus Systems.
+The company is led by Aralydio, a pale [[Dragonkin]] and chief executive, and is headquartered at the Trove, a sealed arcology on [[Noveria]]. It sells to anyone with [[Credits|credit]]. As of 2165 CE, it is counted among the most secretive corporations of the [[Terminus Systems]].
 
 ## Structure
 
@@ -37,7 +37,7 @@ The company's resources comprise a fleet of unmarked transports, a chain of fron
 
 ## Sites
 - **The Trove:** The company's seat on [[Noveria]] is a sealed arcology carved into a glacier, serving at once as laboratory, vault, and tomb.
-- **The Terminus Outposts:** Concealed stations in the [[Terminus Systems]], set into rocks absent from any chart, where the company conducts work that would be unlawful in any jurisdiction with a court.
+- **The [[Terminus Systems|Terminus]] Outposts:** Concealed stations in the [[Terminus Systems]], set into rocks absent from any chart, where the company conducts work that would be unlawful in any jurisdiction with a court.
 - **The Attican Outposts:** Isolated laboratories on dead worlds and frozen moons. The [[Noveria]] arrangement represents the company's ideal: a corporate colony outside the reach of [[The Council|Citadel]] law, governed solely by the contract.
 - **The Cold Rooms:** The laboratories housing test subjects. The company coined the name, and it is not figurative.
 - **The Lost Outpost:** A single outpost fell silent and was never recovered. The company declines to discuss it; the staff's families have ceased to ask.

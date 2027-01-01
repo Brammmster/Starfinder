@@ -19,7 +19,7 @@ The **Athena Nebula** is the home cluster of the [[Lashunta]] and the cradle of 
 
 | World       | Type             | Inhabitants  | Note                                                   |
 | ----------- | ---------------- | ------------ | ------------------------------------------------------ |
-| [[Thessia]] | [[Garden World]] | [[Lashunta]] | Lashunta homeworld, unusually rich in [[Element Zero]] |
+| [[Thessia]] | [[Garden World]] | [[Lashunta]] | [[Lashunta]] homeworld, unusually rich in [[Element Zero]] |
 
 ## See also
 

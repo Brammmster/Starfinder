@@ -11,7 +11,7 @@ tags:
 | Styx Theta | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Eletania |
+| Notable Systems | [[Eletania]] |
 | Notable Worlds | [[Eletania]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ tags:
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Eletania]] | [[Garden World]] | [[Mecenaic]] | Archive world of the Mecenaic |
+| [[Eletania]] | [[Garden World]] | [[Mecenaic]] | Archive world of the [[Mecenaic]] |
 
 ## See also
 

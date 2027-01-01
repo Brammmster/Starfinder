@@ -6,12 +6,12 @@ tags:
   - Arcturus
 ---
 
-The **Arcturus Stream** is the gateway cluster of human space, where traffic between [[Terra]] and the wider galaxy is met, searched, and taxed. Its principal installation is [[Arcturus Station]], the Alliance naval headquarters and the junction of the Gates connecting the [[Solar System]] to the Council's core.
+The **Arcturus Stream** is the gateway cluster of [[Alliance Space|human space]], where traffic between [[Terra]] and the wider galaxy is met, searched, and taxed. Its principal installation is [[Arcturus Station]], [[The Alliance|the Alliance]] naval headquarters and the junction of the [[Warp Gates|Gates]] connecting the [[Solar System]] to [[The Council|the Council]]'s core.
 
 | Arcturus Stream |                      |
 | --------------- | -------------------- |
 | Region          | [[Alliance Space]]   |
-| Notable Systems | Arcturus             |
+| Notable Systems | [[Arcturus]]             |
 | Notable Worlds  | None of note         |
 | Stations        | [[Arcturus Station]] |
 
@@ -19,7 +19,7 @@ The **Arcturus Stream** is the gateway cluster of human space, where traffic bet
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Arcturus Station]] | [[Station\|Space Station]] | [[Human\|Humans]] | Alliance naval headquarters and gate junction |
+| [[Arcturus Station]] | [[Station\|Space Station]] | [[Human\|Humans]] | [[The Alliance\|Alliance]] naval headquarters and gate junction |
 
 ## See also
 

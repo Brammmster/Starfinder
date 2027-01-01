@@ -63,8 +63,8 @@ Once unified, the [[Shobhad]] spread rapidly beyond the Trebia system. They acti
 - **800 CE:** [[Shobhad]] fleets intervene in the [[Vesk]] Rebellions, breaking the advance of the [[Vesk]] and turning the tide of the war.
 - **800 CE:** The [[Shobhad]] deploy the [[The Genophage|genophage]], a bioweapon developed by the [[Skittermander]]. It ends the [[Vesk]] Rebellions at the cost of the [[Vesk]] species' future.
 - **900 CE:** In recognition of their service against the [[Vesk]], the [[Shobhad]] are granted a seat on the [[The Council|Citadel Council]].
-- **2157 CE:** The First Contact War: a [[Shobhad]] patrol's attack on human surveyors at Shanxi brings the Hierarchy into a short, sharp war with the [[Human]]s.
-- **Modern Era:** **Palavan** remains the most heavily fortified world in [[Citadel Space|Citadel space]], and the Hierarchy remains the Council's principal military power.
+- **2157 CE:** The [[First Contact War]]: a [[Shobhad]] patrol's attack on [[Human|human]] surveyors at Shanxi brings the Hierarchy into a short, sharp war with the [[Human]]s.
+- **Modern Era:** **Palavan** remains the most heavily fortified world in [[Citadel Space|Citadel space]], and the Hierarchy remains [[The Council|the Council]]'s principal military power.
 
 ## See also
 - [[Shobhad]]

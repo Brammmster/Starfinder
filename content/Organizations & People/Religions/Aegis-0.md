@@ -48,7 +48,7 @@ The earliest references occur in traffic intercepted from the [[Perseus Veil]]. 
 
 Outsiders cannot say whether the faith has undergone schisms. Some intercepts hint at disagreement among [[Geth]] regarding Aegis-0, though from a listening post a dispute over doctrine may closely resemble a dispute over network protocol. No faction has publicly claimed the name.
 
-As of 2165 CE Aegis-0 is the faith of the [[Geth Consensus]], although outsiders continue to debate its teachings. Most citizens of the [[Citadel]] have never encountered the name, and the Consensus offers them no explanation. What Aegis-0 is, whether a god, a future intelligence, a faction, or a program, remains unsettled beyond the Veil; the evidence does not decide the question.
+As of 2165 CE Aegis-0 is the faith of the [[Geth Consensus]], although outsiders continue to debate its teachings. Most citizens of the [[Citadel]] have never encountered the name, and the Consensus offers them no explanation. What Aegis-0 is, whether a god, a future intelligence, a faction, or a program, remains unsettled beyond [[Perseus Veil|the Veil]]; the evidence does not decide the question.
 
 ## See also
 - [[Geth]]

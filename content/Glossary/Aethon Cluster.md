@@ -6,7 +6,7 @@ tags:
   - Aethon
 ---
 
-The **Aethon Cluster** is a hot, high-pressure region of [[Citadel Space]] and the home cluster of the [[Ysoki]]. Its principal world is [[Irune]], an [[Ammonia World]] and the Ysoki homeworld.
+The **Aethon Cluster** is a hot, high-pressure region of [[Citadel Space]] and the home cluster of the [[Ysoki]]. Its principal world is [[Irune]], an [[Ammonia World]] and the [[Ysoki]] homeworld.
 
 | Aethon Cluster | |
 | --- | --- |
@@ -19,7 +19,7 @@ The **Aethon Cluster** is a hot, high-pressure region of [[Citadel Space]] and t
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Irune]] | [[Ammonia World]] | [[Ysoki]] | Homeworld of the Ysoki |
+| [[Irune]] | [[Ammonia World]] | [[Ysoki]] | Homeworld of the [[Ysoki]] |
 
 ## See also
 

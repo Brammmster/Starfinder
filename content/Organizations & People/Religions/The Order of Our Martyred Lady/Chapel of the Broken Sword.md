@@ -31,14 +31,14 @@ The chapel does not promise forgiveness. It promises work. A penitent who arrive
 ## History
 - **Foundation:** A veteran who had broken the Vow and been refused penance by every other chapel founded this one himself, swearing that no one who asked for work would be turned away.
 - **The First Penance:** The first penitent was a soldier who had fled a wall. He served in the chapel's ward for ten years, and his name was struck from the ledger on the day he died.
-- **The Ash Purges:** The chapel would not send penitents to the Ash Cells, who burned its ward in retaliation. The chapel rebuilt, and it has not forgotten.
+- **The Ash Purges:** The chapel would not send penitents to the [[Ash Cells]], who burned its ward in retaliation. The chapel rebuilt, and it has not forgotten.
 - **The Present:** As of 2165 CE the chapel is among the Order's busiest; the frontier produces penitents faster than it can assign them.
 
 ## Relations
 - **The Chapelhouse:** The [[Chapelhouse of the Ninefold Vow]] appoints the Master and audits the ledger.
-- **The Veiled Chapel:** The [[Veiled Chapel]] receives penitents who have completed their penance and wish to fight.
-- **The Ash Cells:** The [[Ash Cells]] are the chapel's enemy. The chapel has buried more of its own than it will say.
-- **The Alliance:** The [[The Alliance|Alliance]] uses the chapel's ward and pretends not to know what it is.
+- **The [[Veiled Chapel]]:** The [[Veiled Chapel]] receives penitents who have completed their penance and wish to fight.
+- **The [[Ash Cells]]:** The [[Ash Cells]] are the chapel's enemy. The chapel has buried more of its own than it will say.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] uses the chapel's ward and pretends not to know what it is.
 
 ## See also
 - [[Chapelhouse of the Ninefold Vow]]

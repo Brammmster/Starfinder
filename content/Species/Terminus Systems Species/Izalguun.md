@@ -17,7 +17,7 @@ council ambassador: "None"
 | Leader | Elder councils and the vault-wardens |
 | Council representitive | None |
 
-The **Izalguun** of [[Garvug]] are a reclusive, deliberately low-technology people. They live beneath the ice of a world the rest of the galaxy long ago wrote off. Large, six-limbed, and patient, they hunt and gather across the frozen plains of a planet that was once a garden. They keep to themselves the one thing their world still holds of any worth: the sealed vaults of the [[The Precursors|Hollow Gods]] (the Silent, as the elders name them), buried deep below the permafrost.
+The **Izalguun** of [[Garvug]] are a reclusive, deliberately low-technology people. They live beneath the ice of a world the rest of the galaxy long ago wrote off. Large, six-limbed, and patient, they hunt and gather across the frozen plains of a planet that was once a garden. They keep to themselves the one thing their world still holds of any worth: the sealed vaults of the [[The Precursors|Hollow Gods]] ([[The Precursors|the Silent]], as the elders name them), buried deep below the permafrost.
 
 To the **Izalguun** those vaults are not treasure but trust. Their elders are their scientists, their healers, and their historians. The oldest law they know is that the works beneath the ice are to be guarded, never traded, and never spoken of to outsiders. [[Garvug]] is a world of scattered ice-cavern refuges and no cities, and it has stayed invisible for centuries because the **Izalguun** have made staying invisible a way of life.
 
@@ -31,7 +31,7 @@ They dress in layered furs, cured hides, and scavenged fittings of ancient make.
 
 ## History
 
-The **Izalguun** evolved on [[Garvug]] while it was still a living world, a species of heavy grazers and patient hunters spread across its grasslands and shallow seas. That world ended when the planet's climate collapsed and its oceans froze. The **Izalguun** survived the only way they could: by retreating into the ice, into the deep caverns and buried vaults that the [[The Precursors|Hollow Gods]] had left behind. Whatever the Silent had been, their works still stood. The **Izalguun** found sealed chambers that still held light, power, and knowledge, and they made a faith of keeping them safe.
+The **Izalguun** evolved on [[Garvug]] while it was still a living world, a species of heavy grazers and patient hunters spread across its grasslands and shallow seas. That world ended when the planet's climate collapsed and its oceans froze. The **Izalguun** survived the only way they could: by retreating into the ice, into the deep caverns and buried vaults that the [[The Precursors|Hollow Gods]] had left behind. Whatever [[The Precursors|the Silent]] had been, their works still stood. The **Izalguun** found sealed chambers that still held light, power, and knowledge, and they made a faith of keeping them safe.
 
 For centuries that faith held. The **Izalguun** stayed few and stayed hidden. Their elders passed down the law that no one who leaves [[Garvug]] may ever return: an exile who departs has their name struck from every record, so that the world forgets them, and with them forgets what they knew. It was a hard bargain, and it worked. Then the [[Kett]] expedition reached the [[Vallhallen Threshold]] and began, world by world, to remake it.
 

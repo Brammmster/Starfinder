@@ -7,7 +7,7 @@ aliases:
   - Primarchs
 ---
 
-The **Primarch** is the head of state of the [[Shobhad]] Hierarchy, commanding its fleets and speaking for the Shobhad on the [[The Council|Citadel Council]]. The office is chosen rather than inherited and held for life or until the Hierarchy removes its holder.
+The **Primarch** is the head of state of the [[Shobhad]] Hierarchy, commanding its fleets and speaking for the [[Shobhad]] on the [[The Council|Citadel Council]]. The office is chosen rather than inherited and held for life or until the Hierarchy removes its holder.
 
 | Primarch | |
 | --- | --- |

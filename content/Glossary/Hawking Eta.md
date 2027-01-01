@@ -11,7 +11,7 @@ The **Hawking Eta** cluster is a dry, sparsely charted region of the [[Attican T
 | Hawking Eta | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Klendagon |
+| Notable Systems | [[Klendagon]] |
 | Notable Worlds | [[Klendagon]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ The **Hawking Eta** cluster is a dry, sparsely charted region of the [[Attican T
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Klendagon]] | [[Arid World]] | [[Dragonkin]] | Homeworld of the Dragonkin |
+| [[Klendagon]] | [[Arid World]] | [[Dragonkin]] | Homeworld of the [[Dragonkin]] |
 
 ## See also
 

@@ -11,7 +11,7 @@ The **Nubian Expanse** is a frontier cluster of the [[Attican Traverse]], scarre
 | Nubian Expanse | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Suen |
+| Notable Systems | [[Suen]] |
 | Notable Worlds | [[Suen]] |
 | Stations | Listening posts, unnamed |
 
@@ -19,7 +19,7 @@ The **Nubian Expanse** is a frontier cluster of the [[Attican Traverse]], scarre
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Suen]] | [[Post-Garden World]] | [[Shirren]] | Ruined homeworld of the Shirren |
+| [[Suen]] | [[Post-Garden World]] | [[Shirren]] | Ruined homeworld of the [[Shirren]] |
 
 ## See also
 

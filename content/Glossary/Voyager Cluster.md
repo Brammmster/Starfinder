@@ -11,7 +11,7 @@ The **Voyager Cluster** is a frontier cluster of the [[Attican Traverse]], named
 | Voyager Cluster | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Parnack |
+| Notable Systems | [[Parnack]] |
 | Notable Worlds | [[Parnack]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ The **Voyager Cluster** is a frontier cluster of the [[Attican Traverse]], named
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Parnack]] | [[Garden World]] | [[Orc\|Yahg]] | Quarantined by the Council |
+| [[Parnack]] | [[Garden World]] | [[Orc\|Yahg]] | Quarantined by [[The Council\|the Council]] |
 
 ## See also
 

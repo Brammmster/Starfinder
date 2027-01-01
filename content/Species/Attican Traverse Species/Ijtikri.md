@@ -23,7 +23,7 @@ The **ijtikris** are sapient, squid-like invertebrates native to [[Virmire]], th
 
 Adoption is the centre of ijtikri life. Adults mature without any contact with their own kind. A newly emerged ijtikri knows only instinct until the **skenoseen organ**, a cluster of ganglia, leads it to the nearest community. The adults there become its family and teach it language and custom, and they expect it to do the same for the next generation. Ijtikris are affectionate, loyal, and inclined to take in strays of any species, sometimes to a fault.
 
-Their world was conquered by the vesk generations ago, and the ijtikris are among the vesk's most compliant vassals. They hold no [[Council Seat|Council seat]] and no [[Embassy|embassy]], and most of their traditional culture survives only in scattered records.
+Their world was conquered by the [[Vesk|vesk]] generations ago, and the ijtikris are among the [[Vesk|vesk]]'s most compliant vassals. They hold no [[Council Seat|Council seat]] and no [[Embassy|embassy]], and most of their traditional culture survives only in scattered records.
 
 ## Appearance
 
@@ -31,9 +31,9 @@ An adult ijtikri has a roughly vertical, oblong body about five feet tall and we
 
 ## History
 
-Ijtikri civilization began on the coasts of Virmire, where bands of adults harvested the shallows and raised the young that emerged from the reefs. Stone tools appeared about six thousand years ago, and agriculture, villages, and organized defence followed. By the time the vesk arrived, the ijtikris had iron-age city-states and a rich culture of adoption, music, and coastal trade. The conquest was brief: Virmire was annexed within a few years, and the ijtikris became subjects of the vesk.
+Ijtikri civilization began on the coasts of [[Virmire]], where bands of adults harvested the shallows and raised the young that emerged from the reefs. Stone tools appeared about six thousand years ago, and agriculture, villages, and organized defence followed. By the time the [[Vesk|vesk]] arrived, the ijtikris had iron-age city-states and a rich culture of adoption, music, and coastal trade. The conquest was brief: [[Virmire]] was annexed within a few years, and the ijtikris became subjects of the [[Vesk|vesk]].
 
-Modern ijtikris have largely adopted vesk customs and are considered among the most loyal of the vesk's vassal peoples. Those who remain on Virmire work in fish farming, salt production, and the ranching of tough native beasts. The conquest was careless with ijtikri culture, and much traditional knowledge survives only in scattered xenoanthropological records. Older ijtikris still speak of the ruins that predate their own stone age, and of the way vesk explorers insist on digging into them: a disagreement that has never quite become a war.
+Modern ijtikris have largely adopted [[Vesk|vesk]] customs and are considered among the most loyal of the [[Vesk|vesk]]'s vassal peoples. Those who remain on [[Virmire]] work in fish farming, salt production, and the ranching of tough native beasts. The conquest was careless with ijtikri culture, and much traditional knowledge survives only in scattered xenoanthropological records. Older ijtikris still speak of the ruins that predate their own stone age, and of the way [[Vesk|vesk]] explorers insist on digging into them: a disagreement that has never quite become a war.
 
 ## Naming convention
 

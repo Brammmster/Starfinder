@@ -59,8 +59,8 @@ Even so, the [[Aeldari]] never expanded as their neighbors did. Long lives, a lo
 
 - **The Dawn of the [[Aeldari]]:** The [[Aeldari]] emerge on Feros among the ruins of the [[The Precursors|Precursors]]. From the first, the mystery of the vanished builders shapes their civilization.
 - **The Age of the Conclaves:** The [[Aeldari]] city-states unite as the Conclaves, ruled by councils of seers and elder houses. Their homeworld is set aside as a monument to be preserved rather than exploited.
-- **The Crossing of the Gates:** [[Aeldari]] explorers number among the earliest travelers of the [[Warp Gates]]. They bring their learning to other worlds and always return to Feros.
-- **First Contact with the Citadel:** The [[Aeldari]] reach the [[Citadel]] and are welcomed into the galactic community, valued for their scholarship and their ancient memory of the stars.
+- **The Crossing of the [[Warp Gates|Gates]]:** [[Aeldari]] explorers number among the earliest travelers of the [[Warp Gates]]. They bring their learning to other worlds and always return to Feros.
+- **First Contact with the [[Citadel]]:** The [[Aeldari]] reach the [[Citadel]] and are welcomed into the galactic community, valued for their scholarship and their ancient memory of the stars.
 - **The Waning:** Over long ages the [[Aeldari]] birthrate declines and their population settles. Their civilization turns to preservation and quiet endurance instead of growth.
 - **Modern Era:** By 2165 CE Feros remains ancient, beautiful, and insular. Its people are respected and rarely seen. The galaxy watches and cannot decide whether the [[Aeldari]] will outlast the stars or fade quietly before them.
 

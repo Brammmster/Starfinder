@@ -13,23 +13,23 @@ Founded: By a human entrepreneur, before the First Contact War
 
 | Armorzon | |
 | --- | --- |
-| Leader | The Armorzon board, led by a human chief executive |
+| Leader | The Armorzon board, led by a [[Human\|human]] chief executive |
 | Headquarters | Armorzon Prime, an orbital distribution hub above [[Terra]] |
 | Members | Millions of employees, contractors, and delivery drones |
 | Affiliation | None; Armorzon sells to anyone |
-| Founded | By a human entrepreneur, before the First Contact War |
+| Founded | By a [[Human\|human]] entrepreneur, before the [[First Contact War]] |
 
 **Armorzon** is the galaxy's largest retailer and a [[Human|human]]-run logistics empire that sells everything from armor plates to food, medicine, and starship parts. Its logo is as common as the [[Citadel]], and its delivery drones are as common as air traffic. The company promises low prices, fast delivery, and a catalogue that never ends; it delivers on all three and has built a monopoly in all but name.
 
-Armorzon is governed by a board led by a human chief executive and headquartered at Armorzon Prime, an orbital distribution hub above [[Terra]]. A human entrepreneur founded the company before the First Contact War. It sells to anyone, maintains no formal allies, and employs millions of employees, contractors, and delivery drones.
+Armorzon is governed by a board led by a [[Human|human]] chief executive and headquartered at Armorzon Prime, an orbital distribution hub above [[Terra]]. A [[Human|human]] entrepreneur founded the company before the [[First Contact War]]. It sells to anyone, maintains no formal allies, and employs millions of employees, contractors, and delivery drones.
 
 ## History
 
-Armorzon started as a mail-order armor venture run from a garage on [[Terra]] by a human entrepreneur who saw that soldiers wanted inexpensive equipment and rapid shipping. The [[Extranet]] boom turned it into a full retailer: the catalogue widened from armor to nearly everything, and the delivery network expanded alongside it.
+Armorzon started as a mail-order armor venture run from a garage on [[Terra]] by a [[Human|human]] entrepreneur who saw that soldiers wanted inexpensive equipment and rapid shipping. The [[Extranet]] boom turned it into a full retailer: the catalogue widened from armor to nearly everything, and the delivery network expanded alongside it.
 
-Wartime demand for cheap, quickly supplied gear during the First Contact War gave Armorzon its opening, and the firm's reputation for dependability was forged in that supply chain. Afterward it moved into logistics, cloud services, media, and healthcare, acquiring competitors, driving local merchants out of business, and building warehouses on every major world.
+Wartime demand for cheap, quickly supplied gear during the [[First Contact War]] gave Armorzon its opening, and the firm's reputation for dependability was forged in that supply chain. Afterward it moved into logistics, cloud services, media, and healthcare, acquiring competitors, driving local merchants out of business, and building warehouses on every major world.
 
-By 2165 CE Armorzon is a monopoly in all but name. Governments rely on its delivery network, local merchants rely on its platform, and its founder ranks among the richest humans alive.
+By 2165 CE Armorzon is a monopoly in all but name. Governments rely on its delivery network, local merchants rely on its platform, and its founder ranks among the richest [[Human|humans]] alive.
 
 ## Business model
 
@@ -51,11 +51,11 @@ The company's orbital warehouses and planetary depots are the size of small citi
 
 A small group of executives and investors sits on the board. It meets at Armorzon Prime and does not publish its minutes. The divisions, retail, logistics, cloud services, media, and healthcare, are separate companies that sustain one another. The subsidiaries, Armorzon Basics, Armorzon Fresh, Armorzon Web Services, and Armorzon Studios, carry deliberately forgettable names and are designed to be ubiquitous.
 
-The founder is a human billionaire and the company's public face, admired by customers, feared by competitors, and seldom seen. Armorzon's lawyers rival its engineers in importance: they draft the contracts, contest the regulators, and bury the lawsuits.
+The founder is a [[Human|human]] billionaire and the company's public face, admired by customers, feared by competitors, and seldom seen. Armorzon's lawyers rival its engineers in importance: they draft the contracts, contest the regulators, and bury the lawsuits.
 
 ## Relations
 
-Armorzon has no allies; it buys them and discards them. Its rivals and enemies are local merchants, [[AbadarCorp]], the [[Aspis Consortium]], and labor unions. AbadarCorp is the only competitor with comparable scale, and the Consortium the only one willing to cheat.
+Armorzon has no allies; it buys them and discards them. Its rivals and enemies are local merchants, [[AbadarCorp]], the [[Aspis Consortium]], and labor unions. [[AbadarCorp]] is the only competitor with comparable scale, and the Consortium the only one willing to cheat.
 
 Armorzon is convenient, inexpensive, and feared. Customers love it, merchants resent it, and governments depend on it; its logo promises speed and warns of what speed costs.
 

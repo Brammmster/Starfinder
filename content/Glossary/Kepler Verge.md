@@ -11,7 +11,7 @@ The **Kepler Verge** is a quiet frontier cluster of shallow seas and temperate w
 | Kepler Verge | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Ontarom |
+| Notable Systems | [[Ontarom]] |
 | Notable Worlds | [[Ontarom]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ The **Kepler Verge** is a quiet frontier cluster of shallow seas and temperate w
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Ontarom]] | [[Ocean World]] | [[Fonqugon]] | Homeworld of the Fonqugon |
+| [[Ontarom]] | [[Ocean World]] | [[Fonqugon]] | Homeworld of the [[Fonqugon]] |
 
 ## See also
 

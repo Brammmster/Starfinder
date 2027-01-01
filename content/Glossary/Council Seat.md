@@ -7,16 +7,16 @@ aliases:
   - seat on the Council
 ---
 
-A **Council seat** (also called a seat on the Council) is a share of government on the [[The Council|Citadel Council]], carrying a vote on its edicts. There are three seats, held by the [[Lashunta]], the [[Skittermander]], and the [[Shobhad]].
+A **Council seat** (also called a seat on [[The Council|the Council]]) is a share of government on the [[The Council|Citadel Council]], carrying a vote on its edicts. There are three seats, held by the [[Lashunta]], the [[Skittermander]], and the [[Shobhad]].
 
-A seat is not the same as an [[Embassy|embassy]]: an embassy speaks, while a seat decides.
+A seat is not the same as an [[Embassy|embassy]]: an [[Embassy|embassy]] speaks, while a seat decides.
 
 | Council Seat | |
 | --- | --- |
 | Category | Political status |
 | Body | The [[The Council\|Citadel Council]] |
 | Holders | [[Lashunta]], [[Skittermander]], [[Shobhad]] |
-| Privilege | A vote on Council edicts |
+| Privilege | A vote on [[The Council\|Council]] edicts |
 | Alternative | An [[Embassy\|embassy]] |
 
 ## See also

@@ -19,7 +19,7 @@ council member: "A seat on the [[The Council|Citadel Council]]; councillor [plac
 
 The **Shobhad** are a tall, disciplined warrior species from the harsh world of [[Palavan]]. Their entire civilization is organized around service: every citizen owes a term of military duty, and every rank is earned. The **Shobhad Hierarchy**, led by the [[Primarch]], serves at once as their government, their army, and the moral centre of their culture.
 
-Where the other Council species became great through diplomacy, trade, or invention, the **Shobhad** became great by being the people everyone else can rely on when fighting begins. Their fleets broke the [[Vesk]] Rebellions, their troops enforced the peace, and their discipline has since made them the military backbone of the [[The Council|Citadel Council]]. **Shobhad** hold a seat on that Council and, by long tradition, fill most of the fleet commands that protect the [[Citadel]] itself.
+Where the other Council species became great through diplomacy, trade, or invention, the **Shobhad** became great by being the people everyone else can rely on when fighting begins. Their fleets broke the [[Vesk]] Rebellions, their troops enforced the peace, and their discipline has since made them the military backbone of the [[The Council|Citadel Council]]. **Shobhad** hold a seat on that [[The Council|Council]] and, by long tradition, fill most of the fleet commands that protect the [[Citadel]] itself.
 
 ## Appearance
 
@@ -29,9 +29,9 @@ Where the other Council species became great through diplomacy, trade, or invent
 
 [[Palavan]] is a dry, resource-poor world whose early peoples were divided into rival city-states that fought for centuries over scarce arable land. Unification came through shared catastrophe and shared service rather than conquest. The rival states slowly bound themselves into a single Hierarchy in which every citizen owed the state a term of arms and every rank rewarded merit. From that union the **Shobhad** built a culture of duty so total that "as reliable as a **Shobhad**" is a compliment in a dozen languages.
 
-The **Shobhad** entered galactic affairs as the Council's answer to the [[Vesk]]. Their fleets and soldiers were the hammer that broke the [[Vesk]] Rebellions, and **Shobhad** strategists working beside [[Skittermander]] science brought the **[[The Genophage|genophage]]** to bear. That grim victory earned [[Palavan]] a seat on the [[The Council|Citadel Council]] and a permanent role as its shield.
+The **Shobhad** entered galactic affairs as [[The Council|the Council]]'s answer to the [[Vesk]]. Their fleets and soldiers were the hammer that broke the [[Vesk]] Rebellions, and **Shobhad** strategists working beside [[Skittermander]] science brought the **[[The Genophage|genophage]]** to bear. That grim victory earned [[Palavan]] a seat on the [[The Council|Citadel Council]] and a permanent role as its shield.
 
-Later, a first, bloody encounter with [[Human]] expansion, the First Contact War, grew into a grudging and now firm partnership. The **Shobhad** remain what they have always been: the soldiers and civil servants who keep the galaxy's great institutions standing.
+Later, a first, bloody encounter with [[Human]] expansion, the [[First Contact War]], grew into a grudging and now firm partnership. The **Shobhad** remain what they have always been: the soldiers and civil servants who keep the galaxy's great institutions standing.
 
 ## Naming convention
 

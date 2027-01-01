@@ -19,7 +19,7 @@ The **Serpent Nebula** is the political centre of the galaxy, where the great Ga
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Citadel]] | [[Station\|Space Station]] | 13.2 million residents | Seat of the Citadel Council |
+| [[Citadel]] | [[Station\|Space Station]] | 13.2 million residents | Seat of the [[The Council\|Citadel Council]] |
 
 ## See also
 

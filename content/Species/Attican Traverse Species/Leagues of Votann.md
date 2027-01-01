@@ -25,7 +25,7 @@ The **Leagues of Votann**, known simply as the **Kin**, are a people of clone-ki
 
 The Kin are insular and patient. They regard outsiders with a wariness born of long memory. They trade, mine, and fight only as their **Votann** calculates they should, measuring the worth of any action in ore, leverage, and the survival of the Leagues. Their great Hold-world of [[H-019]] is among their most productive, an ice giant carved into foundries, clone-cradles, and vaulted hearths.
 
-Though the Leagues hold no [[Council Seat|Council seat]] on the [[The Council|Citadel Council]], they are counted among the Citadel species. Kin envoys known as [[Hearthkyn]] treat with the Council when trade requires it, and retreat to their Holds when it does not.
+Though the Leagues hold no [[Council Seat|Council seat]] on the [[The Council|Citadel Council]], they are counted among the Citadel species. Kin envoys known as [[Hearthkyn]] treat with [[The Council|the Council]] when trade requires it, and retreat to their Holds when it does not.
 
 ## Appearance
 

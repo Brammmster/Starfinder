@@ -11,7 +11,7 @@ The **Eagle Nebula** is a cluster of wreckers and salvagers, best known for [[Ko
 | Eagle Nebula | |
 | --- | --- |
 | Region | [[Attican Traverse]] |
-| Notable Systems | Korlus |
+| Notable Systems | [[Korlus]] |
 | Notable Worlds | [[Korlus]] |
 | Stations | None recorded |
 
@@ -19,7 +19,7 @@ The **Eagle Nebula** is a cluster of wreckers and salvagers, best known for [[Ko
 
 | World | Type | Inhabitants | Note |
 | --- | --- | --- | --- |
-| [[Korlus]] | [[Post-Garden World]] | [[Atraxid]] | Homeworld of the Atraxid; shipbreaking yards |
+| [[Korlus]] | [[Post-Garden World]] | [[Atraxid]] | Homeworld of the [[Atraxid]]; shipbreaking yards |
 
 ## See also
 

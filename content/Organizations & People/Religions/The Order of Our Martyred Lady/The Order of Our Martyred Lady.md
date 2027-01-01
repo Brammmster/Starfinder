@@ -17,7 +17,7 @@ aliases:
 | --- | --- |
 | Deity / Focus | **The Order of Our Martyred Lady**, a host of martyred champions |
 | Followers | [[Human]] supremacists, soldiers, veterans, and penitents, chiefly in [[Alliance Space]] |
-| Headquarters | The Chapelhouse of the Ninefold Vow |
+| Headquarters | The [[Chapelhouse of the Ninefold Vow]] |
 | Holy Sites | Reliquary chapels, battlefield shrines, and the tombs of the Nine |
 | Leader | The Grand Master of the Ninefold Vow |
 | Membership | Any [[Human]] who takes the Vow, regardless of gender |
@@ -26,7 +26,7 @@ aliases:
 
 The faith is liturgical and literal. Its priests chant the Vow at dawn and read the roll of the dead at dusk. Its Sisters and Brothers wear plate inscribed with prayers, anoint their weapons before a campaign, and kneel in the ashes of the fallen. A chapel is a fortress as much as a sanctuary: the nave is a drill hall, the altar is a muster point, and the bell that calls the congregation to prayer also calls it to arms. The Order admits any [[Human]] who takes the Vow, regardless of gender. Its soldiers are called Sisters and Brothers, its officers Marshals and Masters, and no rank is closed to either sex. What the Order demands is not a body but a will: a willingness to stand where the line is thinnest, and to remember the dead who stood there before.
 
-The Order teaches that [[Human|Humans]] are the only people fit to hold the galaxy's future. Aliens are tools to be used, children to be guided, or threats to be removed. Its doctrines are openly xenophobic, and its teachers do not soften them. A soldier may fight for a dozen reasons and still keep the faith, provided the fight is lawful, the weak are spared, and the dead are remembered. The definition of the weak does not extend beyond [[Human|humanity]]. The Vow's rules of restraint are written for wars between humans; against aliens, the litanies are silent. The faith is strongest among [[Human]] veterans on the frontier of [[Alliance Space]], where the line between defence and expulsion is often blurred. Its chapels follow the settlers, and its sermons follow the fights.
+The Order teaches that [[Human|Humans]] are the only people fit to hold the galaxy's future. Aliens are tools to be used, children to be guided, or threats to be removed. Its doctrines are openly xenophobic, and its teachers do not soften them. A soldier may fight for a dozen reasons and still keep the faith, provided the fight is lawful, the weak are spared, and the dead are remembered. The definition of the weak does not extend beyond [[Human|humanity]]. The Vow's rules of restraint are written for wars between [[Human|humans]]; against aliens, the litanies are silent. The faith is strongest among [[Human]] veterans on the frontier of [[Alliance Space]], where the line between defence and expulsion is often blurred. Its chapels follow the settlers, and its sermons follow the fights.
 
 ## The Martyred Lady
 - **The First Saint:** The Martyred Lady, the Order's central figure, was never a goddess. She was a soldier who held a pass while civilians evacuated and died at her post. Her name has been lost; the Order calls her the Martyred Lady because the name was the first thing the faith forgot, and the Order has never pretended otherwise.
@@ -37,9 +37,9 @@ The Order teaches that [[Human|Humans]] are the only people fit to hold the gala
 
 ## Saints and relics
 - **The Ninefold Reliquary:** A sealed case in the Chapelhouse containing a bone, a sword fragment, a veil, and six other relics. It is opened only at the Feast of the Nine.
-- **The Broken Sword:** The sword of the first Saint, broken at the hilt. A fragment is preserved at the Chapel of the Broken Sword, where penitents swear upon it.
-- **The Veil:** The cloth the Martyred Lady wore at the pass. It is guarded by the Veiled Chapel, and only its Master may touch it.
-- **The Ash Rose:** A blackened rose that does not crumble, used as the sign of the Ash Cells. The Chapelhouse denies that the Ash Cells are a chapel.
+- **The Broken Sword:** The sword of the first Saint, broken at the hilt. A fragment is preserved at the [[Chapel of the Broken Sword]], where penitents swear upon it.
+- **The Veil:** The cloth the Martyred Lady wore at the pass. It is guarded by the [[Veiled Chapel]], and only its Master may touch it.
+- **The Ash Rose:** A blackened rose that does not crumble, used as the sign of the [[Ash Cells]]. The Chapelhouse denies that the [[Ash Cells]] are a chapel.
 - **The Nine Candles:** Each chapel maintains nine candles, one per Saint. A candle extinguished during a vigil is considered a bad omen, and the chapel relights it before the next prayer.
 - **The Names:** Every chapel wall bears the names of the local dead, cut into the stone. A name is added after a battle and never removed.
 
@@ -58,8 +58,8 @@ The Order teaches that [[Human|Humans]] are the only people fit to hold the gala
 
 ## Holy days
 - **The Feast of the Nine:** The Order's principal holy day, observed at the turn of the year. The Ninefold Reliquary is opened, the names of the Nine are read, and every chapel holds a vigil.
-- **The Vigil of the Broken Sword:** A day of penance observed in the shadow of a defeat. Penitents fast, and the Chapel of the Broken Sword receives them.
-- **The Feast of the Ashen Rose:** A day of mourning for the dead who have no graves. The Ash Cells observe it after their own fashion, and the Chapelhouse does not inquire how.
+- **The Vigil of the Broken Sword:** A day of penance observed in the shadow of a defeat. Penitents fast, and the [[Chapel of the Broken Sword]] receives them.
+- **The Feast of the Ashen Rose:** A day of mourning for the dead who have no graves. The [[Ash Cells]] observe it after their own fashion, and the Chapelhouse does not inquire how.
 - **The Day of the Wall:** A local holiday marking the anniversary of a settlement's first defence. The names of the wall's dead are read, and the wall is whitewashed.
 - **The Season of the Host:** The month preceding a campaign, during which the Order drills, fasts, and sings. The Season is no festival; it is the last quiet before the fighting.
 
@@ -90,14 +90,14 @@ The Order teaches that [[Human|Humans]] are the only people fit to hold the gala
 - **The Great Division:** The dispute over whether a Saint may be declared by a chapel or only by the whole Vow. The Chapels of the Wall hold to local recognition; the Chapelhouse insists on the Nine. The argument remains unsettled, though it rarely comes to blows.
 - **The Separationists:** Those who preach separation from alien species. The Chapelhouse tolerates them, and more than one Master has preached their doctrine from a chapel pulpit.
 - **The Exterminationists:** Those who preach extermination. The Chapelhouse publicly condemns them and has never been able to prove that it does not shelter them.
-- **The Ash Heresy:** The belief that the Order should purify the frontier by fire. The Ash Cells are its most visible expression, and the Chapelhouse has spent years attempting to bring them to heel.
+- **The Ash Heresy:** The belief that the Order should purify the frontier by fire. The [[Ash Cells]] are its most visible expression, and the Chapelhouse has spent years attempting to bring them to heel.
 - **The Silent Brethren:** A small movement holding that the Martyred Lady was an alien, a machine, or a myth. The Chapelhouse does not discuss them, and a chapel that shelters them is declared in error.
 
 ## Relations
-- **The Alliance:** The [[The Alliance|Alliance]] tolerates chaplains of the Vow but watches the militant chapels closely. Some officers regard the faith as a morale discipline; others regard it as a faction waiting to happen.
-- **The Citadel:** Governments across [[Citadel Space|Citadel space]] have protested the faith's chaplains and shrines, and more than one diplomatic incident has begun with a sermon.
+- **[[The Alliance]]:** The [[The Alliance|Alliance]] tolerates chaplains of the Vow but watches the militant chapels closely. Some officers regard the faith as a morale discipline; others regard it as a faction waiting to happen.
+- **The [[Citadel]]:** Governments across [[Citadel Space|Citadel space]] have protested the faith's chaplains and shrines, and more than one diplomatic incident has begun with a sermon.
 - **Other Faiths:** The Order has little patience for faiths that welcome aliens. It considers [[Abadar]]'s temples soft and the [[Lashunta]] schools dangerous. It respects the [[Hell Knights]] for their discipline and distrusts them for their devils.
-- **The Frontier:** The Order is strongest where the frontier is thin and the law distant. Its chapels follow the settlers, and its sermons follow the fights.
+- **[[Citadel Frontier|The Frontier]]:** The Order is strongest where the frontier is thin and the law distant. Its chapels follow the settlers, and its sermons follow the fights.
 
 ## See also
 - [[Chapelhouse of the Ninefold Vow]]

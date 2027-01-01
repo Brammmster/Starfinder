@@ -16,9 +16,9 @@ Founded: On a lost world, before the Citadel's expansion
 | Headquarters | The citadel ships; the oldest orders keep holdings in [[Citadel Space]] |
 | Members | Hellknights, armigers, and bound devils |
 | Affiliation | None; the orders sell their service and keep their own law |
-| Founded | On a lost world, before the Citadel's expansion |
+| Founded | On a lost world, before the [[Citadel]]'s expansion |
 
-The **Hell Knights**, whose members are called **Hellknights**, are infernal knights bound by an ancient discipline they call the Measure and the Chain, inherited from a lost world. They are infamous for ruthlessly enforcing order and for consorting with devils. Their orders travel in massive citadel ships, bringing rule to lawless and untamed regions by force where necessary. They ally with the Pahtra Hegemony, the Vesk clans, and other oppressive regimes in the [[Terminus Systems]] and the [[Attican Traverse]], while keeping their historical [[Citadel Space]] holdings free of stain.
+The **Hell Knights**, whose members are called **Hellknights**, are infernal knights bound by an ancient discipline they call the Measure and the Chain, inherited from a lost world. They are infamous for ruthlessly enforcing order and for consorting with devils. Their orders travel in massive citadel ships, bringing rule to lawless and untamed regions by force where necessary. They ally with the [[Pahtra|Pahtra Hegemony]], the [[Vesk]] clans, and other oppressive regimes in the [[Terminus Systems]] and the [[Attican Traverse]], while keeping their historical [[Citadel Space]] holdings free of stain.
 
 ## Orders
 
@@ -28,7 +28,7 @@ The **Hell Knights**, whose members are called **Hellknights**, are infernal kni
 - **The Order of the Pike:** The military order. It trains for siege and occupation. It is the order most often hired by governments that need a war won.
 - **The Order of the Pyre:** The purifying order. It burns what it judges corrupt, and it has burned more than one town that sheltered a heresy.
 - **The Order of the Scourge:** The punitive order. It hunts those who break the law and makes examples of them. Its reputation is the darkest of the old orders.
-- **The Order of the Eclipse:** A newer order, born after the Citadel's expansion. It works in shadow, espionage, and quiet correction. Its members do not wear the Hellknight colors in public.
+- **The Order of the Eclipse:** A newer order, born after the [[Citadel]]'s expansion. It works in shadow, espionage, and quiet correction. Its members do not wear the Hellknight colors in public.
 - **The Order of the Furnace:** A newer order of industry and siege. It builds the citadel ships, forges the chains, and treats a factory as a battlefield.
 - **The Order of the Crucible:** A newer order of training and conversion. It takes recruits from the lawless regions and turns them into Hellknights, or breaks them.
 - **The Orders Together:** The orders cooperate but do not command one another. A master of one order cannot give an order to a master of another. The Measure is the only law they share.
@@ -56,7 +56,7 @@ The **Hell Knights**, whose members are called **Hellknights**, are infernal kni
 
 ## Relations
 
-- **Allies:** The Pahtra Hegemony, the Vesk clans, and other oppressive regimes. The Hellknights are welcome in any court that values order more than liberty.
+- **Allies:** The [[Pahtra|Pahtra Hegemony]], the [[Vesk]] clans, and other oppressive regimes. The Hellknights are welcome in any court that values order more than liberty.
 - **Rivals and enemies:** The [[Free Captains]], [[C-Sec]], the [[Spectres]], and anyone who values liberty over order.
 - **Reputation:** The Hellknights are feared, hated, and sometimes hired. They keep their word, but their word is harsh. A Hellknight contract is a chain, and the client wears it too.
 

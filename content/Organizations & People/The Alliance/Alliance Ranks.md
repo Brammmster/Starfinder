@@ -11,13 +11,13 @@ Affiliation: "[[The Alliance]]"
 ---
 | Alliance Military Ranks |                         |
 | ----------------------- | ----------------------- |
-| Leader                  | The Alliance Parliament |
+| Leader                  | [[The Alliance]] Parliament |
 | Headquarters            | [[Arcturus Station]]    |
-| Members                 | The Alliance Military   |
+| Members                 | [[The Alliance]] Military   |
 | Affiliation             | [[The Alliance]]        |
 | Tiers                   | Five                    |
 
-The **Alliance Military Ranks** are the five tiers of command used by the [[The Alliance|Systems Alliance]]. Each tier answers to the one above it, from the Admiral who commands a cluster in [[Alliance Space|Alliance space]] down to the crews who serve the ships.
+The **[[The Alliance|Alliance]] Military Ranks** are the five tiers of command used by the [[The Alliance|Systems Alliance]]. Each tier answers to the one above it, from the Admiral who commands a cluster in [[Alliance Space|Alliance space]] down to the crews who serve the ships.
 
 ## Tier V
 - **Combat Medic**
@@ -62,7 +62,7 @@ The **Alliance Military Ranks** are the five tiers of command used by the [[The 
  ![[A-ADM.png|200]]
 
 
-The uniforms shown above were once standard issue for all [[The Alliance|Alliance]] personnel. Since the [[The Alliance|Alliance]] began hiring non-human staff, the uniform is required only of humans; other species wear dress suited to their own body shapes and cultures. All personnel, human or not, still wear the colours of their station and rank.
+The uniforms shown above were once standard issue for all [[The Alliance|Alliance]] personnel. Since the [[The Alliance|Alliance]] began hiring non-human staff, the uniform is required only of [[Human|humans]]; other species wear dress suited to their own body shapes and cultures. All personnel, [[Human|human]] or not, still wear the colours of their station and rank.
 
 ## See also
 - [[The Alliance]]
